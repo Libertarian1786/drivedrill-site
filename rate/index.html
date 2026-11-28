@@ -139,8 +139,8 @@
       main.classList.add("backmode"); top.textContent = "Welcome back! Last step: rate us.";
       document.getElementById("again").hidden = false; window.scrollTo(0, 0);
     }
-    // 2026-11-28 (owner saw only step 2 on a later visit): back mode lasts 1 hour after the Install tap, not 3 days.
-    function tapped() { try { return Date.now() - (+localStorage.getItem("dd_rate_install_tap") || 0) < 3600000; } catch (e) { return false; } }
+    // 2026-11-28 (owner: "I didn't ask it to remove step one ever"): step 1 is never hidden; back mode is off.
+    function tapped() { try { return Date.now() - (+localStorage.getItem("dd_rate_install_tap") || 0) < 0; } catch (e) { return false; } }
     if (one) one.addEventListener("click", function () { try { localStorage.setItem("dd_rate_install_tap", String(Date.now())); } catch (e) {} });
     if (tapped()) backMode();
     document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible" && tapped()) backMode(); });
