@@ -36,12 +36,12 @@
    },
    {
     "pos": 4,
-    "id": "6740144126",
-    "name": "DMV Permit Practice Test・2026",
-    "subtitle": "Driving License: Drivers prep",
-    "icon": "/img/live/6740144126.png",
-    "ratings": 3470,
-    "stars": 4.5,
+    "id": "6748745720",
+    "name": "DMV Practice Test: Permit",
+    "subtitle": "Drivers License Written Exam",
+    "icon": "/img/live/6748745720.png",
+    "ratings": 34,
+    "stars": 5,
     "us": false
    },
    {
@@ -56,12 +56,12 @@
    },
    {
     "pos": 6,
-    "id": "6748745720",
-    "name": "DMV Practice Test: Permit",
-    "subtitle": "Drivers License Written Exam",
-    "icon": "/img/live/6748745720.png",
-    "ratings": 34,
-    "stars": 5,
+    "id": "6740144126",
+    "name": "DMV Permit Practice Test・2026",
+    "subtitle": "Driving License: Drivers prep",
+    "icon": "/img/live/6740144126.png",
+    "ratings": 3470,
+    "stars": 4.5,
     "us": false
    },
    {
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-11-29T15:50:02+00:00",
- "checkedEpoch": 1795967402
+ "checkedAt": "2026-11-29T16:20:02+00:00",
+ "checkedEpoch": 1795969202
 }
