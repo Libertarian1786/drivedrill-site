@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 12,
+    "ratings": 14,
     "stars": 5,
     "us": true
    },
@@ -40,7 +40,7 @@
     "name": "DMV Practice Test 2026: Permit",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6788,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -50,7 +50,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3470,
+    "ratings": 3476,
     "stars": 4.5,
     "us": false
    },
@@ -117,7 +117,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 12,
+    "ratings": 14,
     "stars": 5,
     "us": true
    },
@@ -127,7 +127,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30629,
+    "ratings": 30627,
     "stars": 4.5,
     "us": false
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2026: Permit",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6788,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -187,7 +187,7 @@
     "name": "Florida DMV HSMV Driving Test",
     "subtitle": "Complete DMV HSMV Permit Test",
     "icon": "/img/live/1111429423.png",
-    "ratings": 3698,
+    "ratings": 3697,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-11-29T19:50:03+00:00",
- "checkedEpoch": 1795981803
+ "checkedAt": "2026-11-29T20:50:04+00:00",
+ "checkedEpoch": 1795985404
 }
