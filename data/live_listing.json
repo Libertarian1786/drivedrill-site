@@ -193,16 +193,6 @@
    },
    {
     "pos": 9,
-    "id": "6449002508",
-    "name": "",
-    "subtitle": "",
-    "icon": "/img/live/6449002508.png",
-    "ratings": 0,
-    "stars": 0,
-    "us": false
-   },
-   {
-    "pos": 10,
     "id": "6755137598",
     "name": "",
     "subtitle": "",
@@ -210,9 +200,19 @@
     "ratings": 0,
     "stars": 0,
     "us": false
+   },
+   {
+    "pos": 10,
+    "id": "1111429423",
+    "name": "",
+    "subtitle": "",
+    "icon": "/img/live/1111429423.png",
+    "ratings": 0,
+    "stars": 0,
+    "us": false
    }
   ]
  },
- "checkedAt": "2026-12-01T15:50:02+00:00",
- "checkedEpoch": 1796140202
+ "checkedAt": "2026-12-01T16:35:03+00:00",
+ "checkedEpoch": 1796142903
 }
