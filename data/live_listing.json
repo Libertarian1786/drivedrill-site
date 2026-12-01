@@ -30,7 +30,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3493,
+    "ratings": 3505,
     "stars": 4.5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30629,
+    "ratings": 30631,
     "stars": 4.5,
     "us": false
    },
@@ -127,7 +127,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30629,
+    "ratings": 30631,
     "stars": 4.5,
     "us": false
    },
@@ -177,7 +177,7 @@
     "name": "CA DMV Wallet",
     "subtitle": "California’s mobile DL/ID",
     "icon": "/img/live/6449002508.png",
-    "ratings": 150969,
+    "ratings": 151034,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-01T04:20:03+00:00",
- "checkedEpoch": 1796098803
+ "checkedAt": "2026-12-01T05:35:02+00:00",
+ "checkedEpoch": 1796103302
 }
