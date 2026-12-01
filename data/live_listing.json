@@ -30,7 +30,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3505,
+    "ratings": 3510,
     "stars": 4.5,
     "us": false
    },
@@ -187,7 +187,7 @@
     "name": "DMV Practice Test・2026",
     "subtitle": "Drivers Ed: DMV permit test",
     "icon": "/img/live/1553740877.png",
-    "ratings": 62005,
+    "ratings": 62006,
     "stars": 4.5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-01T14:35:06+00:00",
- "checkedEpoch": 1796135706
+ "checkedAt": "2026-12-01T15:50:02+00:00",
+ "checkedEpoch": 1796140202
 }
