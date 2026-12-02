@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex, nofollow">
 <title>Examen DMV: Permiso de Manejo</title>
@@ -12,25 +12,72 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#DCEBFA">
 <!-- 2026-11-29 (owner: "have it point to the spanish store"): the Spanish ad's link. Not linked from any page, not in the
-     sitemap, noindex. Sends the visitor straight to the Spanish App Store page by script (no meta refresh: Meta's link checker
-     followed it and refused the ad as an app link); the button is the fallback. -->
-<script>location.replace("https://apps.apple.com/us/app/id6813140105?l=es-MX");</script>
+     sitemap, noindex.
+     2026-12-01: Apple counted about 13 store page views for 131 ad clicks. Every ad tap opens inside Facebook's or
+     Instagram's own browser, and Apple answers this address there with a jump into the App Store app that those
+     browsers do not make without a tap. So: inside those browsers this page no longer tries the automatic hop; it IS
+     the landing page, with one big button (a real tap on a normal link). Every other browser is still sent straight
+     on by script (no meta refresh: Meta's link checker followed it and refused the ad as an app link). -->
+<script>
+(function () {
+  var inApp = /FBAN|FBAV|FBIOS|FB_IAB|FB4A|Instagram|Messenger|Threads|musical_ly|TikTok|Snapchat|Pinterest/i.test(navigator.userAgent || "");
+  if (!inApp) { location.replace("https://apps.apple.com/us/app/id6813140105?l=es-MX"); }
+})();
+</script>
 <style>
-  body { margin: 0; background: #DCEBFA; color: #0B2540; font: 17px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 26rem; margin: 0 auto; padding: 48px 20px; text-align: center; display: grid; gap: 14px; }
-  img { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto; }
-  h1 { margin: 0; font-size: 1.7rem; line-height: 1.2; }
-  p { margin: 0; }
-  a.btn { display: block; padding: 18px 20px; border-radius: 18px; font-weight: 700; font-size: 1.15rem; text-decoration: none;
-          color: #fff; background: linear-gradient(180deg, #11895D, #0A5E40); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #DCEBFA; color: #0B2540; font: 17px/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { -webkit-tap-highlight-color: transparent; }
+  main { max-width: 27rem; margin: 0 auto; padding: 18px 18px calc(104px + env(safe-area-inset-bottom)); }
+  .app { display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: center; text-decoration: none; color: inherit; }
+  .app img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 4px 14px rgba(11, 37, 64, .18); }
+  h1 { margin: 0 0 4px; font-size: 1.32rem; line-height: 1.15; letter-spacing: -.01em; }
+  .rate { display: flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 600; }
+  .stars { color: #F5B400; letter-spacing: 1px; font-size: 1.05rem; }
+  .btn { display: block; margin: 16px 0 6px; padding: 19px 16px; border-radius: 18px; text-align: center; text-decoration: none;
+         font-weight: 800; font-size: 1.22rem; color: #fff; background: linear-gradient(180deg, #11895D, #0A5E40);
+         box-shadow: 0 8px 20px rgba(10, 94, 64, .32); }
+  .btn:active { transform: translateY(1px); }
+  .free { margin: 0; text-align: center; font-weight: 700; font-size: 1.02rem; }
+  .shots { display: flex; gap: 10px; margin: 18px -18px 0; padding: 0 18px 4px; overflow-x: auto; scroll-snap-type: x mandatory;
+           -webkit-overflow-scrolling: touch; text-decoration: none; }
+  .shots img { flex: 0 0 56%; width: 56%; height: auto; border-radius: 22px; border: 3px solid #0B2540; background: #fff;
+               scroll-snap-align: start; }
+  ul { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+  li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; font-weight: 600; }
+  li::before { content: "✓"; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+               background: #0B6B48; color: #fff; font-size: .95rem; font-weight: 800; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 18px calc(12px + env(safe-area-inset-bottom));
+         background: rgba(220, 235, 250, .96); border-top: 1px solid rgba(11, 37, 64, .12); }
+  .bar .btn { max-width: 25rem; margin: 0 auto; }
 </style>
 </head>
 <body>
 <main>
-  <img src="/apple-touch-icon.png" alt="">
-  <h1>Examen DMV: Permiso de Manejo</h1>
-  <p>Más de 6,000 preguntas, en español. Pruébala 3 días gratis.</p>
+  <a class="app" href="https://apps.apple.com/us/app/id6813140105?l=es-MX">
+    <img src="/apple-touch-icon.png" width="76" height="76" alt="">
+    <span>
+      <h1>Examen DMV: Permiso de Manejo</h1>
+      <span class="rate"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 en el App Store</span>
+    </span>
+  </a>
+
   <a class="btn" href="https://apps.apple.com/us/app/id6813140105?l=es-MX">Abrir en el App Store</a>
+  <p class="free">Pruébala 3 días gratis</p>
+
+  <a class="shots" href="https://apps.apple.com/us/app/id6813140105?l=es-MX" aria-label="Abrir en el App Store">
+    <img src="img/q.webp" width="440" height="956" alt="Una pregunta del simulacro con foto, en español">
+    <img src="img/pass.webp" width="440" height="956" alt="Resultado de un simulacro: 93%, calificación aprobatoria">
+    <img src="img/scene.webp" width="440" height="956" alt="Una pregunta con escena animada de la carretera">
+  </a>
+
+  <ul>
+    <li>Las preguntas de tu estado, con el formato del examen</li>
+    <li>Todo en español</li>
+    <li>Te explica cada respuesta</li>
+  </ul>
 </main>
+<div class="bar"><a class="btn" href="https://apps.apple.com/us/app/id6813140105?l=es-MX">Abrir en el App Store</a></div>
 </body>
 </html>
