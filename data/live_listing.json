@@ -30,7 +30,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3541,
+    "ratings": 3551,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV 2027 Permit Practice Test",
     "subtitle": "Driving School for 50 States",
     "icon": "/img/live/1570205914.png",
-    "ratings": 4173,
+    "ratings": 4172,
     "stars": 4.5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV CA Permit Test 2027",
     "subtitle": "California Driving - Practice",
     "icon": "/img/live/1458232620.png",
-    "ratings": 853,
+    "ratings": 852,
     "stars": 4.5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV Driving Permit Test Prep",
     "subtitle": "Online Drivers Ed Course Hub",
     "icon": "/img/live/444873616.png",
-    "ratings": 12608,
+    "ratings": 12607,
     "stars": 4.5,
     "us": false
    },
@@ -127,7 +127,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30631,
+    "ratings": 30630,
     "stars": 4.5,
     "us": false
    },
@@ -177,7 +177,7 @@
     "name": "DMV Practice Test 2026 Drivio",
     "subtitle": "Drivers Permit & Written Exam",
     "icon": "/img/live/6748651210.png",
-    "ratings": 2023,
+    "ratings": 2026,
     "stars": 4.5,
     "us": false
    },
@@ -187,7 +187,7 @@
     "name": "CA DMV Wallet",
     "subtitle": "California’s mobile DL/ID",
     "icon": "/img/live/6449002508.png",
-    "ratings": 151267,
+    "ratings": 151352,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-03T12:05:02+00:00",
- "checkedEpoch": 1796299502
+ "checkedAt": "2026-12-03T13:05:02+00:00",
+ "checkedEpoch": 1796303102
 }
