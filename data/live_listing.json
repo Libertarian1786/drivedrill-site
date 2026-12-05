@@ -2,7 +2,7 @@
  "name": {
   "term": "DMV Practice Test・2027",
   "ourPosition": 1,
-  "outOf": 248,
+  "outOf": 247,
   "top": [
    {
     "pos": 1,
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-05T07:35:03+00:00",
- "checkedEpoch": 1796456103
+ "checkedAt": "2026-12-05T08:50:02+00:00",
+ "checkedEpoch": 1796460602
 }
