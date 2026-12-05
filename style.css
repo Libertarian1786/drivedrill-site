@@ -161,6 +161,8 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 }
 .hero-doc.legal .hero-copy { padding-bottom: 36px; }
 .hero-doc.legal h1 { margin-bottom: 10px; }
+/* 2026-12-05 guide pages (tools/guides.py): heading lines up with the 760px text column below it */
+.hero-doc.guide .hero-copy { max-width: 760px; margin: 0 auto; padding-bottom: 8px; }
 
 /* ---------- facts strip ---------- */
 .facts { border-bottom: 1px solid var(--line); }

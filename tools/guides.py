@@ -256,7 +256,7 @@ def render_guide(g: dict, lang: str) -> str:
         faq = f'\n      <h2 id="faq">{c["faq_h"]}</h2>\n' + "\n".join(
             f'      <h3>{esc(q["q"])}</h3>\n      <p>{esc(q["a"])}</p>' for q in d["faq"])
     src = "\n".join(f'        <li><a href="{esc(s["url"])}">{esc(s["name"])}</a></li>' for s in d["sources"])
-    body = f'''  <section class="hero hero-doc" aria-labelledby="hero-title">
+    body = f'''  <section class="hero hero-doc guide" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="crumbs"><a href="{c['hub']}">{c['back']}</a></p>
@@ -292,7 +292,7 @@ def render_hub(guides: list[dict], lang: str) -> str:
     items = "\n".join(
         f'        <li><a href="{en_path(g) if lang == "en" else es_path(g)}">{esc(g[lang]["h1"])}</a> &mdash; {esc(g[lang]["description"])}</li>'
         for g in guides)
-    body = f'''  <section class="hero hero-doc" aria-labelledby="hero-title">
+    body = f'''  <section class="hero hero-doc guide" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="crumbs"><a href="{c['home']}">&larr; DriveDrill</a></p>
