@@ -30,7 +30,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3576,
+    "ratings": 3582,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV Driving Permit Test Prep",
     "subtitle": "Online Drivers Ed Course Hub",
     "icon": "/img/live/444873616.png",
-    "ratings": 12608,
+    "ratings": 12607,
     "stars": 4.5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV CA Permit Test 2027",
     "subtitle": "California Driving - Practice",
     "icon": "/img/live/1458232620.png",
-    "ratings": 852,
+    "ratings": 853,
     "stars": 4.5,
     "us": false
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6789,
+    "ratings": 6788,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-05T08:50:02+00:00",
- "checkedEpoch": 1796460602
+ "checkedAt": "2026-12-05T09:50:03+00:00",
+ "checkedEpoch": 1796464203
 }
