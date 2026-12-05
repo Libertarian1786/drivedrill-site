@@ -398,6 +398,45 @@ def rewrite_sitemap(guides: list[dict]) -> None:
     sm.write_text(head + "\n".join(fixed) + "\n</urlset>\n", encoding="utf-8")
 
 
+# ------------------------------------------------------------------------------ verified state test facts
+
+# 2026-12-05 owner ("Yes, all 5": fill in the missing test facts). data/state_facts/<slug>.json, written from an
+# official state page and verified by a separate checker:
+#   {"slug", "fact_en", "fact_es", "source_name", "source_url" (https), "checked"}
+# The "we couldn't confirm" sentence on /practice/<slug>/ and /es/<slug>/ (visible text and FAQ JSON-LD) becomes
+# "<fact>, according to <source>." The app's own question packs are not touched.
+FACTS = SITE_ROOT / "data" / "state_facts"
+EN_GAP = re.compile(r"We couldn't confirm [^.<\"]+?(?:&#x27;|')s test length and pass score on an official page, so we don't give numbers here\.")
+ES_GAP = re.compile(r"No pudimos confirmar en una página oficial cuántas preguntas tiene el examen de conocimientos de [^.<\"]+? ni cuántas hay que contestar bien, así que aquí no damos cifras\.")
+LD_BLOCK = re.compile(r"(<script type=\"application/ld\+json\">.*?</script>)", re.S)
+
+
+def apply_state_facts() -> int:
+    done = 0
+    for f in sorted(FACTS.glob("*.json")) if FACTS.is_dir() else []:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        bad = [k for k in ("slug", "fact_en", "fact_es", "source_name", "source_url", "checked") if not str(d.get(k, "")).strip()]
+        if bad or not d["source_url"].startswith("https://") or d["slug"] not in NAMES or any(c in d["fact_en"] + d["fact_es"] for c in '<>"'):
+            raise SystemExit(f"guides.py: bad state fact file {f.name}: {bad or 'url/slug/characters'}")
+        for page, gap, fact, word in ((SITE_ROOT / "practice" / d["slug"] / "index.html", EN_GAP, d["fact_en"], "according to"),
+                                      (SITE_ROOT / "es" / d["slug"] / "index.html", ES_GAP, d["fact_es"], "según")):
+            text = page.read_text(encoding="utf-8")
+            fact = fact.rstrip(". ")
+            plain = f"{fact}, {word} {d['source_name']}."
+            linked = f'{esc(fact)}, {word} <a href="{esc(d["source_url"])}">{esc(d["source_name"])}</a>.'
+            out = []
+            for part in LD_BLOCK.split(text):
+                if part.startswith('<script type="application/ld+json">'):
+                    out.append(gap.sub(lambda m: json.dumps(plain, ensure_ascii=False)[1:-1], part))
+                else:
+                    out.append(gap.sub(lambda m: linked, part))
+            new = "".join(out)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+                done += 1
+    return done
+
+
 # ------------------------------------------------------------------------------ apply
 
 def apply(quiet: bool = False) -> int:
@@ -437,7 +476,10 @@ def apply(quiet: bool = False) -> int:
         mine = for_state(guides, code)
         put_block(SITE_ROOT / "practice" / slug / "index.html", block(mine, "en") if mine else None)
         put_block(SITE_ROOT / "es" / slug / "index.html", block(mine, "es") if mine else None)
+    facts = apply_state_facts()
     rewrite_sitemap(guides)
+    if not quiet and facts:
+        print(f"guides.py: verified test facts written into {facts} state page(s)")
     if not quiet:
         print(f"guides.py: {len(guides)} guide(s), {written} page(s) written")
     return len(guides)
