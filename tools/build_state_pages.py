@@ -353,8 +353,18 @@ def fit(candidates: list[str], limit: int, what: str) -> str:
     raise SystemExit(f"No {what} fits in {limit} characters: {candidates}")
 
 
+# 2026-12-05 owner ("Yes, all 5"): Search Console showed California at ~#8 for "california dmv practice test"
+# with 0 clicks in 60 showings; the title and description now use the words people search ("DMV").
+# Check the click rate in Search Console after 2 weeks before copying this to other states.
+SEARCH_WORDING = {"CA": "DMV"}
+
+
 def state_title(state: dict) -> str:
     name, short = state["stateName"], short_name(state)
+    if state.get("stateCode") in SEARCH_WORDING:
+        w = SEARCH_WORDING[state["stateCode"]]
+        return fit([f"{name} {w} Permit Practice Test 2026 (Free) | DriveDrill",
+                    f"{name} {w} Practice Test 2026 (Free) | DriveDrill"], TITLE_MAX, "title")
     return fit([f"{name} Permit Practice Test 2026 (Free) | DriveDrill",
                 f"{short} Permit Practice Test 2026 (Free) | DriveDrill",
                 f"{name} Permit Practice Test 2026 (Free)",
@@ -369,6 +379,10 @@ def meta_description(state: dict) -> str:
     else:
         exam = f"{n} questions and full practice exams in the app."
     cands = []
+    if state.get("stateCode") in SEARCH_WORDING:
+        w = SEARCH_WORDING[state["stateCode"]]
+        cands += [f"Free {name} {w} practice test for 2026: {k} permit test questions, every answer explained. {exam}",
+                  f"Free {name} {w} practice test 2026: {k} permit questions, answers explained. {exam}"]
     for s in (name, short):
         cands += [f"Free {s} permit practice test for 2026: {k} DMV-style questions, every answer explained. {exam}",
                   f"Free {s} permit practice test for 2026: {k} questions, every answer explained. {exam}",
