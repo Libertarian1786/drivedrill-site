@@ -824,3 +824,7 @@ p.t, .ticks span, .g-list li, .cap, .lede, .mini-cta p { text-wrap: pretty; }
 /* phone: a shorter page (the language card is covered by the hero chip and the FAQ; slightly smaller phones) */
 @media (max-width: 599px) { .lang-card { display: none !important; } .steps .card .phone, .feats .card .phone { width: 68%; max-width: 250px; } }
 @media (max-width: 899px) { .who.parents { display: flex; flex-direction: column; } .who.parents .who-head { display: contents; } .who.parents .who-head h3 { margin: 12px 0 14px; } .who.parents .btn-ghost { order: 5; margin: 18px 0 0; } }
+/* 2026-12-05 homepage video sections (#watch EN, #video ES) */
+.watch-video { display: flex; justify-content: center; margin-top: 26px; }
+.watch-video video { width: min(270px, calc(100vw - 64px)); height: auto; aspect-ratio: 480 / 1040; object-fit: cover; border-radius: 28px; background: #0b1b3a; box-shadow: 0 30px 60px -22px rgba(3, 14, 60, .55), 0 10px 26px -12px rgba(0, 0, 0, .35); }
+.watch-video video.ad { aspect-ratio: 9 / 16; }
