@@ -79,7 +79,7 @@ SELLING = {"/": "en", "/motorcycle/": "en", "/parents/": "en",
 PRICE_FREE = set(SELLING) | {"/practice/"}
 REQUIRED = PRICE_FREE | LEGACY | ES_LEGAL | CDL_PREP_PAGES  # hand-written pages that must exist
 STATE_PAGE = re.compile(r"/practice/[a-z-]+/|/es/[a-z-]+/")  # generated quiz pages (minus NOT_STATE)
-NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/"}  # 2026-11-27: hidden search-order page, not a state page
+NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/", "/es/guias/"}  # 2026-12-05: /es/guias/ = guide list (tools/guides.py); 2026-11-27: hidden search-order page, not a state page
 STATE_SLUGS_MIN = 51
 
 # Structured data (JSON-LD). Every block must parse and name schema.org and a @type. The state

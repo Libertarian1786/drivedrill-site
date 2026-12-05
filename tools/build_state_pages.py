@@ -1193,6 +1193,10 @@ def main() -> None:
     changed = store_links.apply_store_links(SITE_ROOT, quiet=True)
     # Last, so each page's lastmod sees every change this build made.
     (SITE_ROOT / "sitemap.xml").write_text(render_sitemap(all_states), encoding="utf-8")
+    # 2026-12-05: guide pages (tools/guides.py) - re-adds the Guides block this rebuild just wiped from
+    # the state pages, and the guide entries + lastmods of sitemap.xml.
+    import guides
+    guides.apply(quiet=True)
 
     print(f"Read the question packs from {source}")
     print(f"Generated {len(all_states)} English state pages under {practice_dir}")
