@@ -402,7 +402,8 @@ def rewrite_sitemap(guides: list[dict]) -> None:
 
 # 2026-12-05 owner ("Yes, all 5": fill in the missing test facts). data/state_facts/<slug>.json, written from an
 # official state page and verified by a separate checker:
-#   {"slug", "fact_en", "fact_es", "source_name", "source_url" (https), "checked"}
+#   {"slug", "fact_en", "fact_es", "source_name", "source_name_es", "source_url" (https), "checked"}
+# Spanish pages get only Spanish words: fact_es + source_name_es (e.g. "Manual del conductor de Iowa (en inglés)").
 # The "we couldn't confirm" sentence on /practice/<slug>/ and /es/<slug>/ (visible text and FAQ JSON-LD) becomes
 # "<fact>, according to <source>." The app's own question packs are not touched.
 FACTS = SITE_ROOT / "data" / "state_facts"
@@ -415,15 +416,15 @@ def apply_state_facts() -> int:
     done = 0
     for f in sorted(FACTS.glob("*.json")) if FACTS.is_dir() else []:
         d = json.loads(f.read_text(encoding="utf-8"))
-        bad = [k for k in ("slug", "fact_en", "fact_es", "source_name", "source_url", "checked") if not str(d.get(k, "")).strip()]
-        if bad or not d["source_url"].startswith("https://") or d["slug"] not in NAMES or any(c in d["fact_en"] + d["fact_es"] for c in '<>"'):
+        bad = [k for k in ("slug", "fact_en", "fact_es", "source_name", "source_name_es", "source_url", "checked") if not str(d.get(k, "")).strip()]
+        if bad or not d["source_url"].startswith("https://") or d["slug"] not in NAMES or any(c in d["fact_en"] + d["fact_es"] + d["source_name_es"] for c in '<>"'):
             raise SystemExit(f"guides.py: bad state fact file {f.name}: {bad or 'url/slug/characters'}")
-        for page, gap, fact, word in ((SITE_ROOT / "practice" / d["slug"] / "index.html", EN_GAP, d["fact_en"], "according to"),
-                                      (SITE_ROOT / "es" / d["slug"] / "index.html", ES_GAP, d["fact_es"], "según")):
+        for page, gap, fact, word, src in ((SITE_ROOT / "practice" / d["slug"] / "index.html", EN_GAP, d["fact_en"], "according to", d["source_name"]),
+                                           (SITE_ROOT / "es" / d["slug"] / "index.html", ES_GAP, d["fact_es"], "según", d["source_name_es"])):
             text = page.read_text(encoding="utf-8")
             fact = fact.rstrip(". ")
-            plain = f"{fact}, {word} {d['source_name']}."
-            linked = f'{esc(fact)}, {word} <a href="{esc(d["source_url"])}">{esc(d["source_name"])}</a>.'
+            plain = f"{fact}, {word} {src}."
+            linked = f'{esc(fact)}, {word} <a href="{esc(d["source_url"])}">{esc(src)}</a>.'
             out = []
             for part in LD_BLOCK.split(text):
                 if part.startswith('<script type="application/ld+json">'):
