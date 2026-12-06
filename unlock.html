@@ -51,6 +51,7 @@
         <h1 data-t="r_title">Payment done. One last step.</h1>
         <p data-t="r_body">Open this page on the iPhone that has DriveDrill, then tap the button.</p>
         <a id="open" class="big" href="#" data-t="r_button">Open DriveDrill to unlock</a>
+        <p class="fine"><span data-t="r_get">Don't have DriveDrill on this iPhone yet?</span> <a id="get" class="store-link" data-store="car" href="https://apps.apple.com/us/app/id6813140105" data-t="r_get_link">Get it on the App Store</a><span data-t="r_get_after">, then come back and tap the button.</span></p>
         <div class="step">
           <strong data-t="r_other_title">Paid on another device?</strong>
           <p data-t="r_other_body">Send this page to the iPhone that has DriveDrill (yours or your teen&#39;s), open it there and tap the button.</p>
@@ -58,6 +59,11 @@
           <p id="copied" class="fine" hidden data-t="r_copied">Link copied. Paste it in a message to the iPhone that has DriveDrill.</p>
         </div>
         <p class="fine" data-t="r_fine">The button works once, within an hour of paying, on the iPhone that will use DriveDrill. Over an hour? Tap it anyway: a new link is emailed to the address you paid with. Nothing happens? Make sure DriveDrill is installed and up to date.</p>
+      </div>
+
+      <div id="paid" hidden>
+        <h2 class="h1" data-t="p_title">Payment done</h2>
+        <p data-t="p_body">Check your email: we sent the link that unlocks DriveDrill on your iPhone.</p>
       </div>
 
       <div id="done" hidden>
@@ -88,12 +94,20 @@
 <script>
 (function () {
   // The language switch keeps the redemption link, so the Spanish page can finish the unlock too.
+  // 2026-12-05 (owner: a switch between English and Spanish on every page): ?lang= from the switch wins over the phone's language.
+  var q0 = new URLSearchParams(location.search);
+  var want = q0.get("lang");
   var sw = document.getElementById("lang-switch");
-  if (sw && location.search) sw.href = sw.getAttribute("href") + location.search;
+  if (sw) { q0.set("lang", "es"); sw.href = sw.getAttribute("href") + "?" + q0.toString(); }
   var ES = {
     r_title: "Pago listo. Un último paso.",
     r_body: "Abre esta página en el iPhone que tiene DriveDrill y toca el botón.",
     r_button: "Abrir DriveDrill para desbloquear",
+    r_get: "¿Todavía no tienes DriveDrill en este iPhone?",
+    r_get_link: "Descárgalo en el App Store",
+    r_get_after: ", luego vuelve y toca el botón.",
+    p_title: "Pago listo",
+    p_body: "Revisa tu correo: te enviamos el enlace para desbloquear DriveDrill en tu iPhone.",
     r_other_title: "¿Pagaste en otro dispositivo?",
     r_other_body: "Envía esta página al iPhone que tiene DriveDrill (el tuyo o el de tu hijo o hija), ábrela ahí y toca el botón.",
     r_share: "Enviar esta página",
@@ -105,8 +119,9 @@
     n_body: "Esta página termina una compra de DriveDrill hecha en la web. Ábrela desde el enlace que recibiste después de pagar.",
     help: "¿Necesitas ayuda?"
   };
-  if ((navigator.language || "").toLowerCase().indexOf("es") === 0) {
+  if (want === "es" || (want !== "en" && (navigator.language || "").toLowerCase().indexOf("es") === 0)) {
     document.documentElement.lang = "es";
+    if (sw) { sw.innerHTML = '<span class="d-only">English</span><span class="m-only">EN</span>'; q0.set("lang", "en"); sw.href = "/unlock.html?" + q0.toString(); sw.setAttribute("hreflang", "en"); sw.setAttribute("lang", "en"); sw.setAttribute("aria-label", "English"); }
     var nodes = document.querySelectorAll("[data-t]");
     for (var i = 0; i < nodes.length; i++) {
       var k = nodes[i].getAttribute("data-t");
@@ -128,6 +143,9 @@
         navigator.clipboard.writeText(url).then(function () { document.getElementById("copied").hidden = false; });
       }
     });
+  } else if (q.get("paid")) {
+    document.getElementById("none").hidden = true;
+    document.getElementById("paid").hidden = false;
   } else if (q.get("app_user_id")) {
     document.getElementById("none").hidden = true;
     document.getElementById("done").hidden = false;

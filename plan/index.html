@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>DriveDrill plans</title>
+<meta name="description" content="Choose a DriveDrill plan and unlock the app on your iPhone.">
+<link rel="canonical" href="https://drivedrill.app/plan/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#DCEBFA">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { background: #DCEBFA; }
+  .plan { max-width: 30rem; margin: 0 auto; padding: 0 0 2rem; }
+  #paywall { min-height: 34rem; }
+  .plan .wait { text-align: center; color: #3E5873; padding: 4rem 1rem; }
+  .plan .fine { text-align: center; color: #3E5873; font-size: .92rem; margin: 1rem 1rem 0; }
+  .plan .big { display: block; margin: 1.4rem 1rem .6rem; padding: 1rem 1.2rem; border-radius: 18px; text-align: center;
+    background: linear-gradient(180deg, #11895D, #0E7A53); color: #fff; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+  .plan [hidden] { display: none !important; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  /* RevenueCat pins the plan buttons to the bottom of the screen, which covers the pass guarantee. On this page they sit in the flow. */
+  #paywall .footer-wrapper { position: static !important; }
+  .langs { display: inline-flex; border: 1.5px solid currentColor; border-radius: 999px; overflow: hidden; font-size: 13px; font-weight: 700; }
+  .langs a { padding: 4px 11px; text-decoration: none; color: inherit; }
+  .langs a[aria-current="true"] { background: #0E7A53; color: #fff; }
+  .nav .langs a:hover { text-decoration: none; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" id="brand" href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">DriveDrill</a>
+    <nav class="nav" aria-label="Language">
+      <span class="langs">
+        <a id="to-en" href="?lang=en" hreflang="en" lang="en">English</a>
+        <a id="to-es" href="?lang=es" hreflang="es" lang="es">Español</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="plan">
+    <!-- Owner 2026-12-05 ("1" = our own page): the sales page for ads, on our site so the buyer can switch English / Español
+         on every step. The plans, prices, trial and wording all come from RevenueCat (offering car_web_ads and its paywall);
+         this page only picks the language and hands the finished purchase to the unlock page. -->
+    <h1 class="sr" data-t="h1">DriveDrill plans</h1>
+    <div id="paywall"><p class="wait" id="wait" data-t="wait">Loading…</p></div>
+    <div id="fallback" hidden>
+      <a class="big" id="fallback-link" href="https://pay.rev.cat/ngjanvgtcbufktmg/" data-t="fb_button">See the plans</a>
+    </div>
+    <p class="fine"><span data-t="help">Need help?</span> <a href="mailto:support@drivedrill.app">support@drivedrill.app</a></p>
+  </div>
+</main>
+
+<script src="/vendor/purchases-js-1.80.0.umd.js"></script>
+<script>
+(function () {
+  var KEY = "rcb_chHJVMMmadPkRqRMerGIPfUTTSKZ";          // RevenueCat Web Billing public key for "DriveDrill Web" (public by design)
+  var OFFERING = "car_web_ads";
+  var ES = { h1: "Planes de DriveDrill", wait: "Cargando…", fb_button: "Ver los planes", help: "¿Necesitas ayuda?" };
+
+  // Language: the switch (?lang=) wins, then the last choice on this device, then the phone's language.
+  var q = new URLSearchParams(location.search);
+  var lang = q.get("lang");
+  try { if (lang !== "en" && lang !== "es") lang = sessionStorage.getItem("dd_lang"); } catch (e) {}
+  if (lang !== "en" && lang !== "es") lang = (navigator.language || "").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+  try { sessionStorage.setItem("dd_lang", lang); } catch (e) {}
+
+  document.documentElement.lang = lang;
+  document.getElementById("brand").href = lang === "es" ? "/es/" : "/";
+  document.getElementById("to-" + lang).setAttribute("aria-current", "true");
+  // keep anything else on the address (ad tags) when switching language
+  ["en", "es"].forEach(function (l) {
+    var p = new URLSearchParams(location.search); p.set("lang", l);
+    document.getElementById("to-" + l).href = "?" + p.toString();
+  });
+  if (lang === "es") {
+    var nodes = document.querySelectorAll("[data-t]");
+    for (var i = 0; i < nodes.length; i++) { var k = nodes[i].getAttribute("data-t"); if (ES[k]) nodes[i].textContent = ES[k]; }
+  }
+
+  function fallback() {
+    document.getElementById("paywall").hidden = true;
+    document.getElementById("fallback").hidden = false;
+  }
+
+  function unlockUrl(redeemUrl) {
+    var base = lang === "es" ? "/es/desbloquear/" : "/unlock.html";
+    return base + "?lang=" + lang + "&redeem_url=" + encodeURIComponent(redeemUrl);
+  }
+
+  function start() {
+    var P = window.Purchases && window.Purchases.Purchases;
+    if (!P || KEY.indexOf("rcb_") !== 0) return fallback();
+    // one anonymous buyer id per visit, kept across a language switch
+    var id = null;
+    try { id = sessionStorage.getItem("dd_web_buyer"); } catch (e) {}
+    if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); try { sessionStorage.setItem("dd_web_buyer", id); } catch (e) {} }
+    var purchases = P.configure({ apiKey: KEY, appUserId: id });
+    purchases.getOfferings().then(function (offerings) {
+      var offering = offerings.all[OFFERING];
+      if (!offering) throw new Error("offering missing");
+      var target = document.getElementById("paywall");
+      target.textContent = "";
+      // Web touch-ups on RevenueCat's drawing, re-applied whenever it redraws:
+      //  - the close button has nothing to close on a web page;
+      //  - the two plan boxes are a fixed 62px tall, too short for three lines in web fonts (text ran into the border);
+      //  - Spanish shows US dollars as "19,99 $": show "$19.99", as the app and the App Store do.
+      var busy = false;
+      function tidy() {
+        if (busy) return; busy = true;
+        var b = target.querySelectorAll("button, [role=button]");
+        for (var i = 0; i < b.length; i++) {
+          var txt = (b[i].innerText || "").trim();
+          if (!txt) { b[i].style.display = "none"; continue; }
+          if (/\$/.test(txt) && b[i].getBoundingClientRect().height < 70) {
+            b[i].style.height = "auto"; b[i].style.minHeight = "78px"; b[i].style.padding = "8px";
+            if (b[i].parentElement) { b[i].parentElement.style.height = "auto"; b[i].parentElement.style.alignItems = "stretch"; }
+          }
+        }
+        var w = document.createTreeWalker(target, NodeFilter.SHOW_TEXT), n;
+        while ((n = w.nextNode())) {
+          var v = n.nodeValue, f = v.replace(/(\d+),(\d\d)\s*(?:US)?\$/g, "$$$1.$2");
+          // the app's line says "cancel in Settings" (iPhone Settings); a web purchase is cancelled from its email link
+          f = f.replace(" cancel in Settings", " cancel").replace(" canceles en Ajustes", " canceles");
+          if (f !== v) n.nodeValue = f;
+        }
+        busy = false;
+      }
+      new MutationObserver(tidy).observe(target, { childList: true, subtree: true, characterData: true });
+      return purchases.presentPaywall({ offering: offering, htmlTarget: target, selectedLocale: lang, defaultLocale: "en" });
+    }).then(function (result) {
+      var info = result && result.redemptionInfo;
+      if (info && info.redeemUrl) location.href = unlockUrl(info.redeemUrl);
+      else location.href = (lang === "es" ? "/es/desbloquear/" : "/unlock.html") + "?lang=" + lang + "&paid=1";
+    }).catch(function (err) {
+      // a closed checkout is not an error: show the plans again
+      var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
+      if (cancelled) return start2();
+      if (window.console) console.error("plan page", err);
+      fallback();
+    });
+    function start2() { location.reload(); }
+  }
+  start();
+})();
+</script>
+</body>
+</html>

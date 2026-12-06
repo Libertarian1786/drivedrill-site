@@ -50,6 +50,7 @@
         <h1>Pago listo. Un último paso.</h1>
         <p>Abre esta página en el iPhone que tiene DriveDrill y toca el botón.</p>
         <a id="open" class="big" href="#">Abrir DriveDrill para desbloquear</a>
+        <p class="fine">¿Todavía no tienes DriveDrill en este iPhone? <a class="store-link" data-store="es-car" href="https://apps.apple.com/us/app/id6813140105">Descárgalo en el App Store</a>, luego vuelve y toca el botón.</p>
         <div class="step">
           <strong>¿Pagaste en otro dispositivo?</strong>
           <p>Envía esta página al iPhone que tiene DriveDrill (el tuyo o el de tu hijo o hija), ábrela ahí y toca el botón.</p>
@@ -57,6 +58,11 @@
           <p id="copied" class="fine" hidden>Enlace copiado. Pégalo en un mensaje al iPhone que tiene DriveDrill.</p>
         </div>
         <p class="fine">El botón funciona una sola vez, dentro de la hora después de pagar, en el iPhone que usará DriveDrill. ¿Pasó más de una hora? Tócalo de todos modos: se envía un enlace nuevo al correo con el que pagaste. ¿No pasa nada? Revisa que DriveDrill esté instalado y actualizado.</p>
+      </div>
+
+      <div id="paid" hidden>
+        <h2 class="h1">Pago listo</h2>
+        <p>Revisa tu correo: te enviamos el enlace para desbloquear DriveDrill en tu iPhone.</p>
       </div>
 
       <div id="done" hidden>
@@ -87,8 +93,9 @@
 <script>
 (function () {
   // The language switch keeps the redemption link, so the other language can finish the unlock too.
+  // 2026-12-05 (owner: a switch between English and Spanish on every page): the switch says which language it wants.
   var sw = document.getElementById("lang-switch");
-  if (sw && location.search) sw.href = sw.getAttribute("href") + location.search;
+  if (sw) { var q0 = new URLSearchParams(location.search); q0.set("lang", "en"); sw.href = sw.getAttribute("href") + "?" + q0.toString(); }
   var q = new URLSearchParams(location.search);
   var redeem = q.get("redeem_url") || "";
   var m = /[?&]redemption_token=([A-Za-z0-9_.\-]+)/.exec(redeem);
@@ -104,6 +111,9 @@
         navigator.clipboard.writeText(url).then(function () { document.getElementById("copied").hidden = false; });
       }
     });
+  } else if (q.get("paid")) {
+    document.getElementById("none").hidden = true;
+    document.getElementById("paid").hidden = false;
   } else if (q.get("app_user_id")) {
     document.getElementById("none").hidden = true;
     document.getElementById("done").hidden = false;
