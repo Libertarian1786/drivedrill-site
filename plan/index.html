@@ -29,6 +29,17 @@
   .langs a[aria-current="true"] { background: #0E7A53; color: #fff; }
   .nav .langs a:hover { text-decoration: none; }
 </style>
+<!-- Owner 2026-12-05 ("lets finish tiktok"): TikTok's tracker, on this sales page only, so TikTok can count which ad
+     visits start a trial or buy. It is NOT on the unlock pages: their address carries the buyer's one-time unlock link. -->
+<script>
+!function (w, d, t) {
+w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+ttq.load('DCAFI4JC77U0JHC436RG');
+ttq.page();
+}(window, document, 'ttq');
+</script>
 </head>
 <body>
 <header class="top">
@@ -84,6 +95,9 @@
     for (var i = 0; i < nodes.length; i++) { var k = nodes[i].getAttribute("data-t"); if (ES[k]) nodes[i].textContent = ES[k]; }
   }
 
+  // TikTok events (never let tracking break the page). Names are TikTok's standard ones.
+  function tt(name, data) { try { if (window.ttq) window.ttq.track(name, data || {}); } catch (e) {} }
+
   function fallback() {
     document.getElementById("paywall").hidden = true;
     document.getElementById("fallback").hidden = false;
@@ -133,11 +147,28 @@
         busy = false;
       }
       new MutationObserver(tidy).observe(target, { childList: true, subtree: true, characterData: true });
+      tt("ViewContent", { content_id: "car_web_ads", content_type: "product_group", content_name: "DriveDrill plans" });
+      // the payment step is on screen once its form appears (RevenueCat draws it over the page): count it once
+      var began = false;
+      new MutationObserver(function () {
+        if (began || !document.querySelector("form")) return;
+        began = true; tt("InitiateCheckout", { content_id: "car_web_ads", content_type: "product_group", currency: "USD" });
+      }).observe(document.body, { childList: true, subtree: true });
       return purchases.presentPaywall({ offering: offering, htmlTarget: target, selectedLocale: lang, defaultLocale: "en" });
     }).then(function (result) {
       var info = result && result.redemptionInfo;
-      if (info && info.redeemUrl) location.href = unlockUrl(info.redeemUrl);
-      else location.href = (lang === "es" ? "/es/desbloquear/" : "/unlock.html") + "?lang=" + lang + "&paid=1";
+      var next = info && info.redeemUrl ? unlockUrl(info.redeemUrl)
+        : (lang === "es" ? "/es/desbloquear/" : "/unlock.html") + "?lang=" + lang + "&paid=1";
+      // which plan was bought: the weekly plan starts as a trial, Full Access is paid now
+      var pid = "", data = { content_type: "product", currency: "USD" };
+      try {
+        var pr = (result.selectedPackage || {}).webBillingProduct || {};
+        pid = pr.identifier || (result.storeTransaction || {}).productIdentifier || "";
+        data.content_id = pid; data.content_name = pr.title || pid;
+        var m = (pr.currentPrice || {}).amountMicros; if (m) { data.value = m / 1e6; data.currency = pr.currentPrice.currency || "USD"; }
+      } catch (e) {}
+      tt(/full_access/.test(pid) ? "Purchase" : "StartTrial", data);
+      setTimeout(function () { location.href = next; }, 900);   // give the event time to leave before the page changes
     }).catch(function (err) {
       // a closed checkout is not an error: show the plans again
       var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
