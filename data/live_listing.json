@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 14,
+    "ratings": 15,
     "stars": 5,
     "us": true
    },
@@ -50,7 +50,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3592,
+    "ratings": 3599,
     "stars": 4.5,
     "us": false
    },
@@ -117,7 +117,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 14,
+    "ratings": 15,
     "stars": 5,
     "us": true
    },
@@ -137,7 +137,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30634,
+    "ratings": 30639,
     "stars": 4.5,
     "us": false
    },
@@ -167,7 +167,7 @@
     "name": "DMV Permit: Practice Test 2026",
     "subtitle": "Driver's License & CDL Prep",
     "icon": "/img/live/6817308515.png",
-    "ratings": 2,
+    "ratings": 3,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-06T13:35:03+00:00",
- "checkedEpoch": 1796564103
+ "checkedAt": "2026-12-06T14:35:03+00:00",
+ "checkedEpoch": 1796567703
 }
