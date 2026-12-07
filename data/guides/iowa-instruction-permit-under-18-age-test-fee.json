@@ -1,0 +1,90 @@
+{
+  "slug_en": "iowa-instruction-permit-under-18-age-test-fee",
+  "slug_es": "permiso-de-aprendizaje-iowa-menores-edad-examen-costo",
+  "states": ["IA"],
+  "added": "2026-12-06",
+  "checked": "2026-12-06",
+  "search_phrases": ["iowa permit practice test"],
+  "en": {
+    "title": "Iowa Permit Practice Test: Under-18 Age, Tests, Fee",
+    "description": "Iowa teens can get an instruction permit at 14 after passing a knowledge and vision test. See the steps, three ways to test, documents and fee.",
+    "h1": "Iowa Permit Practice Test and Instruction Permit Rules Under 18",
+    "intro": "An <a href=\"/practice/iowa/\">Iowa permit practice test</a> helps you get ready for the knowledge test you must pass to get an instruction permit at age 14. Iowa also requires a vision test and written consent from a parent or guardian, and the permit fee listed by Iowa DOT is $6.",
+    "sections": [
+      {
+        "h2": "What Iowa DOT requires",
+        "body": "<p>The Iowa DOT page for the instruction permit under age 18 lists these requirements:</p><ul><li>Be at least 14 years old.</li><li>Pass the knowledge test and the vision test.</li><li>Have a parent or guardian give written consent. They can do this in person at the DMV, or you can bring the Parent's/Guardian's Written Consent Form (form 430018).</li><li>Show a primary form of identification, proof of residency and proof of your Social Security number.</li></ul><p>Iowa DOT also says you may need to give more information if you have a medical or vision condition that could affect your driving.</p>"
+      },
+      {
+        "h2": "Three ways to take the knowledge test",
+        "body": "<p>Iowa DOT lists three options:</p><ol><li><strong>At a DMV or county treasurer office.</strong> At the DMV you schedule an appointment. For a county treasurer, the DOT says to contact the office.</li><li><strong>At home, with a parent as the proctor.</strong> You need a device connected to the internet, and it cannot be a phone or a tablet. The student must be at least 14. The parent sends the Application to Proctor Knowledge Exam form, which the DOT says may take 7 to 14 days to process. The emailed test link expires after 72 hours. After you pass, you still have to visit a DMV or county treasurer office to be issued the permit.</li><li><strong>At school.</strong> If your school offers it, the test is part of the \"Skip the Trip - DOT Test Program.\"</li></ol><p>The pages we read do not say how many questions are on the real test, which languages it is offered in, or what happens if you fail. Ask Iowa DOT before your visit if you need those answers.</p>"
+      },
+      {
+        "h2": "The fee",
+        "body": "<p>The Iowa DOT fee page lists the Class C instruction permit at $6, valid for 4 years. It also notes a $1.50 credit card processing fee. Fees change, so check the Iowa DOT fee page before you go.</p>"
+      },
+      {
+        "h2": "Study with the driver's manual and practice tests",
+        "body": "<p>Iowa DOT publishes the Iowa Driver's Manual online. The Driver's Manual page also has the practice test and the PDFs in other languages. The English manual is a PDF of the whole book, and it is also split into chapters. Other languages, including Spanish, are listed as archived PDFs on the same page, so the Spanish version may be older than the English one.</p><p>Iowa DOT also has a practice test of 25 questions randomly chosen from sample questions. The DOT page does not give a passing score for the real knowledge test.</p><p>You can also take our <a href=\"/practice/iowa/\">Iowa permit practice test</a>. It is independent practice, not the real test, and DriveDrill is not affiliated with Iowa DOT.</p>"
+      },
+      {
+        "h2": "A simple plan for a parent and teen",
+        "body": "<ol><li>Read the Iowa Driver's Manual together, a chapter at a time.</li><li>Take a practice quiz after each chapter and write down the questions you miss.</li><li>Choose how to test: appointment, at home with a parent proctor, or at school.</li><li>Gather the ID, residency and Social Security proof, plus the consent form if the parent will not be there in person.</li><li>Check the current fee and documents on the Iowa DOT pages before your visit.</li></ol>"
+      }
+    ],
+    "faq": [
+      {"q": "How old do you have to be to get an instruction permit in Iowa?", "a": "Iowa DOT says you must be at least 14 years old for the instruction permit under age 18."},
+      {"q": "Does a parent have to sign?", "a": "Yes. A parent or guardian must give written consent, either in person at the DMV or with the Parent's/Guardian's Written Consent Form (form 430018)."},
+      {"q": "How much is the Iowa instruction permit?", "a": "Iowa DOT lists the Class C instruction permit at $6, valid for 4 years, plus a $1.50 credit card processing fee. Check the DOT fee page for current amounts."},
+      {"q": "Can I take the Iowa knowledge test at home?", "a": "Yes, with a parent as proctor, on a computer or other device that is not a phone or tablet. The parent must send an application first, and you still visit a DMV or county treasurer to get the permit."},
+      {"q": "Is the Iowa practice test the real test?", "a": "No. Iowa DOT's practice test uses 25 questions drawn from sample questions. Our practice quiz is also independent practice and not the real test."}
+    ],
+    "sources": [
+      {"name": "Iowa DOT: Instruction Permit for Under Age 18", "url": "https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/under-18-permit-license-or-id/instruction-permit-under-age-18"},
+      {"name": "Iowa DOT: Driver's License Fees", "url": "https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/fees"},
+      {"name": "Iowa DOT: Manuals and Practice Tests", "url": "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests"},
+      {"name": "Iowa DOT: Driver's Manual", "url": "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests/drivers-manual"}
+    ]
+  },
+  "es": {
+    "title": "Examen de práctica del permiso de Iowa: edad y costo",
+    "description": "En Iowa puedes obtener el permiso de aprendizaje a los 14 años si apruebas el examen teórico y el de la vista. Pasos, formas de examinarte y costo.",
+    "h1": "Examen de práctica del permiso de Iowa y requisitos para menores de 18",
+    "intro": "Un <a href=\"/es/iowa/\">examen de práctica del permiso de Iowa</a> te ayuda a prepararte para el examen teórico que debes aprobar para obtener el permiso de aprendizaje a los 14 años. Iowa también pide el examen de la vista y el consentimiento por escrito de un padre, madre o tutor, y el Departamento de Transporte de Iowa (Iowa DOT) indica una tarifa de $6.",
+    "sections": [
+      {
+        "h2": "Qué requiere Iowa DOT",
+        "body": "<p>La página de Iowa DOT sobre el permiso de aprendizaje para menores de 18 años lista estos requisitos:</p><ul><li>Tener al menos 14 años.</li><li>Aprobar el examen teórico y el examen de la vista.</li><li>Que un padre, madre o tutor dé su consentimiento por escrito. Puede hacerlo en persona en el DMV, o tú puedes llevar el formulario de consentimiento por escrito (formulario 430018).</li><li>Mostrar una identificación principal, prueba de residencia y prueba de tu número de Seguro Social.</li></ul><p>Iowa DOT también dice que quizá debas dar más información si tienes una condición médica o de la vista que pueda afectar tu manejo.</p>"
+      },
+      {
+        "h2": "Tres formas de hacer el examen teórico",
+        "body": "<p>Iowa DOT menciona tres opciones:</p><ol><li><strong>En una oficina del DMV o del tesorero del condado.</strong> En el DMV programas una cita. Para el tesorero del condado, el DOT indica que contactes a la oficina.</li><li><strong>En casa, con uno de tus padres como supervisor.</strong> Necesitas un dispositivo con internet que no sea un teléfono ni una tableta. El estudiante debe tener al menos 14 años. El padre o la madre envía el formulario de solicitud para supervisar el examen, que según el DOT puede tardar de 7 a 14 días en procesarse. El enlace del examen que llega por correo vence a las 72 horas. Después de aprobar, igual debes ir a una oficina del DMV o del tesorero del condado para que te emitan el permiso.</li><li><strong>En la escuela.</strong> Si tu escuela lo ofrece, el examen forma parte del programa de exámenes del DOT en la escuela, llamado \"Skip the Trip - DOT Test Program\".</li></ol><p>Las páginas que revisamos no dicen cuántas preguntas tiene el examen real, en qué idiomas se ofrece ni qué pasa si no apruebas. Pregunta a Iowa DOT antes de ir si necesitas esas respuestas.</p>"
+      },
+      {
+        "h2": "El costo",
+        "body": "<p>La página de tarifas de Iowa DOT indica que el permiso de aprendizaje Clase C cuesta $6 y es válido por 4 años. También menciona un cargo de $1.50 por pagar con tarjeta de crédito. Las tarifas cambian, así que revisa la página de tarifas de Iowa DOT antes de ir.</p>"
+      },
+      {
+        "h2": "Estudia con el manual y con exámenes de práctica",
+        "body": "<p>Iowa DOT publica en línea el Manual del conductor de Iowa. La página del manual del conductor también tiene el examen de práctica y los PDF en otros idiomas. La versión en inglés es un PDF del libro completo, y también está dividida por capítulos. Los otros idiomas, incluido el español, aparecen como PDF archivados en la misma página, así que la versión en español puede ser más antigua que la de inglés.</p><p>Iowa DOT también tiene un examen de práctica de 25 preguntas elegidas al azar de preguntas de muestra. La página del DOT no da un puntaje aprobatorio para el examen teórico real.</p><p>También puedes usar nuestro <a href=\"/es/iowa/\">examen de práctica del permiso de Iowa</a>. Es práctica independiente, no el examen real, y DriveDrill no está afiliado a Iowa DOT.</p>"
+      },
+      {
+        "h2": "Un plan sencillo para padres y adolescentes",
+        "body": "<ol><li>Lean juntos el Manual del conductor de Iowa, un capítulo a la vez.</li><li>Haz un cuestionario de práctica después de cada capítulo y anota las preguntas que falles.</li><li>Elige cómo presentar el examen: con cita, en casa con un padre como supervisor, o en la escuela.</li><li>Reúne la identificación, la prueba de residencia y la del Seguro Social, y el formulario de consentimiento si el padre o la madre no irá en persona.</li><li>Revisa la tarifa y los documentos actuales en las páginas de Iowa DOT antes de tu visita.</li></ol>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Qué edad se necesita para el permiso de aprendizaje en Iowa?", "a": "Iowa DOT indica que debes tener al menos 14 años para el permiso de aprendizaje para menores de 18."},
+      {"q": "¿Tiene que firmar un padre?", "a": "Sí. Un padre, madre o tutor debe dar su consentimiento por escrito, en persona en el DMV o con el formulario de consentimiento (formulario 430018)."},
+      {"q": "¿Cuánto cuesta el permiso de aprendizaje de Iowa?", "a": "Iowa DOT indica $6 para el permiso Clase C, válido por 4 años, más $1.50 por pagar con tarjeta de crédito. Revisa la página de tarifas del DOT para ver los montos actuales."},
+      {"q": "¿Puedo hacer el examen teórico de Iowa en casa?", "a": "Sí, con uno de tus padres como supervisor, en una computadora u otro dispositivo que no sea teléfono ni tableta. El padre o la madre debe enviar primero una solicitud, y tú igual vas a una oficina del DMV o del tesorero del condado para recibir el permiso."},
+      {"q": "¿El examen de práctica de Iowa es el examen real?", "a": "No. El examen de práctica de Iowa DOT usa 25 preguntas tomadas de preguntas de muestra. Nuestro cuestionario también es práctica independiente y no es el examen real."}
+    ],
+    "sources": [
+      {"name": "Iowa DOT: permiso de aprendizaje para menores de 18 años (en inglés)", "url": "https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/under-18-permit-license-or-id/instruction-permit-under-age-18"},
+      {"name": "Iowa DOT: tarifas de licencias de conducir (en inglés)", "url": "https://iowadot.gov/drivers-licenses-ids/get-or-renew-drivers-licenses-ids-permits/fees"},
+      {"name": "Iowa DOT: manuales y exámenes de práctica (en inglés)", "url": "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests"},
+      {"name": "Iowa DOT: manual del conductor (en inglés)", "url": "https://iowadot.gov/drivers-licenses-ids/driver-education/manuals-practice-tests/drivers-manual"}
+    ]
+  }
+}
