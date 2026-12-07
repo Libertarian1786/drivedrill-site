@@ -18,7 +18,7 @@
     "sections": [
       {
         "h2": "What the Oregon permit test looks like",
-        "body": "<p>Oregon DMV says the test has <strong>35 multiple-choice questions</strong>. It is the same count whether you test online or in an office. The test is for the Class C (regular, non-commercial) license, and the Oregon Driver Manual covers it.</p><p>The DMV pages we read do not state a passing score. Ask the DMV before test day.</p><p>Drivers who are 15, 16 or 17 get a permit called a Provisional Instruction Permit. At a DMV office the test is taken on a touch screen computer.</p>"
+        "body": "<p>Oregon DMV says the test has <strong>35 multiple-choice questions</strong>. It is the same count whether you test online or in an office. The test is for the Class C (regular, non-commercial) license, and the Oregon Driver Manual covers it.</p><p>You must answer 28 of the 35 questions correctly to pass, according to the Oregon Driver Manual. Ask the DMV before test day.</p><p>Drivers who are 15, 16 or 17 get a permit called a Provisional Instruction Permit. At a DMV office the test is taken on a touch screen computer.</p>"
       },
       {
         "h2": "Where you can take it",
@@ -48,7 +48,7 @@
       },
       {
         "q": "What score do I need to pass the Oregon permit test?",
-        "a": "The DMV pages we read do not state a passing score. Check with Oregon DMV before your test."
+        "a": "You must answer 28 of the 35 questions correctly to pass, according to the Oregon Driver Manual. Check with Oregon DMV before your test."
       },
       {
         "q": "How much does the Oregon knowledge test cost?",
@@ -75,6 +75,10 @@
       {
         "name": "Oregon DMV: Manuals & Publications",
         "url": "https://www.oregon.gov/odot/DMV/Pages/form/manuals.aspx"
+      },
+      {
+        "name": "Oregon Driver Manual: Testing",
+        "url": "https://www.oregon.gov/odot/DMV/Pages/Online_Manual/Testing.aspx"
       }
     ]
   },
@@ -86,7 +90,7 @@
     "sections": [
       {
         "h2": "Cómo es el examen del permiso de Oregon",
-        "body": "<p>El DMV de Oregon indica que el examen tiene <strong>35 preguntas de opción múltiple</strong>. Son las mismas 35 si lo haces en línea o en una oficina. El examen es para la licencia Clase C (la común, no comercial), y el Manual del conductor de Oregon lo cubre.</p><p>Las páginas del DMV que revisamos no indican un puntaje para aprobar. Pregunta al DMV antes del día del examen.</p><p>Los conductores de 15, 16 o 17 años reciben un permiso llamado permiso provisional de aprendizaje (\"Provisional Instruction Permit\"). En la oficina, el examen se hace en una computadora con pantalla táctil.</p>"
+        "body": "<p>El DMV de Oregon indica que el examen tiene <strong>35 preguntas de opción múltiple</strong>. Son las mismas 35 si lo haces en línea o en una oficina. El examen es para la licencia Clase C (la común, no comercial), y el Manual del conductor de Oregon lo cubre.</p><p>Debes responder correctamente 28 de las 35 preguntas para aprobar, según el Manual del Conductor de Oregon. Pregunta al DMV antes del día del examen.</p><p>Los conductores de 15, 16 o 17 años reciben un permiso llamado permiso provisional de aprendizaje (\"Provisional Instruction Permit\"). En la oficina, el examen se hace en una computadora con pantalla táctil.</p>"
       },
       {
         "h2": "Dónde puedes hacerlo",
@@ -116,7 +120,7 @@
       },
       {
         "q": "¿Qué puntaje necesito para aprobar el examen del permiso de Oregon?",
-        "a": "Las páginas del DMV que revisamos no indican un puntaje para aprobar. Consulta con el DMV de Oregon antes de tu examen."
+        "a": "Debes responder correctamente 28 de las 35 preguntas para aprobar, según el Manual del Conductor de Oregon. Consulta con el DMV de Oregon antes de tu examen."
       },
       {
         "q": "¿Cuánto cuesta el examen teórico de Oregon?",
@@ -143,6 +147,10 @@
       {
         "name": "DMV de Oregon: manuales y publicaciones (en inglés)",
         "url": "https://www.oregon.gov/odot/DMV/Pages/form/manuals.aspx"
+      },
+      {
+        "name": "Manual del Conductor de Oregon: exámenes (en inglés)",
+        "url": "https://www.oregon.gov/odot/DMV/Pages/Online_Manual/Testing.aspx"
       }
     ]
   }
