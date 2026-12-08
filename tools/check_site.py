@@ -16,8 +16,10 @@ Checks every published page of drivedrill.app before it is pushed. Standard libr
     pass-rate claim ("pass rate", "95% pass", "95 percent pass", "tasa de aprobación") on any
     page, the legal pages included; and no "gratis" in a Spanish title or description. The one
     exception: the approved price and trial strings in ALLOWED_COPY, in exactly that form
-  * the old Pass Guarantee addresses (/guarantee/, /es/garantia/ and the two CDL Prep ones) are
-    noindex redirect stubs, like /cdl/ (2026-11-26: the guarantee is gone)
+  * the Pass Guarantee: /guarantee/ and /es/garantia/ exist, link to each other, keep their
+    title and description under 160 characters; every selling page carries the one-line
+    guarantee note linking to the guarantee page in its own language, and the terms and
+    support pages link to it
   * every page can be reached from the home page by following links (no orphan pages)
   * structured data: every JSON-LD block parses; state pages carry FAQPage (questions and answers
     visible on the page) and BreadcrumbList (items are pages of this site); the app pages carry a
@@ -62,25 +64,32 @@ ES_LEGAL = {"/es/privacidad/", "/es/terminos/", "/es/soporte/", "/es/desbloquear
 # landing pages instead of the home page. Their legal pages, like DriveDrill's, carry no App Store button, and none
 # of the ten may say "DriveDrill" in its visible text, title or meta tags (the domain in addresses is fine).
 CDL_PREP = {"en": "/cdl-prep/", "es": "/es/cdl-prep/"}
+# 2026-12-08: the DriveDrill Pass Guarantee pages are back (the app is paid again and its plans screen links to them).
+# The two CDL Prep guarantee addresses stay noindex redirect stubs to the CDL Prep home pages, as since 2026-11-26.
+GUARANTEE_STUBS = {"/cdl-prep/guarantee/": "/cdl-prep/", "/es/cdl-prep/garantia/": "/es/cdl-prep/"}  # stub -> its canonical
 CDL_PREP_LEGAL = {"/cdl-prep/privacy/", "/cdl-prep/terms/", "/cdl-prep/support/",
                   "/es/cdl-prep/privacidad/", "/es/cdl-prep/terminos/", "/es/cdl-prep/soporte/"}
 CDL_PREP_PAGES = set(CDL_PREP.values()) | CDL_PREP_LEGAL
-# 2026-11-26 (owner: "Remove the pass guarantee"): the app is free, so there is no Pass Guarantee. Its four
-# old addresses are noindex redirect stubs to the matching home page, linked from nowhere.
-GUARANTEE_STUBS = {"/guarantee/": "/", "/es/garantia/": "/es/", "/cdl-prep/guarantee/": "/cdl-prep/",
-                   "/es/cdl-prep/garantia/": "/es/cdl-prep/"}  # stub -> the page its canonical names
+# The Pass Guarantee page in each language, and the one-line note every selling page carries
+# under its first App Store button.
+GUARANTEE = {"en": "/guarantee/", "es": "/es/garantia/"}
+GUARANTEE_LINE = {
+    "en": "Pass Guarantee: pass your knowledge test or get your money back.",
+    "es": "Garantía de aprobación: apruebas tu examen de conocimientos o te devolvemos tu dinero.",
+}
 # 2026-11-20 (owner, DriveDrill 2.0): CDL leaves DriveDrill (it becomes its own app later). /cdl/ and /es/cdl/ are
 # noindex redirect stubs to the home pages, linked from nowhere (the old pages are in git history and on branch
 # cdl-pages-archive), so they are not selling pages any more.
 CDL_STUBS = {"/cdl/", "/es/cdl/"}
-STUBS = CDL_STUBS | set(GUARANTEE_STUBS)
 SELLING = {"/": "en", "/motorcycle/": "en", "/parents/": "en",
            "/es/": "es", "/es/motocicleta/": "es", "/es/padres/": "es"}
-PRICE_FREE = set(SELLING) | {"/practice/"}
+STUBS = CDL_STUBS | set(GUARANTEE_STUBS)
+PRICE_FREE = set(SELLING) | {"/practice/"} | set(GUARANTEE.values())
 REQUIRED = PRICE_FREE | LEGACY | ES_LEGAL | CDL_PREP_PAGES  # hand-written pages that must exist
 STATE_PAGE = re.compile(r"/practice/[a-z-]+/|/es/[a-z-]+/")  # generated quiz pages (minus NOT_STATE)
 NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/", "/es/guias/"}  # 2026-12-05: /es/guias/ = guide list (tools/guides.py); 2026-11-27: hidden search-order page, not a state page
 STATE_SLUGS_MIN = 51
+HEAD_MAX = 160                        # characters, for the guarantee pages' title and description
 
 # Structured data (JSON-LD). Every block must parse and name schema.org and a @type. The state
 # pages carry FAQPage (whose questions must be on the page, visibly) and BreadcrumbList (whose
@@ -119,17 +128,20 @@ ALLOWED_COPY = (
     # 2026-10-30 owner ("everything set for now to 0.99 not wait" + "one time purchase"): one-time $0.99 only, no weekly.
     # 2026-10-31 owner ("Set prices and paywall to that", car and moto the same): weekly plans back.
     # 2026-11-11 owner ("Yes" to matching the app): car Full Access is $44.99 (full_access_4499, app and web checkout).
-    "Weekly $7.99, 3-day free trial · Full Access $44.99 - Paid Once - No Subscription",
+    # 2026-12-08 owner ("Fix the website to be accurate to the product we currently offer"): the weekly price changes with
+    # price tests (car $9.99 since 12-06, was $19.99; motorcycle $19.99; parent web link $7.99), so the rows name the
+    # weekly plan and its trial without an amount; the app and Apple's sheet show the price. Full Access stays $44.99.
+    "Weekly, 3-day free trial · Full Access $44.99 - Paid Once - No Subscription",
     # 2026-11-20 owner: the green trial pill of the 2.0 store picture 1 ("3-Day Free Trial · Cancel Anytime", Spanish in
     # sentence case) + "Also fix the website with the latest marketing": the same line under the hero App Store button.
     "3-Day Free Trial · Cancel Anytime",
     "Prueba gratis de 3 días · Cancela cuando quieras",
     "CDL Weekly $9.99, 3-day free trial · CDL Full Access $35.99 - Paid Once - No Subscription",
     # 2026-11-11 owner ("I want moto to be the same as the car pricing wise", "Make everything consistent"): Motorcycle Full Access $44.99.
-    "Motorcycle Weekly $7.99, 3-day free trial · Motorcycle Full Access $44.99 - Paid Once - No Subscription",
-    "Semanal $7.99, 3 días gratis · Acceso total $44.99 - Pago único - Sin suscripción",
+    "Motorcycle Weekly, 3-day free trial · Motorcycle Full Access $44.99 - Paid Once - No Subscription",
+    "Semanal, 3 días gratis · Acceso total $44.99 - Pago único - Sin suscripción",
     "CDL semanal $9.99, 3 días gratis · Acceso total de CDL $35.99 - Pago único - Sin suscripción",
-    "Motocicleta semanal $7.99, 3 días gratis · Acceso total de motocicleta $44.99 - Pago único - Sin suscripción",
+    "Motocicleta semanal, 3 días gratis · Acceso total de motocicleta $44.99 - Pago único - Sin suscripción",
     # 2026-11-21 (owner approved the CDL Prep pages with these plans): CDL Prep's terms (/cdl-prep/terms/, /es/cdl-prep/terminos/).
     "CDL Prep Weekly: $9.99 per week after a 3-day free trial",
     "CDL Prep semanal: $9.99 por semana después de 3 días gratis",
@@ -546,11 +558,45 @@ def main(argv: list[str] | None = None) -> int:
                 if re.search(r"\bgratis\b", head_text, re.I):
                     errors.append(f"{path}: 'gratis' in the title or description")
 
+    # --- the Pass Guarantee pages, and the links that lead to them
+    def links_to(src: str, dst: str) -> bool:
+        page = pages.get(src)
+        for tag, attr, value, _ in (page.links if page else []):
+            if tag == "a" and attr == "href":
+                r = resolve(src, value)
+                if r and r[0] == dst:
+                    return True
+        return False
+
     for path in sorted(REQUIRED - set(pages)):
         errors.append(f"{path}: this page is missing")
+    for lang, path in GUARANTEE.items():
+        p = pages.get(path)
+        if p is None:
+            continue
+        if p.html_lang != lang:
+            errors.append(f"{path}: <html lang> is {p.html_lang!r}, want {lang!r}")
+        for what, value in (("title", p.titles[0] if p.titles else ""),
+                            ("description", p.meta.get("description", ""))):
+            if len(value) >= HEAD_MAX:
+                errors.append(f"{path}: {what} is {len(value)} characters (keep it under {HEAD_MAX})")
+        twin = GUARANTEE["es" if lang == "en" else "en"]
+        if not links_to(path, twin):
+            errors.append(f"{path}: no link to its twin {twin}")
+    for path, lang in SELLING.items():
+        if path not in pages:
+            continue
+        if not links_to(path, GUARANTEE[lang]):
+            errors.append(f"{path}: no link to the Pass Guarantee page {GUARANTEE[lang]}")
+        if GUARANTEE_LINE[lang] not in re.sub(r"\s+", " ", pages[path].text):
+            errors.append(f"{path}: the one-line Pass Guarantee note is missing or reworded "
+                          f"(want {GUARANTEE_LINE[lang]!r})")
+    for path, lang in (("/terms.html", "en"), ("/support.html", "en"), ("/es/terminos/", "es"), ("/es/soporte/", "es")):
+        if path in pages and not links_to(path, GUARANTEE[lang]):
+            errors.append(f"{path}: no link to the Pass Guarantee page {GUARANTEE[lang]}")
     for path in sorted(GUARANTEE_STUBS):
         if path in pages and not pages[path].noindex:
-            errors.append(f"{path}: the old Pass Guarantee address must stay a noindex redirect stub")
+            errors.append(f"{path}: the old CDL Prep Pass Guarantee address must stay a noindex redirect stub")
 
     # --- every page can be reached from the home page by following links
     reachable, todo = ({"/"}, ["/"]) if "/" in pages else (set(), [])
@@ -613,6 +659,9 @@ def main(argv: list[str] | None = None) -> int:
         elif sitemap_hreflang.get(loc) and sitemap_hreflang[loc] != pages[r[0]].hreflang:
             errors.append(f"sitemap.xml: {loc} hreflang {sitemap_hreflang[loc]} does not match "
                           f"the page's own {pages[r[0]].hreflang}")
+    for path in GUARANTEE.values():
+        if not sitemap_hreflang.get(SITE + path):
+            errors.append(f"sitemap.xml: {SITE + path} has no hreflang pair")
     want = {SITE + path for path, p in pages.items() if p.canonical and not p.noindex} | {
         SITE + x for x in LEGACY if x in pages and not pages[x].noindex}
     for missing in sorted(want - set(locs)):
@@ -632,7 +681,8 @@ def main(argv: list[str] | None = None) -> int:
     links = sum(len(p.links) for p in pages.values())
     print(f"check_site: {len(pages)} pages parsed ({len(reachable)} reachable from the home page), "
           f"{links} links checked, {len(locs)} sitemap URLs, "
-          f"{len(en_states)} English + {len(es_states)} Spanish state pages, {sellers} pages with a store button")
+          f"{len(en_states)} English + {len(es_states)} Spanish state pages, {sellers} pages with a store button, "
+          f"Pass Guarantee pages {' + '.join(GUARANTEE.values())}")
     if errors:
         print(f"check_site: {len(errors)} problem(s):")
         for e in errors:

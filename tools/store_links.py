@@ -32,10 +32,10 @@ APP_STORE = "https://apps.apple.com/us/app/id6813140105"
 CDL_PREP_APP_STORE = "https://apps.apple.com/app/id6837504063"
 
 STORE_LINKS = {
-    "car": APP_STORE,            # home page, /practice/, /practice/<state>/
+    "car": APP_STORE,            # home page, /practice/, /practice/<state>/, /guarantee/
     "cdl": APP_STORE,            # /cdl/
     "motorcycle": APP_STORE,     # /motorcycle/
-    "es-car": APP_STORE,         # /es/, /es/<state>/
+    "es-car": APP_STORE,         # /es/, /es/<state>/, /es/garantia/
     "es-cdl": APP_STORE,         # /es/cdl/
     "es-motorcycle": APP_STORE,  # /es/motocicleta/
     # 2026-11-11 (owner): the hidden /rate/ page, reached only by its QR code: install, then Apple's review screen
@@ -45,8 +45,8 @@ STORE_LINKS = {
     # swaps this for an App Store search link, so the download comes from a search
     "find-get": APP_STORE,
     "find-get-es": APP_STORE,
-    "cdl-prep": CDL_PREP_APP_STORE,     # /cdl-prep/
-    "es-cdl-prep": CDL_PREP_APP_STORE,  # /es/cdl-prep/
+    "cdl-prep": CDL_PREP_APP_STORE,     # /cdl-prep/, /cdl-prep/guarantee/
+    "es-cdl-prep": CDL_PREP_APP_STORE,  # /es/cdl-prep/, /es/cdl-prep/garantia/
 }
 
 A_TAG = re.compile(r"<a\b[^>]*>", re.IGNORECASE)
