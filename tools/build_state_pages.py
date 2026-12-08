@@ -472,7 +472,8 @@ def spanish_test_en(state: dict) -> str:
     name, agency = esc(state["stateName"]), esc(state["agency"])
     test = state.get("spanishTest") or {}
     a = test.get("knowledgeTestInSpanish")
-    check = f" Languages can change, so check with the {name} {agency} before test day."
+    check = (f" Languages can change, so check with {'' if state['agency'] in ('PennDOT', 'WYDOT') else 'the '}"
+             f"{esc(agency_name(state))} before test day.")
     if a == "yes":
         text = f"An official {name} source names Spanish for the knowledge test." + check
     elif a == "online":

@@ -128,7 +128,9 @@ def words_en(state: dict, key: str, count: int) -> dict:
             crumb=f"{name} full practice exam",
             chip=f"Full exam: {q} questions",
             facts=(f"{q} questions", "scored in parts" if parts else f"pass with {p}"),
-            sub=(f"{intro} This practice exam is the same length. Pick an answer to see if you got it right, "
+            sub=(f"{intro} " + ("This practice exam has the same number of questions, but it is not split into parts "
+                                "and has no road-sign pictures. " if parts else "This practice exam is the same length. ")
+                 + f"Pick an answer to see if you got it right, "
                  f"and why. None of these questions is in practice tests 1 to 4."),
             quiz_words=f"""  var T = {{
     progress: function (a, c, t) {{
@@ -181,7 +183,9 @@ def words_es(state: dict, n_: "es.Names", key: str, count: int) -> dict:
             crumb=f"Examen completo de práctica {de}",
             chip=f"Examen completo: {q} preguntas",
             facts=(f"{q} preguntas", "se califica por partes" if parts else f"apruebas con {p}"),
-            sub=(f"{intro} Este examen de práctica tiene la misma extensión. Elige una respuesta para ver si "
+            sub=(f"{intro} " + ("Este examen de práctica tiene el mismo número de preguntas, pero no está dividido en "
+                                "partes y no tiene imágenes de señales. " if parts else "Este examen de práctica tiene la misma extensión. ")
+                 + f"Elige una respuesta para ver si "
                  f"acertaste, con una explicación. Ninguna de estas preguntas está en los exámenes de práctica 1 a 4."),
             quiz_words=f"""  var T = {{
     progress: function (a, c, t) {{
