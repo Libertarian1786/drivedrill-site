@@ -110,29 +110,32 @@ def words_en(state: dict, key: str, count: int) -> dict:
     name, short, agency = state["stateName"], en.short_name(state), state["agency"]
     if key == "full-exam":
         q, p = state["examQuestionCount"], state["passScore"]
+        parts = bool(state.get("sections"))  # scored in parts (GA, NY, VA): one pass number would mislead
+        notes = (state.get("notes") or "").strip()
+        intro = (esc(notes) if parts else en.format_intro(state) if notes and state.get("examFormatVerified") else
+                 f"{esc(en.subj(state))}'s permit knowledge test is {q} questions, and you need {p} correct to pass.")
+        passing = "" if parts else f", pass with {p}"
+        verdict = "''" if parts else f"(c >= {p} ? 'That is a pass: you needed {p}.' : 'You need {p} to pass. Try it again.')"
         return dict(
             title=en.fit([f"{name} Full Permit Practice Exam: {q} Questions | DriveDrill",
                           f"{name} Full Permit Practice Exam | DriveDrill",
                           f"{short} Full Permit Practice Exam | DriveDrill",
                           f"{short} Full Permit Practice Exam"], en.TITLE_MAX, "title"),
-            desc=en.fit([f"Full-length {name} permit practice exam: {q} questions, pass with {p}, the same length as the {agency} knowledge test. Every answer explained.",
-                         f"Full-length {name} permit practice exam: {q} questions, pass with {p}, like the real knowledge test. Every answer explained.",
-                         f"Full-length {short} permit practice exam: {q} questions, pass with {p}. Every answer explained."],
+            desc=en.fit([                         f"Full-length {name} permit practice exam: {q} questions{passing}. Every answer explained.",
+                         f"Full-length {short} permit practice exam: {q} questions{passing}. Every answer explained."],
                         en.DESCRIPTION_MAX, "description"),
             h1=f"{esc(short)} full permit practice exam",
             crumb=f"{name} full practice exam",
             chip=f"Full exam: {q} questions",
-            facts=(f"{q} questions", f"pass with {p}"),
-            h2=f"{esc(name)} full-length practice exam: {q} questions, pass with {p}",
-            sub=(f"The same length as {esc(en.poss(state))} {esc(agency)} knowledge test: {q} questions, and you need "
-                 f"{p} correct to pass. Pick an answer to see if you got it right, and why. None of these "
-                 f"questions is in practice tests 1 to 4."),
+            facts=(f"{q} questions", "scored in parts" if parts else f"pass with {p}"),
+            sub=(f"{intro} This practice exam is the same length. Pick an answer to see if you got it right, "
+                 f"and why. None of these questions is in practice tests 1 to 4."),
             quiz_words=f"""  var T = {{
     progress: function (a, c, t) {{
       return a + ' of ' + t + ' answered' + (a > 0 ? ' \\u00b7 ' + c + ' correct so far' : '');
     }},
     done: function (c, t) {{
-      return 'You got ' + c + ' of ' + t + ' correct. ' + (c >= {p} ? 'That is a pass: you needed {p}.' : 'You need {p} to pass. Try it again.');
+      return 'You got ' + c + ' of ' + t + ' correct. ' + {verdict};
     }},
     right: 'Correct.',
     wrong: 'Not quite.'
@@ -143,14 +146,13 @@ def words_en(state: dict, key: str, count: int) -> dict:
                       f"{name} Permit Practice Test {n} | DriveDrill",
                       f"{short} Permit Practice Test {n} | DriveDrill",
                       f"{short} Permit Practice Test {n}"], en.TITLE_MAX, "title"),
-        desc=en.fit([f"{name} permit practice test {n} of 4 for 2026: {count} more questions, every answer explained. None repeats from the other tests. No sign-up.",
-                     f"{short} permit practice test {n} of 4 for 2026: {count} more questions, every answer explained. No sign-up."],
+        desc=en.fit([f"{name} permit practice test {n} for 2026: {count} more questions, every answer explained. None repeats from the other tests. No sign-up.",
+                     f"{short} permit practice test {n} for 2026: {count} more questions, every answer explained. No sign-up."],
                     en.DESCRIPTION_MAX, "description"),
         h1=f"{esc(short)} permit practice test {n}",
         crumb=f"{name} practice test {n}",
         chip=f"Practice test {n}",
         facts=(f"{count} questions", "every answer explained"),
-        h2=f"{esc(name)} permit practice test {n}: {count} questions",
         sub=(f"{count} more questions from DriveDrill's {len(state['questions'])}-question {esc(name)} bank. "
              f"Pick an answer to see if you got it right, and why. None of them is in the other {esc(name)} tests."),
         quiz_words=en.QUIZ_WORDS_EN)
@@ -160,29 +162,33 @@ def words_es(state: dict, n_: "es.Names", key: str, count: int) -> dict:
     de = n_.de
     if key == "full-exam":
         q, p = state["examQuestionCount"], state["passScore"]
+        parts = bool(state.get("sections"))
+        notes = (state.get("notes") or "").strip()
+        intro = (esc(es.spanish_note(state)) if parts else es.format_intro(state, n_) if notes and state.get("examFormatVerified") else
+                 esc(f"El examen de conocimientos {de} tiene {q} preguntas y hay que contestar bien {p} para aprobar."))
+        passing = "" if parts else f", apruebas con {p}"
+        verdict = "''" if parts else f"(c >= {p} ? 'Aprobaste: necesitabas {p}.' : 'Necesitas {p} para aprobar. Inténtalo otra vez.')"
         return dict(
             title=en.fit([f"Examen completo de práctica {de}: {q} preguntas | DriveDrill",
                           f"Examen completo de práctica {de} | DriveDrill",
                           f"Examen completo de práctica {de}",
                           f"Examen completo {de}"], en.TITLE_MAX, "Spanish title"),
-            desc=en.fit([f"Examen completo de práctica del permiso {de}, en español: {q} preguntas, apruebas con {p}, como el examen de conocimientos real. Cada respuesta explicada.",
-                         f"Examen completo de práctica del permiso {de}: {q} preguntas, apruebas con {p}. Cada respuesta explicada.",
-                         f"Examen completo de práctica {de}: {q} preguntas, apruebas con {p}."],
+            desc=en.fit([f"Examen completo de práctica del permiso {de}, en español: {q} preguntas{passing}. Cada respuesta explicada.",
+                         f"Examen completo de práctica del permiso {de}: {q} preguntas{passing}. Cada respuesta explicada.",
+                         f"Examen completo de práctica {de}: {q} preguntas{passing}."],
                         en.DESCRIPTION_MAX, "Spanish description"),
             h1=f"Examen completo de práctica {esc(de)}",
             crumb=f"Examen completo de práctica {de}",
             chip=f"Examen completo: {q} preguntas",
-            facts=(f"{q} preguntas", f"apruebas con {p}"),
-            h2=f"Examen completo de práctica {esc(de)}: {q} preguntas, apruebas con {p}",
-            sub=(f"Tiene la misma extensión que el examen de conocimientos {esc(de)}: {q} preguntas, y hay que "
-                 f"contestar bien {p} para aprobar. Elige una respuesta para ver si acertaste, con una explicación. "
-                 f"Ninguna de estas preguntas está en los exámenes de práctica 1 a 4."),
+            facts=(f"{q} preguntas", "se califica por partes" if parts else f"apruebas con {p}"),
+            sub=(f"{intro} Este examen de práctica tiene la misma extensión. Elige una respuesta para ver si "
+                 f"acertaste, con una explicación. Ninguna de estas preguntas está en los exámenes de práctica 1 a 4."),
             quiz_words=f"""  var T = {{
     progress: function (a, c, t) {{
       return a + ' de ' + t + ' respondidas' + (a > 0 ? ' \\u00b7 ' + c + (c === 1 ? ' correcta' : ' correctas') + ' hasta ahora' : '');
     }},
     done: function (c, t) {{
-      return 'Acertaste ' + c + ' de ' + t + '. ' + (c >= {p} ? 'Aprobaste: necesitabas {p}.' : 'Necesitas {p} para aprobar. Inténtalo otra vez.');
+      return 'Acertaste ' + c + ' de ' + t + '. ' + {verdict};
     }},
     right: 'Correcto.',
     wrong: 'Esta vez no.'
@@ -192,15 +198,14 @@ def words_es(state: dict, n_: "es.Names", key: str, count: int) -> dict:
         title=en.fit([f"Examen de práctica {n} del permiso {de} | DriveDrill",
                       f"Examen de práctica {n} {de} | DriveDrill",
                       f"Examen de práctica {n} {de}"], en.TITLE_MAX, "Spanish title"),
-        desc=en.fit([f"Examen de práctica {n} de 4 del permiso {de}, en español: {count} preguntas más, con cada respuesta explicada. Ninguna se repite. Sin registrarte.",
-                     f"Examen de práctica {n} de 4 del permiso {de}: {count} preguntas más, con cada respuesta explicada.",
-                     f"Examen de práctica {n} de 4 {de}: {count} preguntas más, cada respuesta explicada."],
+        desc=en.fit([f"Examen de práctica {n} del permiso {de}, en español: {count} preguntas más, con cada respuesta explicada. Ninguna se repite. Sin registrarte.",
+                     f"Examen de práctica {n} del permiso {de}: {count} preguntas más, con cada respuesta explicada.",
+                     f"Examen de práctica {n} {de}: {count} preguntas más, cada respuesta explicada."],
                     en.DESCRIPTION_MAX, "Spanish description"),
         h1=f"Examen de práctica {n} del permiso {esc(de)}",
         crumb=f"Examen de práctica {n} {de}",
         chip=f"Examen de práctica {n}",
         facts=(f"{count} preguntas", "cada respuesta explicada"),
-        h2=f"Examen de práctica {n} del permiso {esc(de)}: {count} preguntas",
         sub=(f"{count} preguntas más del banco de {len(state['questions'])} preguntas {esc(de)} en DriveDrill. "
              f"Elige una respuesta para ver si acertaste, con una explicación. Ninguna está en los otros exámenes "
              f"de práctica {esc(de)}."),
@@ -290,13 +295,13 @@ def render_en(state: dict, key: str, questions: list[dict], keys: list[str]) -> 
 {chips_en(state, keys, key)}
       <div class="after-quiz">
         <p>
-          Official source: <a href="{esc(state['handbookURL'])}">{esc(name)} {esc(agency)} driver handbook</a>
+          Official source: <a href="{esc(state['handbookURL'])}">{esc(en.agency_name(state))} driver handbook</a>
           &mdash; always the authoritative reference for current rules.
         </p>
         <p class="disclaimer">
           These practice questions are written in the style of {esc(en.poss(state))} knowledge test and
           are not official test questions. DriveDrill is an independent study app and is not
-          affiliated with, endorsed by, or connected to the {esc(name)} {esc(agency)} or any other
+          affiliated with, endorsed by, or connected to {'' if agency in ('PennDOT', 'WYDOT') else 'the '}{esc(en.agency_name(state))} or any other
           state agency.
         </p>
       </div>

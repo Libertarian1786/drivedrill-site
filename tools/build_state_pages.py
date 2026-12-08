@@ -186,6 +186,13 @@ def extract_content(ref: str) -> Path:
     return tmp / CONTENT_IN_REPO
 
 
+# 2026-12-08: packs whose test length and pass score are wrong at APP_REF. The site then prints no numbers from
+# the pack for that state; data/state_facts/<slug>.json carries the official ones. Nevada: the pack says 50
+# questions, 40 to pass; dmv.nv.gov/wtestteens.htm and /wtestadult.htm both say 25 questions, 20 correct
+# (read 2026-12-08). Take a state off this list when a pack with the right numbers ships.
+PACK_FORMAT_WRONG = {"NV"}
+
+
 def load_states(content_dir: Path) -> list[dict]:
     states = []
     for fp in sorted(content_dir.glob("*.json")):
@@ -194,6 +201,8 @@ def load_states(content_dir: Path) -> list[dict]:
         with fp.open(encoding="utf-8") as f:
             d = json.load(f)
         d["_slug"] = slugify(d["stateName"])
+        if d["stateCode"] in PACK_FORMAT_WRONG:
+            d["examFormatVerified"] = False
         states.append(d)
     states.sort(key=lambda d: d["stateName"])
     return states
@@ -332,6 +341,11 @@ def poss(state: dict) -> str:
     return noun(state) + "'s"
 
 
+def agency_name(state: dict) -> str:
+    """"Pennsylvania DMV"-style name of the licensing agency; PennDOT and WYDOT already name their state."""
+    return state["agency"] if state["agency"] in ("PennDOT", "WYDOT") else f"{state['stateName']} {state['agency']}"
+
+
 def unconfirmed_en(state: dict) -> str:
     """What an unverified state's page says instead of a test length and pass score."""
     return (f"We couldn't confirm {esc(poss(state))} test length and pass score on an official page, "
@@ -378,12 +392,12 @@ def state_title(state: dict) -> str:
                     f"{name} {w} Permit Practice Test 2026 | DriveDrill"], TITLE_MAX, "title")
     agency = state["agency"]
     with_agency = ([f"Free {name} {agency} Permit Practice Test 2026 | DriveDrill",
-                    f"{name} {agency} Permit Practice Test 2026 | DriveDrill"]
+                    f"Free {name} {agency} Permit Practice Test 2026"]
                    if agency in TITLE_AGENCIES else [])
     return fit(with_agency + [f"Free {name} Permit Practice Test 2026 | DriveDrill",
-                              f"{name} Permit Practice Test 2026 | DriveDrill",
-                              f"Free {short} Permit Practice Test 2026 | DriveDrill",
-                              f"{short} Permit Practice Test 2026 | DriveDrill"], TITLE_MAX, "title")
+                              f"Free {short} {agency} Permit Practice Test 2026 | DriveDrill" if agency in TITLE_AGENCIES else "x" * 99,
+                              f"Free {name} Permit Practice Test 2026",
+                              f"Free {short} Permit Practice Test 2026 | DriveDrill"], TITLE_MAX, "title")
 
 
 def meta_description(state: dict) -> str:
@@ -833,7 +847,7 @@ def faq_en(state: dict) -> list[tuple[str, str]]:
     pack, and only where its format is verified."""
     name, agency, slug = esc(state["stateName"]), esc(state["agency"]), state["_slug"]
     n, k = len(state["questions"]), NUM_QUIZ_QUESTIONS
-    handbook = f'<a href="{esc(state["handbookURL"])}">{name} {agency} driver handbook</a>'
+    handbook = f'<a href="{esc(state["handbookURL"])}">{esc(agency_name(state))} driver handbook</a>'
     if state.get("examFormatVerified"):
         count = format_intro(state)
         mock = f"a {state['examQuestionCount']}-question mock exam"
@@ -848,8 +862,8 @@ def faq_en(state: dict) -> list[tuple[str, str]]:
          f'hreflang="es">in Spanish</a>.'),
         (f"Are these the real {state['stateName']} test questions?",
          f"No. They are practice questions written in the style of {esc(poss(state))} knowledge test, not official "
-         f"test questions. DriveDrill is an independent study app and is not affiliated with the {name} "
-         f"{agency} or any other state agency."),
+         f"test questions. DriveDrill is an independent study app and is not affiliated with "
+         f"{'' if state['agency'] in ('PennDOT', 'WYDOT') else 'the '}{esc(agency_name(state))} or any other state agency."),
         (f"Is this {state['stateName']} permit practice test free?",
          f"Yes. The {k} sample questions on this page are free, with every answer explained and no "
          f"sign-up. The DriveDrill iPhone app has all {n} {name} questions and {mock}."),
@@ -878,7 +892,7 @@ def about_en(state: dict, sample_specific: int) -> str:
       <ul>
         <li><strong>Format:</strong> {fmt}</li>
         <li><strong>In Spanish:</strong> {spanish_test_en(state)}</li>
-        <li><strong>What to study:</strong> the official <a href="{esc(state['handbookURL'])}">{name} {agency} driver handbook</a>, always the authoritative reference for current rules.</li>
+        <li><strong>What to study:</strong> the official <a href="{esc(state['handbookURL'])}">{esc(agency_name(state))} driver handbook</a>, always the authoritative reference for current rules.</li>
         <li><strong>In DriveDrill:</strong> {app}</li>
         <li><strong>Last updated:</strong> DriveDrill's {name} questions were last updated on {long_date_en(state["updated"])}.</li>
       </ul>
@@ -985,14 +999,14 @@ def render_state_page(state: dict, questions: list[dict], by_code: dict[str, dic
 {more_html}
       <div class="after-quiz">
         <p>
-          Official source: <a href="{esc(state['handbookURL'])}">{esc(name)} {esc(agency)} driver handbook</a>
+          Official source: <a href="{esc(state['handbookURL'])}">{esc(agency_name(state))} driver handbook</a>
           &mdash; always the authoritative reference for current rules.
         </p>
         <p class="lang-line" lang="es">¿Prefieres estudiar en español? <a href="/es/{slug}/" hreflang="es">{esc(es_name)} en español</a></p>
         <p class="disclaimer">
           These practice questions are written in the style of {esc(poss(state))} knowledge test and
           are not official test questions. DriveDrill is an independent study app and is not
-          affiliated with, endorsed by, or connected to the {esc(name)} {esc(agency)} or any other
+          affiliated with, endorsed by, or connected to {'' if agency in ('PennDOT', 'WYDOT') else 'the '}{esc(agency_name(state))} or any other
           state agency.
         </p>
       </div>
