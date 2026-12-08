@@ -361,16 +361,29 @@ def fit(candidates: list[str], limit: int, what: str) -> str:
 SEARCH_WORDING = {"CA": "DMV"}
 
 
+# 2026-12-08 (owner: the SEO goal "is entirely on you"; research SEO_RESEARCH_2026-12-08.md): no parentheses
+# (Google rewrote 61.9% of titles with them, Zyppy 2022), "Free" first as on 4 of the 5 sites above us, and the
+# state's own agency name where it is a short one people type (MVC, BMV, RMV...). California keeps its 12-05 wording.
+# Agency names that people type in their searches (Search Console, Nov 9 - Dec 6 2026: impressions of
+# searches holding the word: dmv 1,729, mvd 109, bmv 55, wydot 51, mvc 34, mva 33, dol 17, rmv 16, penndot 12).
+# The others (DOT, DPS, SOS, DOR, DDS, OMV...) showed 20 or fewer, so their titles carry no agency name.
+TITLE_AGENCIES = {"DMV", "MVD", "BMV", "WYDOT", "MVC", "MVA", "DOL", "RMV", "PennDOT"}
+
+
 def state_title(state: dict) -> str:
     name, short = state["stateName"], short_name(state)
     if state.get("stateCode") in SEARCH_WORDING:
         w = SEARCH_WORDING[state["stateCode"]]
-        return fit([f"{name} {w} Permit Practice Test 2026 (Free) | DriveDrill",
-                    f"{name} {w} Practice Test 2026 (Free) | DriveDrill"], TITLE_MAX, "title")
-    return fit([f"{name} Permit Practice Test 2026 (Free) | DriveDrill",
-                f"{short} Permit Practice Test 2026 (Free) | DriveDrill",
-                f"{name} Permit Practice Test 2026 (Free)",
-                f"{short} Permit Practice Test 2026 (Free)"], TITLE_MAX, "title")
+        return fit([f"Free {name} {w} Permit Practice Test 2026 | DriveDrill",
+                    f"{name} {w} Permit Practice Test 2026 | DriveDrill"], TITLE_MAX, "title")
+    agency = state["agency"]
+    with_agency = ([f"Free {name} {agency} Permit Practice Test 2026 | DriveDrill",
+                    f"{name} {agency} Permit Practice Test 2026 | DriveDrill"]
+                   if agency in TITLE_AGENCIES else [])
+    return fit(with_agency + [f"Free {name} Permit Practice Test 2026 | DriveDrill",
+                              f"{name} Permit Practice Test 2026 | DriveDrill",
+                              f"Free {short} Permit Practice Test 2026 | DriveDrill",
+                              f"{short} Permit Practice Test 2026 | DriveDrill"], TITLE_MAX, "title")
 
 
 def meta_description(state: dict) -> str:
@@ -867,6 +880,7 @@ def about_en(state: dict, sample_specific: int) -> str:
         <li><strong>In Spanish:</strong> {spanish_test_en(state)}</li>
         <li><strong>What to study:</strong> the official <a href="{esc(state['handbookURL'])}">{name} {agency} driver handbook</a>, always the authoritative reference for current rules.</li>
         <li><strong>In DriveDrill:</strong> {app}</li>
+        <li><strong>Last updated:</strong> DriveDrill's {name} questions were last updated on {long_date_en(state["updated"])}.</li>
       </ul>
       <p>The {NUM_QUIZ_QUESTIONS} questions above include {sample_specific} on {name}-specific rules. Topics in DriveDrill's {name} bank (questions per topic; a question can cover two):</p>
       <ul class="topics">
@@ -1220,6 +1234,10 @@ def main() -> None:
     # the state pages, and the guide entries + lastmods of sitemap.xml.
     import guides
     guides.apply(quiet=True)
+    # 2026-12-08: the extra practice tests of each state (tools/extra_tests.py) - re-adds the block this
+    # rebuild just wiped from the state pages, and their sitemap entries.
+    import extra_tests
+    extra_tests.apply(all_states, es_packs, quiet=True)
 
     print(f"Read the question packs from {source}")
     print(f"Generated {len(all_states)} English state pages under {practice_dir}")

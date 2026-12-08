@@ -89,6 +89,9 @@ REQUIRED = PRICE_FREE | LEGACY | ES_LEGAL | CDL_PREP_PAGES  # hand-written pages
 STATE_PAGE = re.compile(r"/practice/[a-z-]+/|/es/[a-z-]+/")  # generated quiz pages (minus NOT_STATE)
 NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/", "/es/guias/"}  # 2026-12-05: /es/guias/ = guide list (tools/guides.py); 2026-11-27: hidden search-order page, not a state page
 STATE_SLUGS_MIN = 51
+# 2026-12-08: the extra practice tests of a state (tools/extra_tests.py). Their questions come from the same
+# packs as the state pages, so a question may say "7-day" (a suspension length), as on a state page.
+TEST_PAGE = re.compile(r"/practice/[a-z-]+/(?:test-\d+|full-exam)/|/es/[a-z-]+/(?:examen-\d+|examen-completo)/")
 HEAD_MAX = 160                        # characters, for the guarantee pages' title and description
 
 # Structured data (JSON-LD). Every block must parse and name schema.org and a @type. The state
@@ -542,7 +545,7 @@ def main(argv: list[str] | None = None) -> int:
             if m:
                 errors.append(f"{path}: a price or currency in the copy ({around(where, m)!r}); "
                               f"only the exact strings in ALLOWED_COPY may state a price")
-            m = TRIAL_RE.search(where) or (None if state_page else SEVEN_DAY_RE.search(where))
+            m = TRIAL_RE.search(where) or (None if state_page or TEST_PAGE.fullmatch(path) else SEVEN_DAY_RE.search(where))
             if m:
                 errors.append(f"{path}: a trial length in the copy ({around(where, m)!r}); only the exact "
                               f"trial strings in ALLOWED_COPY may state a trial length")

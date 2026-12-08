@@ -338,6 +338,7 @@ def about_es(state: dict, n: Names, sample_specific: int) -> str:
         <li><strong>En español:</strong> {spanish_test_es(state, n)}</li>
         <li><strong>Qué estudiar:</strong> el <a href="{esc(state['handbookURL'])}">manual oficial del conductor {esc(n.de)}</a> ({esc(state['agency'])}), siempre la referencia autorizada para las reglas vigentes.</li>
         <li><strong>En DriveDrill:</strong> {app}</li>
+        <li><strong>Actualizado:</strong> las preguntas {esc(n.de)} en DriveDrill se actualizaron por última vez el {long_date(state["updated"])}.</li>
       </ul>
       <p>Las {en.NUM_QUIZ_QUESTIONS} preguntas de arriba incluyen {sample_specific} sobre reglas propias {esc(n.de)}. Temas del banco de preguntas {esc(n.de)} en DriveDrill (preguntas por tema; una pregunta puede cubrir dos):</p>
       <ul class="topics">
@@ -551,9 +552,10 @@ def build(site_root: Path, states: list[dict], es_packs: dict[str, dict], by_cod
                                              encoding="utf-8")
     inject_state_list(es_dir / "index.html", render_state_list(states, es_packs))
     # The hand-written /es/ says how many sample questions each state page has.
-    want = f"Cada página tiene {en.NUM_QUIZ_QUESTIONS} preguntas de muestra"
-    if want not in (es_dir / "index.html").read_text(encoding="utf-8"):
-        raise SystemExit(f"es/index.html: update the sample count above the state list to {want!r}")
+    # 2026-12-08: the sentence was taken off /es/ on 12-07 (commit 4adfe01); only a WRONG count stops the build.
+    said = re.search(r"Cada página tiene (\d+) preguntas de muestra", (es_dir / "index.html").read_text(encoding="utf-8"))
+    if said and int(said.group(1)) != en.NUM_QUIZ_QUESTIONS:
+        raise SystemExit(f"es/index.html: update the sample count above the state list to {en.NUM_QUIZ_QUESTIONS}")
     return len(states)
 
 
