@@ -71,7 +71,7 @@ def intro_html(text: str) -> str:
     """The intro, escaped, except links to this site's own pages (<a href="/...">...</a>), which the
     writer rule puts in the first sentence. 2026-12-08: they were printed as raw code."""
     out = esc(text)
-    out = re.sub(r'&lt;a href=&quot;(/[A-Za-z0-9/_-]*)&quot;&gt;', r'<a href="">', out)
+    out = re.sub(r'&lt;a href=&quot;(/[A-Za-z0-9/_-]*)&quot;&gt;', lambda m: '<a href="' + m.group(1) + '">', out)
     return out.replace("&lt;/a&gt;", "</a>")
 
 

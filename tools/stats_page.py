@@ -169,7 +169,7 @@ def render(lang: str) -> str:
       <h2 class="sec-title" id="states-title">Share of written tests failed, by state</h2>
       <p>The newest figure we found for each state. The states measure different things, so read the middle column before comparing two rows.</p>
 {table(["State", "Failed", "What it counts", "Period", "Source"], summary_rows("en"))}
-      <p>Maryland, Virginia and the District of Columbia gave their 2023 figures to DCist / WAMU. The article gives Maryland and Virginia as the share that passed (47% and 50%); the table shows 100 minus that.</p>
+      <p>The Maryland, Virginia and District of Columbia figures come from a DCist / WAMU article that cites each agency. The article gives Maryland and Virginia as the share that passed (47% and 50%); the table shows 100 minus that.</p>
     </div>
   </section>
 
@@ -265,7 +265,7 @@ def render(lang: str) -> str:
       <h2 class="sec-title" id="estados-title">Exámenes escritos reprobados, por estado</h2>
       <p>La cifra más reciente que encontramos para cada estado. Los estados miden cosas distintas: lea la columna del medio antes de comparar dos filas.</p>
 {table(["Estado", "Reprobados", "Qué cuenta", "Período", "Fuente"], summary_rows("es"))}
-      <p>Maryland, Virginia y el Distrito de Columbia dieron sus cifras de 2023 a DCist / WAMU. El artículo da para Maryland y Virginia la parte que pasó el examen (47% y 50%); la tabla muestra 100 menos esa cifra.</p>
+      <p>Las cifras de Maryland, Virginia y el Distrito de Columbia vienen de un artículo de DCist / WAMU que cita a cada agencia. El artículo da para Maryland y Virginia la parte que pasó el examen (47% y 50%); la tabla muestra 100 menos esa cifra.</p>
     </div>
   </section>
 
