@@ -415,7 +415,8 @@ def render_state_page(state: dict, es_pack: dict, questions: list[dict],
          for s in sorted(related, key=lambda s: sort_key(es_packs[s['stateCode']]['stateName']))]
         + [("/es/#estados", "Los 50 estados y DC")])
     more_html = en.chip_list([("/es/motocicleta/", "Examen de motocicleta"),
-                              ("/es/padres/", "Para padres"), ("/es/garantia/", "Garantía de aprobación")])
+                              ("/es/padres/", "Para padres"), ("/es/bibliotecas/", "Para bibliotecas y escuelas"),
+                              ("/es/garantia/", "Garantía de aprobación")])
 
     hero = en.render_hero(
         crumbs=(f'<p class="crumbs"><a href="/es/#estados">&larr; Los 51 exámenes de práctica</a>'

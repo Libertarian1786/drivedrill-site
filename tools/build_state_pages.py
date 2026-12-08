@@ -928,7 +928,8 @@ def render_state_page(state: dict, questions: list[dict], by_code: dict[str, dic
     related_html = chip_list([(f"/practice/{s['_slug']}/", f"{s['stateName']} permit practice test")
                               for s in related] + [("/practice/", "All 50 states + DC")])
     more_html = chip_list([("/motorcycle/", "Motorcycle permit practice test"),
-                           ("/parents/", "For parents"), ("/guarantee/", "Pass Guarantee")])
+                           ("/parents/", "For parents"), ("/libraries/", "For libraries and schools"),
+                           ("/guarantee/", "Pass Guarantee")])
 
     question_blocks = "\n".join(
         render_question_block(q, i + 1) for i, q in enumerate(questions)
@@ -1110,6 +1111,8 @@ STATIC_PAGES = [
     ("/es/motocicleta/", "0.8"),
     ("/parents/", "0.8"),            # 2026-10-27: the parents page and its Spanish twin
     ("/es/padres/", "0.8"),
+    ("/libraries/", "0.7"),          # 2026-12-08: the page for libraries and schools (tools/educator_page.py)
+    ("/es/bibliotecas/", "0.7"),
     ("/guarantee/", "0.5"),
     ("/es/garantia/", "0.5"),
     ("/cdl-prep/", "0.7"),           # 2026-11-21: the separate app CDL Prep (see tools/check_site.py CDL_PREP)
@@ -1130,6 +1133,8 @@ SITEMAP_HREFLANG = {
     "/es/garantia/": alternates("/guarantee/", "/es/garantia/"),
     "/parents/": alternates("/parents/", "/es/padres/"),
     "/es/padres/": alternates("/parents/", "/es/padres/"),
+    "/libraries/": alternates("/libraries/", "/es/bibliotecas/"),
+    "/es/bibliotecas/": alternates("/libraries/", "/es/bibliotecas/"),
     "/privacy.html": alternates("/privacy.html", "/es/privacidad/"),
     "/es/privacidad/": alternates("/privacy.html", "/es/privacidad/"),
     "/terms.html": alternates("/terms.html", "/es/terminos/"),
@@ -1243,6 +1248,8 @@ def main() -> None:
     es_written = build_es_pages.build(SITE_ROOT, all_states, es_packs, by_code)
     inject_app_jsonld(SITE_ROOT)
     changed = store_links.apply_store_links(SITE_ROOT, quiet=True)
+    import educator_page  # 2026-12-08: /libraries/ and /es/bibliotecas/; written here so the sitemap finds them
+    educator_page.apply(all_states, quiet=True)
     # Last, so each page's lastmod sees every change this build made.
     (SITE_ROOT / "sitemap.xml").write_text(render_sitemap(all_states), encoding="utf-8")
     # 2026-12-05: guide pages (tools/guides.py) - re-adds the Guides block this rebuild just wiped from
@@ -1253,6 +1260,7 @@ def main() -> None:
     # rebuild just wiped from the state pages, and their sitemap entries.
     import extra_tests
     extra_tests.apply(all_states, es_packs, quiet=True)
+    educator_page.apply(all_states, quiet=True)  # again: its counts are read from the test pages just written
 
     print(f"Read the question packs from {source}")
     print(f"Generated {len(all_states)} English state pages under {practice_dir}")

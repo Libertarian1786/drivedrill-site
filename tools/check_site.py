@@ -87,7 +87,7 @@ STUBS = CDL_STUBS | set(GUARANTEE_STUBS)
 PRICE_FREE = set(SELLING) | {"/practice/"} | set(GUARANTEE.values())
 REQUIRED = PRICE_FREE | LEGACY | ES_LEGAL | CDL_PREP_PAGES  # hand-written pages that must exist
 STATE_PAGE = re.compile(r"/practice/[a-z-]+/|/es/[a-z-]+/")  # generated quiz pages (minus NOT_STATE)
-NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/", "/es/guias/"}  # 2026-12-05: /es/guias/ = guide list (tools/guides.py); 2026-11-27: hidden search-order page, not a state page
+NOT_STATE = PRICE_FREE | ES_LEGAL | STUBS | CDL_PREP_PAGES | {"/es/buscar/", "/es/guias/", "/es/bibliotecas/"}  # 2026-12-08: /es/bibliotecas/ = libraries page (tools/educator_page.py); 2026-12-05: /es/guias/ = guide list (tools/guides.py); 2026-11-27: hidden search-order page, not a state page
 STATE_SLUGS_MIN = 51
 # 2026-12-08: the extra practice tests of a state (tools/extra_tests.py). Their questions come from the same
 # packs as the state pages, so a question may say "7-day" (a suspension length), as on a state page.
