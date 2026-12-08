@@ -1,69 +1,192 @@
 {
- "slug_en": "texas-teen-learner-license-what-to-bring",
- "slug_es": "que-llevar-permiso-aprendizaje-texas-adolescentes",
- "states": ["TX"],
- "added": "2026-12-05",
- "checked": "2026-12-05",
- "en": {
-  "title": "What to Bring to Texas DPS for a Teen Learner License",
-  "description": "Texas teens 15 to 17: the documents, parent consent, school form and fee to bring to DPS for a learner license, based on official DPS pages.",
-  "h1": "What should a teen bring to the Texas DPS for a learner license?",
-  "intro": "Bring a parent or guardian (or their notarized signature on the application), Form DL-14B, driver education and school records, proof of identity, citizenship or lawful presence and Texas residency, your Social Security number and the fee. This path is for applicants ages 15 to 17.",
-  "sections": [
-   {"h2": "Make an appointment first", "body": "<p>DPS says it offers all in-office driver license services <a href=\"https://www.dps.texas.gov/section/driver-license/requirements\">by appointment only</a>. Schedule your visit before you plan the day around it.</p><p>The <a href=\"https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen\">DPS teen learner license page</a> says to do one of these for parent consent:</p><ul><li>Bring a parent or legal guardian.</li><li>Bring the application signed by the parent or guardian and notarized.</li><li>Bring evidence that waives parental authorization, such as proof of emancipation.</li></ul><p>Settle this early. If no parent or guardian can come on the day of the appointment, the signed application needs to be notarized before you go.</p>"},
-   {"h2": "Application, driver education and school forms", "body": "<p>The teen page lists these items:</p><ul><li><strong>Application:</strong> Form DL-14B, which is linked from the teen page.</li><li><strong>Driver education certificate:</strong> DE-964, DEE-964 or DE-964E.</li><li><strong>School proof:</strong> a completed Verification of Enrollment and Attendance (VOE) form, or a high school diploma or GED.</li><li><strong>Knowledge test:</strong> proof that you passed it, if you took it during driver education. If not, you take it at the driver license office.</li></ul><p>Before applying, you need to complete 6 hours of classroom instruction in a concurrent course, or 24 hours in a block course.</p><h3>Check the date on the VOE form</h3><p>For the VOE, DPS says you must be enrolled in a public, private or home school with at least 90 percent attendance in the past semester. The form is valid for 30 days from the date it is issued. A form issued from June through August is valid for 90 days. If you do not have a VOE, see the teen page for the other school records it accepts in some cases.</p>"},
-   {"h2": "Proof of identity", "body": "<p>The <a href=\"https://www.dps.texas.gov/section/driver-license/identification-requirements\">DPS identity page</a> gives three ways to prove who you are:</p><ul><li>One primary document, such as a U.S. passport book or card.</li><li>Two secondary documents.</li><li>One secondary document plus two supporting documents.</li></ul><p>A birth certificate from a U.S. state is a secondary document, not a primary one. That means the birth certificate alone is not enough. A teen without a passport or other primary document could bring the birth certificate plus two supporting documents, such as the actual Social Security card and school records.</p><p>Documents must be originals or certified copies. DPS does not accept photocopies, and certified documents should not be laminated.</p>"},
-   {"h2": "Citizenship, residency and Social Security number", "body": "<p><strong>Citizenship or lawful presence.</strong> U.S. citizens can show a document such as a passport or a Certificate of Naturalization. People who are not citizens use other documents. See the <a href=\"https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement\">citizenship and lawful presence page</a> for the full list, including which birth certificates count.</p><p><strong>Texas residency.</strong> The <a href=\"https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards\">residency page</a> asks for two documents that show your name and home address. At least one must show you have lived in Texas for at least 30 days. A Texas high school report card or transcript for the current school year is on the list. If you cannot provide two documents, the page says you may be eligible to use a residency affidavit.</p><p><strong>Social Security number.</strong> You must give it on the application unless you are not eligible for one. The <a href=\"https://www.dps.texas.gov/section/driver-license/social-security-number-ssn\">Social Security number page</a> explains what to do in that case.</p>"},
-   {"h2": "Fee and what happens at the office", "body": "<p>The <a href=\"https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees\">DPS fee page</a> lists a new learner license for people under 18 at $16. Fees can change, so check that page before you go.</p><p>At the office you also give biometrics, have your photo taken and must pass a vision exam. DPS gives you a temporary permit at the visit. The teen page says the card usually arrives by mail in 2 to 3 weeks.</p><p>If you still need to take the knowledge test, DPS says it can offer it <a href=\"https://www.dps.texas.gov/section/driver-license/testing-other-languages\">only in English or Spanish</a>. You must be able to understand road signs written in English, and translators may not help you during the test. You can study with our <a href=\"/practice/texas/\">Texas practice questions</a>. They are not the real test questions.</p>"},
-   {"h2": "Rules once you have the learner license", "body": "<ul><li>A licensed adult age 21 or older must be in the front passenger seat when you drive.</li><li>You may not use a cell phone, even hands-free, except in an emergency.</li><li>You must hold the license for at least six months, unless you turn 18 first.</li><li>The learner license expires on your 18th birthday.</li></ul><p>Read these rules together before the first drive, so the teen and the supervising adult both know them.</p>"}
+  "slug_en": "texas-teen-learner-license-what-to-bring",
+  "slug_es": "que-llevar-permiso-aprendizaje-texas-adolescentes",
+  "states": [
+    "TX"
   ],
-  "faq": [
-   {"q": "Does a parent have to come to the DPS office?", "a": "Not always. DPS accepts a parent or guardian in person, a notarized application signed by the parent or guardian, or evidence that waives parental authorization."},
-   {"q": "Is a birth certificate enough to prove identity?", "a": "No. DPS counts it as a secondary identity document. You need a second secondary document or two supporting documents with it."},
-   {"q": "How much is a Texas learner license for a teen?", "a": "The DPS fee page lists $16 for a new learner license under age 18. Check the page before you go."},
-   {"q": "Can I bring photocopies of identity documents?", "a": "No. The DPS identity page says documents must be originals or certified copies and that no photocopies are accepted."},
-   {"q": "Can I take the knowledge test in Spanish?", "a": "Yes. DPS says it can offer the driver license knowledge test in English or Spanish. You still need to understand road signs written in English."}
+  "added": "2026-12-05",
+  "checked": "2026-12-05",
+  "main_phrase": "Texas permit practice test",
+  "search_phrases": [
+    "Texas permit practice test",
+    "knowledge test",
+    "examen de manejo de Texas",
+    "examen teórico"
   ],
-  "sources": [
-   {"name": "Texas DPS: Learner License for Teens", "url": "https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen"},
-   {"name": "Texas DPS: Identification Requirements", "url": "https://www.dps.texas.gov/section/driver-license/identification-requirements"},
-   {"name": "Texas DPS: U.S. Citizenship or Lawful Presence", "url": "https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement"},
-   {"name": "Texas DPS: Texas Residency Requirement", "url": "https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards"},
-   {"name": "Texas DPS: Social Security Number", "url": "https://www.dps.texas.gov/section/driver-license/social-security-number-ssn"},
-   {"name": "Texas DPS: Driver License Fees", "url": "https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees"},
-   {"name": "Texas DPS: Testing in Other Languages", "url": "https://www.dps.texas.gov/section/driver-license/testing-other-languages"},
-   {"name": "Texas DPS: Driver License Requirements", "url": "https://www.dps.texas.gov/section/driver-license/requirements"}
-  ]
- },
- "es": {
-  "title": "Qué llevar al DPS de Texas por el permiso de menores",
-  "description": "Texas, de 15 a 17 años: documentos, consentimiento de los padres, formulario escolar y cuota para el permiso de aprendizaje, según el DPS.",
-  "h1": "¿Qué debe llevar un adolescente al DPS de Texas para el permiso de aprendizaje?",
-  "intro": "Lleva a tu padre, madre o tutor (o su firma notariada en la solicitud), el formulario DL-14B, los comprobantes de educación vial y escolares, pruebas de identidad, de ciudadanía o presencia legal y de residencia en Texas, tu número de Seguro Social y la cuota. Este trámite es para solicitantes de 15 a 17 años.",
-  "sections": [
-   {"h2": "Primero haz una cita", "body": "<p>El DPS dice que atiende todos los trámites de licencias en sus oficinas <a href=\"https://www.dps.texas.gov/section/driver-license/requirements\">solo con cita</a>. Haz la cita antes de organizar ese día.</p><p>La <a href=\"https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen\">página del DPS para adolescentes</a> pide una de estas formas de consentimiento:</p><ul><li>Ir con un padre, una madre o un tutor legal.</li><li>Llevar la solicitud firmada por el padre, la madre o el tutor y notariada.</li><li>Llevar una prueba de que no se necesita la autorización de los padres, por ejemplo, de emancipación.</li></ul><p>Resuelvan esto con tiempo. Si ningún padre o tutor puede ir el día de la cita, la solicitud firmada debe estar notariada antes de ir.</p>"},
-   {"h2": "Solicitud, educación vial y comprobante escolar", "body": "<p>La página para adolescentes incluye:</p><ul><li><strong>Solicitud:</strong> el formulario DL-14B, con enlace en esa página.</li><li><strong>Certificado de educación vial:</strong> DE-964, DEE-964 o DE-964E.</li><li><strong>Comprobante escolar:</strong> el formulario completo de verificación de inscripción y asistencia (\"Verification of Enrollment and Attendance\" o VOE), o un diploma de preparatoria o GED.</li><li><strong>Examen teórico:</strong> la prueba de que lo aprobaste, si lo presentaste en el curso de educación vial. Si no, lo presentas en la oficina de licencias.</li></ul><p>Antes de solicitar el permiso debes completar 6 horas de clases teóricas en un curso concurrente, o 24 horas en un curso en bloque.</p><h3>Revisa la fecha del formulario VOE</h3><p>Para el VOE, el DPS exige estar inscrito en una escuela pública, privada o en el hogar, con al menos 90 por ciento de asistencia en el semestre anterior. El formulario vale 30 días desde que se emite. Si se emite de junio a agosto, vale 90 días. Si no tienes el VOE, consulta en la página para adolescentes qué otros documentos escolares se aceptan en ciertos casos.</p>"},
-   {"h2": "Prueba de identidad", "body": "<p>La <a href=\"https://www.dps.texas.gov/section/driver-license/identification-requirements\">página de identidad del DPS</a> da tres opciones:</p><ul><li>Un documento primario, como un pasaporte estadounidense (libreta o tarjeta).</li><li>Dos documentos secundarios.</li><li>Un documento secundario más dos documentos de apoyo.</li></ul><p>Un acta de nacimiento de un estado de EE. UU. es un documento secundario, no primario. Eso significa que el acta sola no basta. Un adolescente sin pasaporte ni otro documento primario podría llevar el acta más dos documentos de apoyo, como la tarjeta original del Seguro Social y registros escolares.</p><p>Los documentos deben ser originales o copias certificadas. El DPS no acepta fotocopias, y los documentos certificados no deben estar plastificados.</p>"},
-   {"h2": "Ciudadanía, residencia y Seguro Social", "body": "<p><strong>Ciudadanía o presencia legal.</strong> Los ciudadanos estadounidenses pueden mostrar un documento como un pasaporte o un certificado de naturalización. Quienes no son ciudadanos usan otros documentos. Mira la lista completa, incluidas las actas de nacimiento que sirven, en la <a href=\"https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement\">página de ciudadanía y presencia legal</a>.</p><p><strong>Residencia en Texas.</strong> La <a href=\"https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards\">página de residencia</a> pide dos documentos con tu nombre y domicilio. Al menos uno debe demostrar que llevas 30 días o más viviendo en Texas. La lista incluye la boleta de calificaciones o el historial académico de una preparatoria de Texas del año escolar actual. Si no puedes presentar dos documentos, la página dice que quizá puedas usar una declaración jurada de residencia.</p><p><strong>Número de Seguro Social.</strong> Debes anotarlo en la solicitud, a menos que no tengas derecho a uno. La <a href=\"https://www.dps.texas.gov/section/driver-license/social-security-number-ssn\">página sobre el Seguro Social</a> explica qué hacer en ese caso.</p>"},
-   {"h2": "Cuota y qué pasa en la oficina", "body": "<p>La <a href=\"https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees\">página de tarifas del DPS</a> indica $16 por un permiso de aprendizaje nuevo para menores de 18 años. Las tarifas pueden cambiar, así que revísala antes de ir.</p><p>En la oficina también registran tus datos biométricos, te toman la foto y debes aprobar un examen de la vista. El DPS te entrega un permiso temporal durante la visita. La página para adolescentes dice que la tarjeta suele llegar por correo en 2 a 3 semanas.</p><p>Si todavía te falta el examen teórico, el DPS dice que puede ofrecerlo <a href=\"https://www.dps.texas.gov/section/driver-license/testing-other-languages\">solo en inglés o español</a>. Debes poder entender las señales de tránsito escritas en inglés, y los traductores no pueden ayudarte durante el examen. Puedes estudiar con nuestras <a href=\"/es/texas/\">preguntas de práctica de Texas</a>. No son las preguntas del examen real.</p>"},
-   {"h2": "Reglas después de recibir el permiso", "body": "<ul><li>Un adulto con licencia, de 21 años o más, debe ir en el asiento delantero del pasajero cuando manejes.</li><li>No puedes usar el teléfono celular, ni con manos libres, salvo en una emergencia.</li><li>Debes tener el permiso al menos seis meses, a menos que cumplas 18 antes.</li><li>El permiso de aprendizaje vence el día en que cumples 18 años.</li></ul><p>Lean estas reglas juntos antes de la primera salida, para que el adolescente y el adulto que supervisa las conozcan.</p>"}
-  ],
-  "faq": [
-   {"q": "¿Tiene que ir uno de los padres a la oficina del DPS?", "a": "No siempre. El DPS acepta que vaya el padre, la madre o el tutor, una solicitud notariada y firmada por uno de ellos, o una prueba de que no se necesita su autorización."},
-   {"q": "¿Basta el acta de nacimiento para probar la identidad?", "a": "No. El DPS la considera un documento secundario. Necesitas además otro documento secundario o dos documentos de apoyo."},
-   {"q": "¿Cuánto cuesta el permiso de aprendizaje para un adolescente en Texas?", "a": "La página de tarifas del DPS indica $16 por un permiso nuevo para menores de 18 años. Revísala antes de ir."},
-   {"q": "¿Puedo llevar fotocopias de los documentos de identidad?", "a": "No. La página de identidad del DPS pide originales o copias certificadas y dice que no se aceptan fotocopias."},
-   {"q": "¿Puedo presentar el examen teórico en español?", "a": "Sí. El DPS dice que puede ofrecer el examen teórico en inglés o español. Aun así debes entender las señales de tránsito escritas en inglés."}
-  ],
-  "sources": [
-   {"name": "DPS de Texas: permiso de aprendizaje para adolescentes (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen"},
-   {"name": "DPS de Texas: requisitos de identificación (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/identification-requirements"},
-   {"name": "DPS de Texas: ciudadanía o presencia legal (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement"},
-   {"name": "DPS de Texas: requisito de residencia (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards"},
-   {"name": "DPS de Texas: número de Seguro Social (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/social-security-number-ssn"},
-   {"name": "DPS de Texas: tarifas de licencias (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees"},
-   {"name": "DPS de Texas: exámenes en otros idiomas (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/testing-other-languages"},
-   {"name": "DPS de Texas: requisitos para la licencia (en inglés)", "url": "https://www.dps.texas.gov/section/driver-license/requirements"}
-  ]
- }
+  "en": {
+    "title": "Texas Permit Practice Test and What to Bring to DPS",
+    "description": "Texas permit practice test plus what teens 15 to 17 bring to DPS: documents, parent consent, school form and fee, based on official DPS pages.",
+    "h1": "Texas permit practice test and what a teen should bring to DPS for a learner license",
+    "intro": "A <a href=\"/practice/texas/\">Texas permit practice test</a> gets you ready for the knowledge test, and this page covers what to carry to the office. Bring a parent or guardian (or their notarized signature on the application), Form DL-14B, driver education and school records, proof of identity, citizenship or lawful presence and Texas residency, your Social Security number and the fee. This path is for applicants ages 15 to 17.",
+    "sections": [
+      {
+        "h2": "Make an appointment first",
+        "body": "<p>DPS says it offers all in-office driver license services <a href=\"https://www.dps.texas.gov/section/driver-license/requirements\">by appointment only</a>. Schedule your visit before you plan the day around it.</p><p>The <a href=\"https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen\">DPS teen learner license page</a> says to do one of these for parent consent:</p><ul><li>Bring a parent or legal guardian.</li><li>Bring the application signed by the parent or guardian and notarized.</li><li>Bring evidence that waives parental authorization, such as proof of emancipation.</li></ul><p>Settle this early. If no parent or guardian can come on the day of the appointment, the signed application needs to be notarized before you go.</p>"
+      },
+      {
+        "h2": "Application, driver education and school forms",
+        "body": "<p>The teen page lists these items:</p><ul><li><strong>Application:</strong> Form DL-14B, which is linked from the teen page.</li><li><strong>Driver education certificate:</strong> DE-964, DEE-964 or DE-964E.</li><li><strong>School proof:</strong> a completed Verification of Enrollment and Attendance (VOE) form, or a high school diploma or GED.</li><li><strong>Knowledge test:</strong> proof that you passed it, if you took it during driver education. If not, you take it at the driver license office.</li></ul><p>Before applying, you need to complete 6 hours of classroom instruction in a concurrent course, or 24 hours in a block course.</p><h3>Check the date on the VOE form</h3><p>For the VOE, DPS says you must be enrolled in a public, private or home school with at least 90 percent attendance in the past semester. The form is valid for 30 days from the date it is issued. A form issued from June through August is valid for 90 days. If you do not have a VOE, see the teen page for the other school records it accepts in some cases.</p>"
+      },
+      {
+        "h2": "Proof of identity",
+        "body": "<p>The <a href=\"https://www.dps.texas.gov/section/driver-license/identification-requirements\">DPS identity page</a> gives three ways to prove who you are:</p><ul><li>One primary document, such as a U.S. passport book or card.</li><li>Two secondary documents.</li><li>One secondary document plus two supporting documents.</li></ul><p>A birth certificate from a U.S. state is a secondary document, not a primary one. That means the birth certificate alone is not enough. A teen without a passport or other primary document could bring the birth certificate plus two supporting documents, such as the actual Social Security card and school records.</p><p>Documents must be originals or certified copies. DPS does not accept photocopies, and certified documents should not be laminated.</p>"
+      },
+      {
+        "h2": "Citizenship, residency and Social Security number",
+        "body": "<p><strong>Citizenship or lawful presence.</strong> U.S. citizens can show a document such as a passport or a Certificate of Naturalization. People who are not citizens use other documents. See the <a href=\"https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement\">citizenship and lawful presence page</a> for the full list, including which birth certificates count.</p><p><strong>Texas residency.</strong> The <a href=\"https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards\">residency page</a> asks for two documents that show your name and home address. At least one must show you have lived in Texas for at least 30 days. A Texas high school report card or transcript for the current school year is on the list. If you cannot provide two documents, the page says you may be eligible to use a residency affidavit.</p><p><strong>Social Security number.</strong> You must give it on the application unless you are not eligible for one. The <a href=\"https://www.dps.texas.gov/section/driver-license/social-security-number-ssn\">Social Security number page</a> explains what to do in that case.</p>"
+      },
+      {
+        "h2": "Fee and what happens at the office",
+        "body": "<p>The <a href=\"https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees\">DPS fee page</a> lists a new learner license for people under 18 at $16. Fees can change, so check that page before you go.</p><p>At the office you also give biometrics, have your photo taken and must pass a vision exam. DPS gives you a temporary permit at the visit. The teen page says the card usually arrives by mail in 2 to 3 weeks.</p><p>If you still need to take the knowledge test, DPS says it can offer it <a href=\"https://www.dps.texas.gov/section/driver-license/testing-other-languages\">only in English or Spanish</a>. You must be able to understand road signs written in English, and translators may not help you during the test. You can study with our <a href=\"/practice/texas/\">Texas permit practice test</a>. The questions are not the real test questions.</p>"
+      },
+      {
+        "h2": "Rules once you have the learner license",
+        "body": "<ul><li>A licensed adult age 21 or older must be in the front passenger seat when you drive.</li><li>You may not use a cell phone, even hands-free, except in an emergency.</li><li>You must hold the license for at least six months, unless you turn 18 first.</li><li>The learner license expires on your 18th birthday.</li></ul><p>Read these rules together before the first drive, so the teen and the supervising adult both know them.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a parent have to come to the DPS office?",
+        "a": "Not always. DPS accepts a parent or guardian in person, a notarized application signed by the parent or guardian, or evidence that waives parental authorization."
+      },
+      {
+        "q": "Is a birth certificate enough to prove identity?",
+        "a": "No. DPS counts it as a secondary identity document. You need a second secondary document or two supporting documents with it."
+      },
+      {
+        "q": "How much is a Texas learner license for a teen?",
+        "a": "The DPS fee page lists $16 for a new learner license under age 18. Check the page before you go."
+      },
+      {
+        "q": "Can I bring photocopies of identity documents?",
+        "a": "No. The DPS identity page says documents must be originals or certified copies and that no photocopies are accepted."
+      },
+      {
+        "q": "Can I take the knowledge test in Spanish?",
+        "a": "Yes. DPS says it can offer the driver license knowledge test in English or Spanish. You still need to understand road signs written in English."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Texas DPS: Learner License for Teens",
+        "url": "https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen"
+      },
+      {
+        "name": "Texas DPS: Identification Requirements",
+        "url": "https://www.dps.texas.gov/section/driver-license/identification-requirements"
+      },
+      {
+        "name": "Texas DPS: U.S. Citizenship or Lawful Presence",
+        "url": "https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement"
+      },
+      {
+        "name": "Texas DPS: Texas Residency Requirement",
+        "url": "https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards"
+      },
+      {
+        "name": "Texas DPS: Social Security Number",
+        "url": "https://www.dps.texas.gov/section/driver-license/social-security-number-ssn"
+      },
+      {
+        "name": "Texas DPS: Driver License Fees",
+        "url": "https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees"
+      },
+      {
+        "name": "Texas DPS: Testing in Other Languages",
+        "url": "https://www.dps.texas.gov/section/driver-license/testing-other-languages"
+      },
+      {
+        "name": "Texas DPS: Driver License Requirements",
+        "url": "https://www.dps.texas.gov/section/driver-license/requirements"
+      }
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de Texas: qué llevar al DPS",
+    "description": "Examen de manejo de Texas y qué llevar al DPS de 15 a 17 años: documentos, consentimiento de los padres, formulario escolar y cuota, según el DPS.",
+    "h1": "Examen de manejo de Texas: qué debe llevar un adolescente al DPS para el permiso de aprendizaje",
+    "intro": "Practicar para el <a href=\"/es/texas/\">examen de manejo de Texas</a> te prepara para el examen teórico, y esta página explica qué llevar a la oficina. Lleva a tu padre, madre o tutor (o su firma notariada en la solicitud), el formulario DL-14B, los comprobantes de educación vial y escolares, pruebas de identidad, de ciudadanía o presencia legal y de residencia en Texas, tu número de Seguro Social y la cuota. Este trámite es para solicitantes de 15 a 17 años.",
+    "sections": [
+      {
+        "h2": "Primero haz una cita",
+        "body": "<p>El DPS dice que atiende todos los trámites de licencias en sus oficinas <a href=\"https://www.dps.texas.gov/section/driver-license/requirements\">solo con cita</a>. Haz la cita antes de organizar ese día.</p><p>La <a href=\"https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen\">página del DPS para adolescentes</a> pide una de estas formas de consentimiento:</p><ul><li>Ir con un padre, una madre o un tutor legal.</li><li>Llevar la solicitud firmada por el padre, la madre o el tutor y notariada.</li><li>Llevar una prueba de que no se necesita la autorización de los padres, por ejemplo, de emancipación.</li></ul><p>Resuelvan esto con tiempo. Si ningún padre o tutor puede ir el día de la cita, la solicitud firmada debe estar notariada antes de ir.</p>"
+      },
+      {
+        "h2": "Solicitud, educación vial y comprobante escolar",
+        "body": "<p>La página para adolescentes incluye:</p><ul><li><strong>Solicitud:</strong> el formulario DL-14B, con enlace en esa página.</li><li><strong>Certificado de educación vial:</strong> DE-964, DEE-964 o DE-964E.</li><li><strong>Comprobante escolar:</strong> el formulario completo de verificación de inscripción y asistencia (\"Verification of Enrollment and Attendance\" o VOE), o un diploma de preparatoria o GED.</li><li><strong>Examen teórico:</strong> la prueba de que lo aprobaste, si lo presentaste en el curso de educación vial. Si no, lo presentas en la oficina de licencias.</li></ul><p>Antes de solicitar el permiso debes completar 6 horas de clases teóricas en un curso concurrente, o 24 horas en un curso en bloque.</p><h3>Revisa la fecha del formulario VOE</h3><p>Para el VOE, el DPS exige estar inscrito en una escuela pública, privada o en el hogar, con al menos 90 por ciento de asistencia en el semestre anterior. El formulario vale 30 días desde que se emite. Si se emite de junio a agosto, vale 90 días. Si no tienes el VOE, consulta en la página para adolescentes qué otros documentos escolares se aceptan en ciertos casos.</p>"
+      },
+      {
+        "h2": "Prueba de identidad",
+        "body": "<p>La <a href=\"https://www.dps.texas.gov/section/driver-license/identification-requirements\">página de identidad del DPS</a> da tres opciones:</p><ul><li>Un documento primario, como un pasaporte estadounidense (libreta o tarjeta).</li><li>Dos documentos secundarios.</li><li>Un documento secundario más dos documentos de apoyo.</li></ul><p>Un acta de nacimiento de un estado de EE. UU. es un documento secundario, no primario. Eso significa que el acta sola no basta. Un adolescente sin pasaporte ni otro documento primario podría llevar el acta más dos documentos de apoyo, como la tarjeta original del Seguro Social y registros escolares.</p><p>Los documentos deben ser originales o copias certificadas. El DPS no acepta fotocopias, y los documentos certificados no deben estar plastificados.</p>"
+      },
+      {
+        "h2": "Ciudadanía, residencia y Seguro Social",
+        "body": "<p><strong>Ciudadanía o presencia legal.</strong> Los ciudadanos estadounidenses pueden mostrar un documento como un pasaporte o un certificado de naturalización. Quienes no son ciudadanos usan otros documentos. Mira la lista completa, incluidas las actas de nacimiento que sirven, en la <a href=\"https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement\">página de ciudadanía y presencia legal</a>.</p><p><strong>Residencia en Texas.</strong> La <a href=\"https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards\">página de residencia</a> pide dos documentos con tu nombre y domicilio. Al menos uno debe demostrar que llevas 30 días o más viviendo en Texas. La lista incluye la boleta de calificaciones o el historial académico de una preparatoria de Texas del año escolar actual. Si no puedes presentar dos documentos, la página dice que quizá puedas usar una declaración jurada de residencia.</p><p><strong>Número de Seguro Social.</strong> Debes anotarlo en la solicitud, a menos que no tengas derecho a uno. La <a href=\"https://www.dps.texas.gov/section/driver-license/social-security-number-ssn\">página sobre el Seguro Social</a> explica qué hacer en ese caso.</p>"
+      },
+      {
+        "h2": "Cuota y qué pasa en la oficina",
+        "body": "<p>La <a href=\"https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees\">página de tarifas del DPS</a> indica $16 por un permiso de aprendizaje nuevo para menores de 18 años. Las tarifas pueden cambiar, así que revísala antes de ir.</p><p>En la oficina también registran tus datos biométricos, te toman la foto y debes aprobar un examen de la vista. El DPS te entrega un permiso temporal durante la visita. La página para adolescentes dice que la tarjeta suele llegar por correo en 2 a 3 semanas.</p><p>Si todavía te falta el examen teórico, el DPS dice que puede ofrecerlo <a href=\"https://www.dps.texas.gov/section/driver-license/testing-other-languages\">solo en inglés o español</a>. Debes poder entender las señales de tránsito escritas en inglés, y los traductores no pueden ayudarte durante el examen. Puedes estudiar con nuestra práctica del <a href=\"/es/texas/\">examen de manejo de Texas</a>. Las preguntas no son las preguntas del examen real.</p>"
+      },
+      {
+        "h2": "Reglas después de recibir el permiso",
+        "body": "<ul><li>Un adulto con licencia, de 21 años o más, debe ir en el asiento delantero del pasajero cuando manejes.</li><li>No puedes usar el teléfono celular, ni con manos libres, salvo en una emergencia.</li><li>Debes tener el permiso al menos seis meses, a menos que cumplas 18 antes.</li><li>El permiso de aprendizaje vence el día en que cumples 18 años.</li></ul><p>Lean estas reglas juntos antes de la primera salida, para que el adolescente y el adulto que supervisa las conozcan.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Tiene que ir uno de los padres a la oficina del DPS?",
+        "a": "No siempre. El DPS acepta que vaya el padre, la madre o el tutor, una solicitud notariada y firmada por uno de ellos, o una prueba de que no se necesita su autorización."
+      },
+      {
+        "q": "¿Basta el acta de nacimiento para probar la identidad?",
+        "a": "No. El DPS la considera un documento secundario. Necesitas además otro documento secundario o dos documentos de apoyo."
+      },
+      {
+        "q": "¿Cuánto cuesta el permiso de aprendizaje para un adolescente en Texas?",
+        "a": "La página de tarifas del DPS indica $16 por un permiso nuevo para menores de 18 años. Revísala antes de ir."
+      },
+      {
+        "q": "¿Puedo llevar fotocopias de los documentos de identidad?",
+        "a": "No. La página de identidad del DPS pide originales o copias certificadas y dice que no se aceptan fotocopias."
+      },
+      {
+        "q": "¿Puedo presentar el examen teórico en español?",
+        "a": "Sí. El DPS dice que puede ofrecer el examen teórico en inglés o español. Aun así debes entender las señales de tránsito escritas en inglés."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DPS de Texas: permiso de aprendizaje para adolescentes (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/texas-learners-license-teen"
+      },
+      {
+        "name": "DPS de Texas: requisitos de identificación (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/identification-requirements"
+      },
+      {
+        "name": "DPS de Texas: ciudadanía o presencia legal (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/us-citizenship-or-lawful-presence-requirement"
+      },
+      {
+        "name": "DPS de Texas: requisito de residencia (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards"
+      },
+      {
+        "name": "DPS de Texas: número de Seguro Social (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/social-security-number-ssn"
+      },
+      {
+        "name": "DPS de Texas: tarifas de licencias (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/service/driver-license-division-fees"
+      },
+      {
+        "name": "DPS de Texas: exámenes en otros idiomas (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/testing-other-languages"
+      },
+      {
+        "name": "DPS de Texas: requisitos para la licencia (en inglés)",
+        "url": "https://www.dps.texas.gov/section/driver-license/requirements"
+      }
+    ]
+  }
 }

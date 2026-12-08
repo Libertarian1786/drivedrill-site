@@ -1,59 +1,153 @@
 {
- "slug_en": "california-teen-learner-permit-requirements",
- "slug_es": "requisitos-permiso-aprendizaje-california-adolescentes",
- "states": ["CA"],
- "added": "2026-12-05",
- "checked": "2026-12-05",
- "en": {
-  "title": "California Teen Learner Permit: What You Need",
-  "description": "California teens 15½ to 17 need driver education, a parent signature, documents and a passed test. Steps, retake rules and practice hours.",
-  "h1": "What does a teen need to get a California learner permit?",
-  "intro": "A California teen must be at least 15½, show driver education, have a parent or guardian sign the application, and pass the knowledge and vision tests at a DMV office. The passing score on the knowledge test is 80 percent.",
-  "sections": [
-   {"h2": "Requirements before you go", "body": "<p>California calls the learner permit an instruction permit. The DMV <a href=\"https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/\">instruction permit page</a> lists these requirements for applicants under 18:</p><ul><li>Be at least 15½ and under 18.</li><li>Have a Certificate of Completion or Enrollment of Driver Education.</li><li>Complete the driver license or ID card application.</li><li>Have your parent or guardian sign the application.</li></ul><p>The <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/\">California Driver Handbook</a> adds that if your parents or guardians share joint custody, both must sign. By signing, a parent or guardian accepts financial responsibility for the minor as a driver. The <a href=\"https://www.dmv.ca.gov/portal/teen-drivers\">teen driver page</a> also says parents need their own MyDMV account to approve the application.</p><p>There is one exception on driver education. The permit page says that if you are over 17½ but under 18, you may get the permit without the driver education or training certificates. In that case you cannot take the driving test until you are 18.</p>"},
-   {"h2": "What to bring to the DMV", "body": "<p>The permit page tells you to visit a DMV office by appointment. The teen driver page says a parent or guardian will need to be with you. Bring:</p><ul><li>Your California ID card, or proof of identity and residency</li><li>Your driver education certificate</li><li>Your completed application with the parent or guardian signature</li><li>Payment for the application fee</li></ul><p>The handbook asks for proof of identity and two proofs of residency, though exceptions may apply to residency. It also asks for a Social Security number, with possible exceptions, and a legal name document if your names do not match. Check the DMV document list before your visit so you do not have to come back. The permit page asks for an application fee. Check the current amount on the DMV licensing fees page, because fees can change.</p><p>At the office you pay, take a vision exam, have your photo taken and take the knowledge test.</p>"},
-   {"h2": "The knowledge test", "body": "<p>The test is multiple choice and based on the California Driver's Handbook. You need 80 percent to pass. In-office tests must be started before 4:30 p.m., so do not leave your visit to the end of the day. You may not use testing aids, including the handbook or a cell phone.</p><h3>If you do not pass</h3><p>You get three attempts before you must apply again. Minors must wait before a retake. The <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/\">handbook testing page</a> says to wait seven days, not counting the day you failed. The teen driver page says the waiting period is 8 days. Plan on the eighth day or later, and confirm the date with the DMV.</p><p>Read the handbook, then check yourself with our <a href=\"/practice/california/\">California practice questions</a>. They are for study and are not the real test questions.</p>"},
-   {"h2": "After you get the permit", "body": "<p>Getting the permit does not mean you can start practicing with a parent that same day. The handbook says to wait to use the permit until you start behind-the-wheel training with an instructor, who validates it.</p><p>The teen driver page and the handbook set out what comes before the driving test:</p><ul><li>At least 50 hours of supervised practice, with 10 of those hours at night</li><li>A California-licensed driver at least 25 years old supervising the minor, seated close enough to take control of the vehicle</li><li>6 hours of instruction from a licensed driving school, as listed on the teen driver page</li><li>Holding the permit for at least 6 months, or turning 18, before the driving test</li></ul><p>Keep a log of practice hours from the start. A short note after each drive, with the date, the length and whether it was at night, is easier than rebuilding months of practice later.</p>"},
-   {"h2": "How long the application lasts", "body": "<p>The application and fee are valid for 12 months after you apply. Because a teen has to hold the permit for six months, it helps to start behind-the-wheel training soon after you pass the test.</p><p>If the permit runs out before you reach six months, the permit page says you reapply and get credit for the time you already had. Bring both the expired permit and the valid one to the driving test.</p><p>For parents, a simple order works well: finish or enroll in driver education, gather documents, sign the application, book the appointment, and then schedule the first lesson with a driving school. Check the DMV pages again before your visit, since rules and fees can change.</p>"}
+  "slug_en": "california-teen-learner-permit-requirements",
+  "slug_es": "requisitos-permiso-aprendizaje-california-adolescentes",
+  "states": [
+    "CA"
   ],
-  "faq": [
-   {"q": "How old do you have to be to get a permit in California?", "a": "At least 15½. Applicants under 18 need driver education and a parent or guardian signature. Those over 17½ may get the permit without the education certificates."},
-   {"q": "What score do you need on the California permit test?", "a": "80 percent, according to the DMV instruction permit page."},
-   {"q": "Do both parents have to sign?", "a": "The California Driver Handbook says both must sign if your parents or guardians share joint custody."},
-   {"q": "How many times can I take the knowledge test?", "a": "You are allowed three attempts before you must reapply. Minors must wait about a week between attempts."},
-   {"q": "How long is the application good for?", "a": "The application and fee are valid for 12 months after you apply."}
+  "added": "2026-12-05",
+  "checked": "2026-12-05",
+  "main_phrase": "California DMV practice test",
+  "search_phrases": [
+    "California DMV practice test",
+    "knowledge test",
+    "learner permit",
+    "examen de manejo de California",
+    "examen teórico"
   ],
-  "sources": [
-   {"name": "California DMV: Instruction Permits", "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/"},
-   {"name": "California Driver Handbook: Getting an Instruction Permit and Driver's License", "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"},
-   {"name": "California Driver Handbook: The Testing Process", "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/"},
-   {"name": "California DMV: Teen Drivers", "url": "https://www.dmv.ca.gov/portal/teen-drivers"}
-  ]
- },
- "es": {
-  "title": "Permiso de aprendizaje para adolescentes en California",
-  "description": "En California, de 15½ a 17 años: educación vial, firma de los padres, documentos y examen aprobado. Pasos, reintentos y horas de práctica.",
-  "h1": "¿Qué necesita un adolescente para obtener el permiso de aprendizaje en California?",
-  "intro": "Un adolescente en California debe tener al menos 15½ años, mostrar educación vial, contar con la firma de su padre, madre o tutor y aprobar los exámenes teórico y de la vista en una oficina del DMV. Para aprobar el examen teórico se necesita el 80 por ciento.",
-  "sections": [
-   {"h2": "Requisitos antes de ir", "body": "<p>California llama <em>instruction permit</em> al permiso de aprendizaje. La <a href=\"https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/\">página del DMV sobre permisos</a> pide a los menores de 18 años:</p><ul><li>Tener al menos 15½ años y menos de 18.</li><li>Tener un certificado de finalización o de inscripción en educación vial (Driver Education).</li><li>Completar la solicitud de licencia de conducir o tarjeta de identificación.</li><li>Tener la firma del padre, la madre o el tutor en la solicitud.</li></ul><p>El <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/\">manual del conductor de California</a> agrega que, si los padres o tutores comparten la custodia, ambos deben firmar. Al firmar, aceptan la responsabilidad financiera por el menor que conduce. La <a href=\"https://www.dmv.ca.gov/portal/teen-drivers\">página para conductores adolescentes</a> dice además que los padres necesitan su propia cuenta de MyDMV para aprobar la solicitud.</p><p>Hay una excepción: la página de permisos dice que, si tienes más de 17½ y menos de 18 años, puedes obtener el permiso sin los certificados de educación o entrenamiento vial. En ese caso no puedes presentar el examen de manejo hasta cumplir 18.</p>"},
-   {"h2": "Qué llevar al DMV", "body": "<p>La página de permisos indica que debes ir a una oficina del DMV con cita. La página para adolescentes dice que un padre o tutor tendrá que acompañarte. Lleva:</p><ul><li>Tu tarjeta de identificación de California, o prueba de identidad y de residencia</li><li>Tu certificado de educación vial</li><li>La solicitud completa con la firma del padre o tutor</li><li>El pago de la cuota de solicitud</li></ul><p>El manual pide prueba de identidad y dos pruebas de residencia, aunque puede haber excepciones para la residencia. También pide el número de Seguro Social, con posibles excepciones, y un documento de nombre legal si tus nombres no coinciden. Revisa la lista de documentos del DMV antes de la cita para no tener que regresar. La página de permisos pide pagar una cuota de solicitud. Consulta la cantidad vigente en la página de tarifas del DMV, porque puede cambiar.</p><p>En la oficina pagas, haces el examen de la vista, te toman la foto y presentas el examen teórico.</p>"},
-   {"h2": "El examen teórico", "body": "<p>El examen es de opción múltiple y se basa en el manual del conductor de California. Necesitas el 80 por ciento para aprobar. En la oficina debe empezarse antes de las 4:30 p.m., así que no dejes la visita para el final del día. No se permite ninguna ayuda, como el manual o un teléfono celular.</p><h3>Si no apruebas</h3><p>Tienes tres intentos antes de tener que presentar una nueva solicitud. Los menores deben esperar para repetirlo. La <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/\">sección del manual sobre los exámenes</a> dice que hay que esperar siete días, sin contar el día en que reprobaste. La página para adolescentes dice que la espera es de 8 días. Cuenta con el octavo día o después y confirma la fecha con el DMV.</p><p>Lee el manual y luego ponte a prueba con nuestras <a href=\"/es/california/\">preguntas de práctica de California</a>. Sirven para estudiar y no son las preguntas del examen real.</p>"},
-   {"h2": "Después de recibir el permiso", "body": "<p>Tener el permiso no significa que puedas empezar a practicar con tus padres ese mismo día. El manual dice que esperes a usar el permiso hasta comenzar el entrenamiento al volante con un instructor, quien lo valida.</p><p>Antes del examen de manejo, la página para adolescentes y el manual piden:</p><ul><li>Al menos 50 horas de práctica supervisada, 10 de ellas de noche</li><li>Un conductor con licencia de California de al menos 25 años que supervise al menor, sentado lo bastante cerca para tomar el control del vehículo</li><li>6 horas de instrucción con una escuela de manejo con licencia, según la página para adolescentes</li><li>Tener el permiso al menos 6 meses, o cumplir 18 años, antes del examen de manejo</li></ul><p>Anota las horas de práctica desde el principio. Un apunte breve después de cada salida, con la fecha, la duración y si fue de noche, es más fácil que reconstruir meses de práctica después.</p>"},
-   {"h2": "Cuánto dura la solicitud", "body": "<p>La solicitud y la cuota valen durante 12 meses desde que las presentas. Como el adolescente debe tener el permiso seis meses, conviene empezar el entrenamiento al volante poco después de aprobar el examen.</p><p>Si el permiso vence antes de cumplir los seis meses, la página de permisos dice que debes solicitarlo de nuevo y que se te reconoce el tiempo que ya tenías. Lleva el permiso vencido y el vigente al examen de manejo.</p><p>Para los padres, este orden funciona bien: terminar o iniciar la educación vial, reunir los documentos, firmar la solicitud, sacar la cita y después programar la primera clase en una escuela de manejo. Vuelve a revisar las páginas del DMV antes de la visita, ya que las reglas y las tarifas pueden cambiar.</p>"}
-  ],
-  "faq": [
-   {"q": "¿Desde qué edad se puede sacar el permiso en California?", "a": "Desde los 15½ años. Los menores de 18 necesitan educación vial y la firma de un padre o tutor. Los mayores de 17½ pueden obtenerlo sin los certificados de educación vial."},
-   {"q": "¿Cuánto se necesita para aprobar el examen teórico?", "a": "El 80 por ciento, según la página de permisos del DMV."},
-   {"q": "¿Tienen que firmar los dos padres?", "a": "El manual del conductor de California dice que ambos deben firmar si los padres o tutores comparten la custodia."},
-   {"q": "¿Cuántas veces puedo presentar el examen teórico?", "a": "Tienes tres intentos antes de tener que solicitar de nuevo. Los menores deben esperar alrededor de una semana entre intentos."},
-   {"q": "¿Cuánto tiempo vale la solicitud?", "a": "La solicitud y la cuota valen 12 meses desde que las presentas."}
-  ],
-  "sources": [
-   {"name": "DMV de California: permisos de aprendizaje (en inglés)", "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/"},
-   {"name": "Manual del conductor de California: permiso y licencia (en inglés)", "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"},
-   {"name": "Manual del conductor de California: los exámenes (en inglés)", "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/"},
-   {"name": "DMV de California: conductores adolescentes (en inglés)", "url": "https://www.dmv.ca.gov/portal/teen-drivers"}
-  ]
- }
+  "en": {
+    "title": "California DMV Practice Test and Teen Permit Requirements",
+    "description": "California DMV practice test help for teens 15½ to 17: driver education, parent signature, documents and a passed test. Steps, retakes and practice hours.",
+    "h1": "California DMV practice test and what a teen needs for a learner permit",
+    "intro": "A <a href=\"/practice/california/\">California DMV practice test</a> helps a teen get ready for the test, one step toward a learner permit. A California teen must be at least 15½, show driver education, have a parent or guardian sign the application, and pass the knowledge and vision tests at a DMV office. The passing score on the knowledge test is 80 percent.",
+    "sections": [
+      {
+        "h2": "Requirements before you go",
+        "body": "<p>California calls the learner permit an instruction permit. The DMV <a href=\"https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/\">instruction permit page</a> lists these requirements for applicants under 18:</p><ul><li>Be at least 15½ and under 18.</li><li>Have a Certificate of Completion or Enrollment of Driver Education.</li><li>Complete the driver license or ID card application.</li><li>Have your parent or guardian sign the application.</li></ul><p>The <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/\">California Driver Handbook</a> adds that if your parents or guardians share joint custody, both must sign. By signing, a parent or guardian accepts financial responsibility for the minor as a driver. The <a href=\"https://www.dmv.ca.gov/portal/teen-drivers\">teen driver page</a> also says parents need their own MyDMV account to approve the application.</p><p>There is one exception on driver education. The permit page says that if you are over 17½ but under 18, you may get the permit without the driver education or training certificates. In that case you cannot take the driving test until you are 18.</p>"
+      },
+      {
+        "h2": "What to bring to the DMV",
+        "body": "<p>The permit page tells you to visit a DMV office by appointment. The teen driver page says a parent or guardian will need to be with you. Bring:</p><ul><li>Your California ID card, or proof of identity and residency</li><li>Your driver education certificate</li><li>Your completed application with the parent or guardian signature</li><li>Payment for the application fee</li></ul><p>The handbook asks for proof of identity and two proofs of residency, though exceptions may apply to residency. It also asks for a Social Security number, with possible exceptions, and a legal name document if your names do not match. Check the DMV document list before your visit so you do not have to come back. The permit page asks for an application fee. Check the current amount on the DMV licensing fees page, because fees can change.</p><p>At the office you pay, take a vision exam, have your photo taken and take the knowledge test.</p>"
+      },
+      {
+        "h2": "The knowledge test",
+        "body": "<p>The test is multiple choice and based on the California Driver's Handbook. You need 80 percent to pass. In-office tests must be started before 4:30 p.m., so do not leave your visit to the end of the day. You may not use testing aids, including the handbook or a cell phone.</p><h3>If you do not pass</h3><p>You get three attempts before you must apply again. Minors must wait before a retake. The <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/\">handbook testing page</a> says to wait seven days, not counting the day you failed. The teen driver page says the waiting period is 8 days. Plan on the eighth day or later, and confirm the date with the DMV.</p><p>Read the handbook, then check yourself with our <a href=\"/practice/california/\">California DMV practice test</a>. The questions are for study and are not the real test questions.</p>"
+      },
+      {
+        "h2": "After you get the permit",
+        "body": "<p>Getting the permit does not mean you can start practicing with a parent that same day. The handbook says to wait to use the permit until you start behind-the-wheel training with an instructor, who validates it.</p><p>The teen driver page and the handbook set out what comes before the driving test:</p><ul><li>At least 50 hours of supervised practice, with 10 of those hours at night</li><li>A California-licensed driver at least 25 years old supervising the minor, seated close enough to take control of the vehicle</li><li>6 hours of instruction from a licensed driving school, as listed on the teen driver page</li><li>Holding the permit for at least 6 months, or turning 18, before the driving test</li></ul><p>Keep a log of practice hours from the start. A short note after each drive, with the date, the length and whether it was at night, is easier than rebuilding months of practice later.</p>"
+      },
+      {
+        "h2": "How long the application lasts",
+        "body": "<p>The application and fee are valid for 12 months after you apply. Because a teen has to hold the permit for six months, it helps to start behind-the-wheel training soon after you pass the test.</p><p>If the permit runs out before you reach six months, the permit page says you reapply and get credit for the time you already had. Bring both the expired permit and the valid one to the driving test.</p><p>For parents, a simple order works well: finish or enroll in driver education, gather documents, sign the application, book the appointment, and then schedule the first lesson with a driving school. Check the DMV pages again before your visit, since rules and fees can change.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "How old do you have to be to get a permit in California?",
+        "a": "At least 15½. Applicants under 18 need driver education and a parent or guardian signature. Those over 17½ may get the permit without the education certificates."
+      },
+      {
+        "q": "What score do you need on the California permit test?",
+        "a": "80 percent, according to the DMV instruction permit page."
+      },
+      {
+        "q": "Do both parents have to sign?",
+        "a": "The California Driver Handbook says both must sign if your parents or guardians share joint custody."
+      },
+      {
+        "q": "How many times can I take the knowledge test?",
+        "a": "You are allowed three attempts before you must reapply. Minors must wait about a week between attempts."
+      },
+      {
+        "q": "How long is the application good for?",
+        "a": "The application and fee are valid for 12 months after you apply."
+      }
+    ],
+    "sources": [
+      {
+        "name": "California DMV: Instruction Permits",
+        "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/"
+      },
+      {
+        "name": "California Driver Handbook: Getting an Instruction Permit and Driver's License",
+        "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"
+      },
+      {
+        "name": "California Driver Handbook: The Testing Process",
+        "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/"
+      },
+      {
+        "name": "California DMV: Teen Drivers",
+        "url": "https://www.dmv.ca.gov/portal/teen-drivers"
+      }
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de California: permiso para adolescentes",
+    "description": "Examen de manejo de California y permiso para adolescentes de 15½ a 17: educación vial, firma de los padres, documentos, reintentos y horas de práctica.",
+    "h1": "Examen de manejo de California: qué necesita un adolescente para el permiso de aprendizaje",
+    "intro": "Practicar para el <a href=\"/es/california/\">examen de manejo de California</a> ayuda a un adolescente a prepararse, un paso para obtener el permiso de aprendizaje. Un adolescente en California debe tener al menos 15½ años, mostrar educación vial, contar con la firma de su padre, madre o tutor y aprobar los exámenes teórico y de la vista en una oficina del DMV. Para aprobar el examen teórico se necesita el 80 por ciento.",
+    "sections": [
+      {
+        "h2": "Requisitos antes de ir",
+        "body": "<p>California llama <em>instruction permit</em> al permiso de aprendizaje. La <a href=\"https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/\">página del DMV sobre permisos</a> pide a los menores de 18 años:</p><ul><li>Tener al menos 15½ años y menos de 18.</li><li>Tener un certificado de finalización o de inscripción en educación vial (Driver Education).</li><li>Completar la solicitud de licencia de conducir o tarjeta de identificación.</li><li>Tener la firma del padre, la madre o el tutor en la solicitud.</li></ul><p>El <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/\">manual del conductor de California</a> agrega que, si los padres o tutores comparten la custodia, ambos deben firmar. Al firmar, aceptan la responsabilidad financiera por el menor que conduce. La <a href=\"https://www.dmv.ca.gov/portal/teen-drivers\">página para conductores adolescentes</a> dice además que los padres necesitan su propia cuenta de MyDMV para aprobar la solicitud.</p><p>Hay una excepción: la página de permisos dice que, si tienes más de 17½ y menos de 18 años, puedes obtener el permiso sin los certificados de educación o entrenamiento vial. En ese caso no puedes presentar el examen de manejo hasta cumplir 18.</p>"
+      },
+      {
+        "h2": "Qué llevar al DMV",
+        "body": "<p>La página de permisos indica que debes ir a una oficina del DMV con cita. La página para adolescentes dice que un padre o tutor tendrá que acompañarte. Lleva:</p><ul><li>Tu tarjeta de identificación de California, o prueba de identidad y de residencia</li><li>Tu certificado de educación vial</li><li>La solicitud completa con la firma del padre o tutor</li><li>El pago de la cuota de solicitud</li></ul><p>El manual pide prueba de identidad y dos pruebas de residencia, aunque puede haber excepciones para la residencia. También pide el número de Seguro Social, con posibles excepciones, y un documento de nombre legal si tus nombres no coinciden. Revisa la lista de documentos del DMV antes de la cita para no tener que regresar. La página de permisos pide pagar una cuota de solicitud. Consulta la cantidad vigente en la página de tarifas del DMV, porque puede cambiar.</p><p>En la oficina pagas, haces el examen de la vista, te toman la foto y presentas el examen teórico.</p>"
+      },
+      {
+        "h2": "El examen teórico",
+        "body": "<p>El examen es de opción múltiple y se basa en el manual del conductor de California. Necesitas el 80 por ciento para aprobar. En la oficina debe empezarse antes de las 4:30 p.m., así que no dejes la visita para el final del día. No se permite ninguna ayuda, como el manual o un teléfono celular.</p><h3>Si no apruebas</h3><p>Tienes tres intentos antes de tener que presentar una nueva solicitud. Los menores deben esperar para repetirlo. La <a href=\"https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/\">sección del manual sobre los exámenes</a> dice que hay que esperar siete días, sin contar el día en que reprobaste. La página para adolescentes dice que la espera es de 8 días. Cuenta con el octavo día o después y confirma la fecha con el DMV.</p><p>Lee el manual y luego ponte a prueba con nuestra práctica del <a href=\"/es/california/\">examen de manejo de California</a>. Las preguntas sirven para estudiar y no son las preguntas del examen real.</p>"
+      },
+      {
+        "h2": "Después de recibir el permiso",
+        "body": "<p>Tener el permiso no significa que puedas empezar a practicar con tus padres ese mismo día. El manual dice que esperes a usar el permiso hasta comenzar el entrenamiento al volante con un instructor, quien lo valida.</p><p>Antes del examen de manejo, la página para adolescentes y el manual piden:</p><ul><li>Al menos 50 horas de práctica supervisada, 10 de ellas de noche</li><li>Un conductor con licencia de California de al menos 25 años que supervise al menor, sentado lo bastante cerca para tomar el control del vehículo</li><li>6 horas de instrucción con una escuela de manejo con licencia, según la página para adolescentes</li><li>Tener el permiso al menos 6 meses, o cumplir 18 años, antes del examen de manejo</li></ul><p>Anota las horas de práctica desde el principio. Un apunte breve después de cada salida, con la fecha, la duración y si fue de noche, es más fácil que reconstruir meses de práctica después.</p>"
+      },
+      {
+        "h2": "Cuánto dura la solicitud",
+        "body": "<p>La solicitud y la cuota valen durante 12 meses desde que las presentas. Como el adolescente debe tener el permiso seis meses, conviene empezar el entrenamiento al volante poco después de aprobar el examen.</p><p>Si el permiso vence antes de cumplir los seis meses, la página de permisos dice que debes solicitarlo de nuevo y que se te reconoce el tiempo que ya tenías. Lleva el permiso vencido y el vigente al examen de manejo.</p><p>Para los padres, este orden funciona bien: terminar o iniciar la educación vial, reunir los documentos, firmar la solicitud, sacar la cita y después programar la primera clase en una escuela de manejo. Vuelve a revisar las páginas del DMV antes de la visita, ya que las reglas y las tarifas pueden cambiar.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Desde qué edad se puede sacar el permiso en California?",
+        "a": "Desde los 15½ años. Los menores de 18 necesitan educación vial y la firma de un padre o tutor. Los mayores de 17½ pueden obtenerlo sin los certificados de educación vial."
+      },
+      {
+        "q": "¿Cuánto se necesita para aprobar el examen teórico?",
+        "a": "El 80 por ciento, según la página de permisos del DMV."
+      },
+      {
+        "q": "¿Tienen que firmar los dos padres?",
+        "a": "El manual del conductor de California dice que ambos deben firmar si los padres o tutores comparten la custodia."
+      },
+      {
+        "q": "¿Cuántas veces puedo presentar el examen teórico?",
+        "a": "Tienes tres intentos antes de tener que solicitar de nuevo. Los menores deben esperar alrededor de una semana entre intentos."
+      },
+      {
+        "q": "¿Cuánto tiempo vale la solicitud?",
+        "a": "La solicitud y la cuota valen 12 meses desde que las presentas."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DMV de California: permisos de aprendizaje (en inglés)",
+        "url": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/instruction-permits/"
+      },
+      {
+        "name": "Manual del conductor de California: permiso y licencia (en inglés)",
+        "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/getting-an-instruction-permit-and-drivers-license/"
+      },
+      {
+        "name": "Manual del conductor de California: los exámenes (en inglés)",
+        "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/the-testing-process/"
+      },
+      {
+        "name": "DMV de California: conductores adolescentes (en inglés)",
+        "url": "https://www.dmv.ca.gov/portal/teen-drivers"
+      }
+    ]
+  }
 }
