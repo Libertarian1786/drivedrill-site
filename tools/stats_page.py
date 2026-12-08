@@ -72,10 +72,10 @@ def summary_rows(lang: str) -> list[list[str]]:
     e = lang == "en"
     return [
         ["Oregon", "58%" if e else "58%",
-         "Class C knowledge tests, every attempt" if e else "Exámenes teóricos Clase C, todos los intentos",
+         "Class C knowledge tests, every attempt" if e else "Exámenes teóricos de Clase C, todos los intentos",
          "2025", a("or", "Oregon DMV")],
         ["Minnesota", "38% in English, 66% in Spanish" if e else "38% en inglés, 66% en español",
-         "Class D knowledge tests, every attempt" if e else "Exámenes teóricos Clase D, todos los intentos",
+         "Class D knowledge tests" if e else "Exámenes teóricos de Clase D",
          "Mar 1 to Dec 15, 2025" if e else "1 de marzo al 15 de diciembre de 2025",
          a("mn", "Minnesota DVS report" if e else "Informe del DVS de Minnesota")],
         ["Maryland", "&ldquo;About half&rdquo;" if e else "&ldquo;About half&rdquo; (cerca de la mitad)",
@@ -85,32 +85,32 @@ def summary_rows(lang: str) -> list[list[str]]:
         ["Maryland", "53%",
          "Knowledge test; the agency's figure as reported in the news" if e
          else "Examen teórico; cifra de la agencia publicada en la prensa",
-         "2023", a("dc", "DCist / WAMU")],
+         "2023, reported in October" if e else "2023, publicado en octubre", a("dc", "DCist / WAMU")],
         ["Virginia", "50%",
          "Knowledge exam; the DMV's figure as reported in the news" if e
          else "Examen teórico; cifra del DMV publicada en la prensa",
-         "2023", a("dc", "DCist / WAMU")],
+         "2023, reported in October" if e else "2023, publicado en octubre", a("dc", "DCist / WAMU")],
         ["District of Columbia" if e else "Distrito de Columbia", "47.31%",
          "Knowledge test; the DMV's figure as reported in the news" if e
          else "Examen teórico; cifra del DMV publicada en la prensa",
          "Reported October 2023" if e else "Publicado en octubre de 2023", a("dc", "DCist / WAMU")],
         ["New Jersey" if e else "Nueva Jersey", "&ldquo;Upwards of 50%&rdquo;" if e else "&ldquo;Upwards of 50%&rdquo; (más del 50%)",
          "Knowledge test; a statement by the agency's chief, not a published count" if e
-         else "Examen teórico; declaración del jefe de la agencia, no un conteo publicado",
+         else "Examen teórico; declaración de la jefa de la agencia, no un conteo publicado",
          "May 2022" if e else "Mayo de 2022",
          a("nj", "NJ MVC press release" if e else "Comunicado de la MVC de Nueva Jersey")],
-        ["Missouri", "62.2%",
+        ["Missouri" if e else "Missouri", "62.2%",
          "All written tests at state exam sites, every license class, every attempt" if e
          else "Todos los exámenes escritos en los sitios del estado, todas las clases de licencia, todos los intentos",
-         "2021", a("mo", "Missouri Dept. of Public Safety" if e else "Depto. de Seguridad Pública de Misuri")],
+         "2021", a("mo", "Missouri Dept. of Public Safety" if e else "Depto. de Seguridad Pública de Missouri")],
         ["North Carolina" if e else "Carolina del Norte", "33%",
          "Teens taking the knowledge test at DMV, every attempt" if e
          else "Adolescentes en el examen teórico del DMV, todos los intentos",
          "Fiscal year 2012/13" if e else "Año fiscal 2012/13",
          a("nc", "NC Dept. of Public Instruction" if e else "Depto. de Instrucción Pública de Carolina del Norte")],
         ["California", "50.1%",
-         "First try, new applicants testing in English, a sample of test forms" if e
-         else "Primer intento, solicitantes nuevos en inglés, una muestra de exámenes",
+         "First try, applicants 18 or older for a first license, testing in English; all tests from one day, re-scored by computer" if e
+         else "Primer intento, solicitantes de 18 años o más de una primera licencia, en inglés; todos los exámenes de un día, calificados de nuevo por computadora",
          "August 2005" if e else "Agosto de 2005",
          a("ca", "California DMV research report" if e else "Informe de investigación del DMV de California")],
     ]
@@ -122,13 +122,13 @@ def render(lang: str) -> str:
     checked = CHECKED[0 if e else 1]
     if e:
         title = "Permit Test Statistics by State: How Many People Fail"
-        desc = ("How many people fail the written permit test? Figures published by state agencies in Oregon, "
-                "Minnesota, Maryland, New Jersey and more, each with a source.")
+        desc = ("How many people fail the written permit test? Published figures for Oregon, Minnesota, Maryland, "
+                "New Jersey and more, each with a link to its source.")
         crumb = [("DriveDrill", "/"), ("Permit test statistics", EN_PATH)]
     else:
         title = "Estadísticas del examen teórico de manejo por estado"
-        desc = ("¿Cuánta gente reprueba el examen teórico del permiso? Cifras publicadas por agencias estatales de "
-                "Oregon, Minnesota, Maryland y más, cada una con fuente.")
+        desc = ("¿Cuánta gente reprueba el examen teórico del permiso? Cifras publicadas de Oregon, Minnesota, "
+                "Maryland y más, cada una con el enlace a su fuente.")
         crumb = [("DriveDrill", "/es/"), ("Estadísticas del examen teórico", ES_PATH)]
     head = en.render_head(title, desc, SITE + path, en.alternates(EN_PATH, ES_PATH), en.breadcrumb_jsonld(crumb))
 
@@ -146,7 +146,7 @@ def render(lang: str) -> str:
         <p class="crumbs"><a href="/">&larr; DriveDrill home</a><a href="{ES_PATH}" hreflang="es" lang="es">En español</a></p>
         <span class="pill">STATISTICS</span>
         <h1 id="hero-title">Permit test statistics: how many people fail the written test.</h1>
-        <p class="sub">Only a few states publish their numbers. This page lists every figure we could trace to a state agency, with a link to each source. Checked {checked}.</p>
+        <p class="sub">We found published numbers for only a few states. This page lists every figure we could trace to a state agency, or to a news report that cites one, with a link to each source. Checked {checked}.</p>
       </div>
     </div>
   </section>
@@ -176,9 +176,9 @@ def render(lang: str) -> str:
   <section class="sec" id="oregon" aria-labelledby="oregon-title">
     <div class="wrap prose">
       <h2 class="sec-title" id="oregon-title">Oregon, year by year</h2>
-      <p>{a("or", "Oregon DMV")} publishes the result of every Class C knowledge test by language. The agency notes that these figures count tests, not people: someone who fails once and then passes is counted as one fail and one pass.</p>
+      <p>{a("or", "Oregon DMV")} publishes the result of every Class C knowledge test by language. Class C is the regular car license. The agency notes that these figures count tests, not people: someone who fails once and then passes is counted as one fail and one pass.</p>
 {table(["Year", "Tests", "Failed"], or_rows)}
-      <p>Oregon began online testing in October 2023 and revised all its test questions that month.</p>
+      <p>In 2022 Oregon removed the 28-day wait after a fourth failed try. It began online testing in October 2023 and revised all its test questions that month.</p>
       <h3>Oregon in 2025, by test language</h3>
       <p>The six languages with the most tests.</p>
 {table(["Language", "Tests", "Failed"], orl_rows)}
@@ -188,7 +188,7 @@ def render(lang: str) -> str:
   <section class="sec sec-alt" id="minnesota" aria-labelledby="minnesota-title">
     <div class="wrap prose">
       <h2 class="sec-title" id="minnesota-title">Minnesota, by test language</h2>
-      <p>Minnesota Driver and Vehicle Services reported Class D knowledge test results to the legislature in a {a("mn", "February 2026 report")}. It compares March 1 to December 15 of 2024 and of 2025, the months after the English, Hmong and Somali tests were rewritten in plain language. The report lists tests passed and failed; the shares below are worked out from those counts.</p>
+      <p>Minnesota Driver and Vehicle Services reported results of the Class D knowledge test, the one for the regular car license, to the legislature in a {a("mn", "February 2026 report")}. It compares March 1 to December 15, 2024, with the same months of 2025, after the English, Hmong and Somali tests were rewritten in plain language. The report lists tests passed and failed; the shares below are worked out from those counts.</p>
 {table(["Language", "Tests, 2024", "Failed, 2024", "Tests, 2025", "Failed, 2025"], mn_rows)}
     </div>
   </section>
@@ -201,7 +201,7 @@ def render(lang: str) -> str:
 {table(["Year", "Written tests", "Failed"], mo_rows)}
       <h3>North Carolina: teens</h3>
       <p>A {a("nc", "North Carolina Department of Public Instruction report")} gives DMV's figures for teens taking the knowledge test. The report says the figures include students who took the test more than once. They are old, and are here because few states have published anything like them.</p>
-{table(["Fiscal year", "Tests", "Failed", "Share failed"], nc_rows)}
+{table(["Fiscal year", "Tests", "Failed", "Share failed, as printed in the report"], nc_rows)}
     </div>
   </section>
 
@@ -212,7 +212,7 @@ def render(lang: str) -> str:
         <li><strong>Most figures count tests, not people.</strong> A person who fails twice and then passes is three tests. Only the Maryland &ldquo;about half&rdquo; figure and the California 2005 study are about the first try.</li>
         <li><strong>The states are not measuring the same thing.</strong> Missouri counts every written test, North Carolina counts teens only, and California's study is from 2005.</li>
         <li><strong>One state can hide large gaps.</strong> Oregon and Minnesota both show far more failed tests in some languages than in English.</li>
-        <li><strong>Honolulu shows how testing is moving online.</strong> The City and County of Honolulu {a("hi", "said")} that of more than 45,200 learner's permit tests taken in a year, 66% were taken online.</li>
+        <li><strong>Honolulu shows how testing is moving online.</strong> The City and County of Honolulu {a("hi", "said")} in January 2026 that of more than 45,200 learner's permit tests taken in a year, 66% were taken online.</li>
         <li><strong>No figure found.</strong> We searched and found no agency figure for Alabama, Connecticut, Delaware, Georgia, Illinois, Iowa, Kentucky, Michigan, Nevada, New Hampshire, New York, Ohio, Pennsylvania, South Carolina, Tennessee, Texas, Utah or Wisconsin. Other states are not listed because we have not finished looking.</li>
       </ul>
       <h3>Using this page</h3>
@@ -242,7 +242,7 @@ def render(lang: str) -> str:
         <p class="crumbs"><a href="/es/">&larr; Inicio de DriveDrill</a><a href="{EN_PATH}" hreflang="en" lang="en">In English</a></p>
         <span class="pill">ESTADÍSTICAS</span>
         <h1 id="hero-title">Estadísticas del examen teórico de manejo: cuánta gente lo reprueba.</h1>
-        <p class="sub">Pocos estados publican sus cifras. Esta página reúne todas las que pudimos rastrear hasta una agencia estatal, con el enlace a cada fuente. Revisado el {checked}.</p>
+        <p class="sub">Encontramos cifras publicadas de pocos estados. Esta página reúne todas las que pudimos rastrear hasta una agencia estatal, o hasta una noticia que cita a una, con el enlace a cada fuente. Revisado el {checked}.</p>
       </div>
     </div>
   </section>
@@ -253,7 +253,7 @@ def render(lang: str) -> str:
       <ul>
         <li>En Oregon, el 58% de los exámenes teóricos Clase C presentados en 2025 se reprobaron.</li>
         <li>La agencia de vehículos de Maryland dice que cerca de la mitad de quienes presentan el examen por primera vez lo reprueban.</li>
-        <li>El jefe de la agencia de vehículos de Nueva Jersey dijo en 2022 que más del 50% reprueba.</li>
+        <li>La jefa de la agencia de vehículos de Nueva Jersey dijo en 2022 que más del 50% reprueba.</li>
         <li>El idioma influye. En Oregon, en 2025, se reprobó la mitad de los exámenes presentados en inglés y el 79% de los presentados en español.</li>
         <li>No encontramos ninguna cifra nacional de una fuente del gobierno.</li>
       </ul>
@@ -265,16 +265,16 @@ def render(lang: str) -> str:
       <h2 class="sec-title" id="estados-title">Exámenes escritos reprobados, por estado</h2>
       <p>La cifra más reciente que encontramos para cada estado. Los estados miden cosas distintas: lea la columna del medio antes de comparar dos filas.</p>
 {table(["Estado", "Reprobados", "Qué cuenta", "Período", "Fuente"], summary_rows("es"))}
-      <p>Las cifras de Maryland, Virginia y el Distrito de Columbia vienen de un artículo de DCist / WAMU que cita a cada agencia. El artículo da para Maryland y Virginia la parte que pasó el examen (47% y 50%); la tabla muestra 100 menos esa cifra.</p>
+      <p>Las cifras de Maryland, Virginia y el Distrito de Columbia vienen de un artículo de DCist / WAMU que cita a cada agencia. El artículo da para Maryland y Virginia el porcentaje que aprobó el examen (47% y 50%); la tabla muestra 100 menos esa cifra.</p>
     </div>
   </section>
 
   <section class="sec" id="oregon" aria-labelledby="oregon-title">
     <div class="wrap prose">
       <h2 class="sec-title" id="oregon-title">Oregon, año por año</h2>
-      <p>El {a("or", "DMV de Oregon")} publica el resultado de todos los exámenes teóricos Clase C por idioma. La agencia aclara que estas cifras cuentan exámenes, no personas: quien reprueba una vez y luego pasa cuenta como un examen reprobado y uno pasado.</p>
+      <p>El {a("or", "DMV de Oregon")} publica el resultado de todos los exámenes teóricos de Clase C por idioma. La Clase C es la licencia común de automóvil. La agencia aclara que estas cifras cuentan exámenes, no personas: quien reprueba una vez y luego aprueba cuenta como un examen reprobado y uno aprobado.</p>
 {table(["Año", "Exámenes", "Reprobados"], or_rows)}
-      <p>Oregon empezó a ofrecer el examen en línea en octubre de 2023 y ese mes revisó todas las preguntas.</p>
+      <p>En 2022 Oregon eliminó la espera de 28 días después del cuarto intento reprobado. Empezó a ofrecer el examen en línea en octubre de 2023 y ese mes revisó todas las preguntas.</p>
       <h3>Oregon en 2025, por idioma del examen</h3>
       <p>Los seis idiomas con más exámenes.</p>
 {table(["Idioma", "Exámenes", "Reprobados"], orl_rows)}
@@ -284,20 +284,20 @@ def render(lang: str) -> str:
   <section class="sec sec-alt" id="minnesota" aria-labelledby="minnesota-title">
     <div class="wrap prose">
       <h2 class="sec-title" id="minnesota-title">Minnesota, por idioma del examen</h2>
-      <p>Los Servicios para Conductores y Vehículos de Minnesota (DVS) informaron a la legislatura los resultados del examen teórico Clase D en un {a("mn", "informe de febrero de 2026")}. Compara del 1 de marzo al 15 de diciembre de 2024 y de 2025, los meses posteriores a la nueva redacción en lenguaje sencillo de los exámenes en inglés, hmong y somalí. El informe da los exámenes pasados y reprobados; los porcentajes de abajo se calcularon con esos conteos.</p>
+      <p>Los Servicios para Conductores y Vehículos de Minnesota (DVS) informaron a la legislatura los resultados del examen teórico de Clase D, el de la licencia común de automóvil, en un {a("mn", "informe de febrero de 2026")}. Compara el período del 1 de marzo al 15 de diciembre de 2024 con el mismo período de 2025, después de que los exámenes en inglés, hmong y somalí se redactaran de nuevo en lenguaje sencillo. El informe da los exámenes aprobados y reprobados; los porcentajes de abajo se calcularon con esos conteos.</p>
 {table(["Idioma", "Exámenes, 2024", "Reprobados, 2024", "Exámenes, 2025", "Reprobados, 2025"], mn_rows)}
     </div>
   </section>
 
   <section class="sec" id="mas" aria-labelledby="mas-title">
     <div class="wrap prose">
-      <h2 class="sec-title" id="mas-title">Misuri y Carolina del Norte</h2>
-      <h3>Misuri: todos los exámenes escritos</h3>
-      <p>Un {a("mo", "documento de presupuesto del Departamento de Seguridad Pública de Misuri")} muestra los exámenes escritos reprobados en los sitios de examen del estado. El conteo incluye todos los tipos de examen escrito que se dan ahí, también los comerciales y los de motocicleta.</p>
+      <h2 class="sec-title" id="mas-title">Missouri y Carolina del Norte</h2>
+      <h3>Missouri: todos los exámenes escritos</h3>
+      <p>Un {a("mo", "documento de presupuesto del Departamento de Seguridad Pública de Missouri")} muestra los exámenes escritos reprobados en los sitios de examen del estado. El conteo incluye todos los tipos de examen escrito que se dan ahí, también los comerciales y los de motocicleta.</p>
 {table(["Año", "Exámenes escritos", "Reprobados"], mo_rows)}
       <h3>Carolina del Norte: adolescentes</h3>
       <p>Un {a("nc", "informe del Departamento de Instrucción Pública de Carolina del Norte")} da las cifras del DMV sobre adolescentes en el examen teórico. El informe dice que las cifras incluyen a estudiantes que presentaron el examen más de una vez. Son antiguas, y están aquí porque pocos estados han publicado algo parecido.</p>
-{table(["Año fiscal", "Exámenes", "Reprobados", "Parte reprobada"], nc_rows)}
+{table(["Año fiscal", "Exámenes", "Reprobados", "Porcentaje reprobado, según el informe"], nc_rows)}
     </div>
   </section>
 
@@ -305,11 +305,11 @@ def render(lang: str) -> str:
     <div class="wrap prose">
       <h2 class="sec-title" id="leer-title">Cómo leer estas cifras</h2>
       <ul>
-        <li><strong>Casi todas cuentan exámenes, no personas.</strong> Quien reprueba dos veces y luego pasa suma tres exámenes. Solo la cifra de Maryland de cerca de la mitad y el estudio de California de 2005 hablan del primer intento.</li>
-        <li><strong>Los estados no miden lo mismo.</strong> Misuri cuenta todos los exámenes escritos, Carolina del Norte solo a adolescentes, y el estudio de California es de 2005.</li>
+        <li><strong>Casi todas cuentan exámenes, no personas.</strong> Quien reprueba dos veces y luego aprueba suma tres exámenes. Solo la cifra de Maryland (&ldquo;cerca de la mitad&rdquo;) y el estudio de California de 2005 hablan del primer intento.</li>
+        <li><strong>Los estados no miden lo mismo.</strong> Missouri cuenta todos los exámenes escritos, Carolina del Norte solo a adolescentes, y el estudio de California es de 2005.</li>
         <li><strong>Un estado puede esconder diferencias grandes.</strong> En Oregon y en Minnesota se reprueban muchos más exámenes en algunos idiomas que en inglés.</li>
-        <li><strong>Honolulu muestra el paso al examen en línea.</strong> La Ciudad y Condado de Honolulu {a("hi", "informó")} que, de más de 45,200 exámenes del permiso de aprendizaje presentados en un año, el 66% se hizo en línea.</li>
-        <li><strong>Sin cifra.</strong> Buscamos y no encontramos una cifra de la agencia para Alabama, Carolina del Sur, Connecticut, Delaware, Georgia, Illinois, Iowa, Kentucky, Míchigan, Nevada, Nueva York, Nuevo Hampshire, Ohio, Pensilvania, Tennessee, Texas, Utah ni Wisconsin. Los demás estados no aparecen porque no hemos terminado de buscar.</li>
+        <li><strong>Honolulu muestra el paso al examen en línea.</strong> La Ciudad y Condado de Honolulu {a("hi", "informó")} en enero de 2026 que, de más de 45,200 exámenes del permiso de aprendizaje presentados en un año, el 66% se hizo en línea.</li>
+        <li><strong>Sin cifra.</strong> Buscamos y no encontramos una cifra de la agencia para Alabama, Carolina del Sur, Connecticut, Delaware, Georgia, Illinois, Iowa, Kentucky, Michigan, Nevada, Nueva York, Nuevo Hampshire, Ohio, Pensilvania, Tennessee, Texas, Utah ni Wisconsin. Los demás estados no aparecen porque no hemos terminado de buscar.</li>
       </ul>
       <h3>Cómo usar esta página</h3>
       <p>Puede citar estas cifras y enlazar esta página. Por favor, dé crédito también a la agencia que publicó cada número. Si conoce una cifra publicada que falte, avísenos en <a href="/es/soporte/">Soporte</a>.</p>
