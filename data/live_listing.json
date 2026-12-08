@@ -20,7 +20,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6787,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -40,7 +40,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3634,
+    "ratings": 3609,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV Practice Test 2026 OneDMV",
     "subtitle": "Permit Test & Driving Rules",
     "icon": "/img/live/6451404633.png",
-    "ratings": 3483,
+    "ratings": 3479,
     "stars": 4.5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV Driving Test Driver Start",
     "subtitle": "Ace Your Driver's License Test",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8342,
+    "ratings": 8335,
     "stars": 5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV Driving Permit Test Prep",
     "subtitle": "Online Drivers Ed Course Hub",
     "icon": "/img/live/444873616.png",
-    "ratings": 12609,
+    "ratings": 12608,
     "stars": 4.5,
     "us": false
    },
@@ -137,7 +137,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30644,
+    "ratings": 30647,
     "stars": 4.5,
     "us": false
    },
@@ -167,8 +167,8 @@
     "name": "PermitGo: DMV Test Prep",
     "subtitle": "DMV Prep Test 2026",
     "icon": "/img/live/6803260851.png",
-    "ratings": 1,
-    "stars": 5,
+    "ratings": 2,
+    "stars": 3,
     "us": false
    },
    {
@@ -187,7 +187,7 @@
     "name": "DMV Test Pro - 2026 Permit",
     "subtitle": "Pass Car/CDL/Moto. All States.",
     "icon": "/img/live/6755137598.png",
-    "ratings": 190,
+    "ratings": 191,
     "stars": 4.5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-08T20:50:02+00:00",
- "checkedEpoch": 1796763002
+ "checkedAt": "2026-12-08T21:50:03+00:00",
+ "checkedEpoch": 1796766603
 }
