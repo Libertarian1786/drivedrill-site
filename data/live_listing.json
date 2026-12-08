@@ -86,20 +86,20 @@
    },
    {
     "pos": 9,
-    "id": "444873616",
+    "id": "6780886424",
     "name": "",
     "subtitle": "",
-    "icon": "/img/live/444873616.png",
+    "icon": "/img/live/6780886424.png",
     "ratings": 0,
     "stars": 0,
     "us": false
    },
    {
     "pos": 10,
-    "id": "6780886424",
+    "id": "444873616",
     "name": "",
     "subtitle": "",
-    "icon": "/img/live/6780886424.png",
+    "icon": "/img/live/444873616.png",
     "ratings": 0,
     "stars": 0,
     "us": false
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-08T01:35:03+00:00",
- "checkedEpoch": 1796693703
+ "checkedAt": "2026-12-08T01:50:02+00:00",
+ "checkedEpoch": 1796694602
 }
