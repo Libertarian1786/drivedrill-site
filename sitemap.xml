@@ -58,6 +58,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/libraries/"/>
   </url>
   <url>
+    <loc>https://drivedrill.app/permit-test-statistics/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/permit-test-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/estadisticas-examen-teorico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/permit-test-statistics/"/>
+  </url>
+  <url>
+    <loc>https://drivedrill.app/es/estadisticas-examen-teorico/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/permit-test-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/estadisticas-examen-teorico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/permit-test-statistics/"/>
+  </url>
+  <url>
     <loc>https://drivedrill.app/guarantee/</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
@@ -3641,7 +3657,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/guides/virginia-dmv-knowledge-exam-passing-score-retake/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/virginia-dmv-knowledge-exam-passing-score-retake/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-teorico-virginia-dmv-puntaje-repetir/"/>
@@ -3649,7 +3665,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/guias/examen-teorico-virginia-dmv-puntaje-repetir/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/virginia-dmv-knowledge-exam-passing-score-retake/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-teorico-virginia-dmv-puntaje-repetir/"/>
@@ -3657,7 +3673,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/guides/georgia-learners-permit-test-passing-score-languages/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/georgia-learners-permit-test-passing-score-languages/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-georgia-puntaje-idiomas/"/>
@@ -3665,7 +3681,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/guias/examen-permiso-georgia-puntaje-idiomas/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/georgia-learners-permit-test-passing-score-languages/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-georgia-puntaje-idiomas/"/>
@@ -3673,7 +3689,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/guides/oregon-permit-test-35-questions-online-or-dmv/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/oregon-permit-test-35-questions-online-or-dmv/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-oregon-35-preguntas-en-linea-o-dmv/"/>
@@ -3681,7 +3697,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/guias/examen-permiso-oregon-35-preguntas-en-linea-o-dmv/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/oregon-permit-test-35-questions-online-or-dmv/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-oregon-35-preguntas-en-linea-o-dmv/"/>
@@ -3689,7 +3705,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/guides/iowa-instruction-permit-under-18-age-test-fee/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/iowa-instruction-permit-under-18-age-test-fee/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/permiso-de-aprendizaje-iowa-menores-edad-examen-costo/"/>
@@ -3697,7 +3713,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/guias/permiso-de-aprendizaje-iowa-menores-edad-examen-costo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/iowa-instruction-permit-under-18-age-test-fee/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/permiso-de-aprendizaje-iowa-menores-edad-examen-costo/"/>

@@ -66,6 +66,15 @@ class _BodyCheck(HTMLParser):
                 self.errors.append(f"{self.where}: attribute {k!r} on <{tag}> not allowed")
 
 
+
+def intro_html(text: str) -> str:
+    """The intro, escaped, except links to this site's own pages (<a href="/...">...</a>), which the
+    writer rule puts in the first sentence. 2026-12-08: they were printed as raw code."""
+    out = esc(text)
+    out = re.sub(r'&lt;a href=&quot;(/[A-Za-z0-9/_-]*)&quot;&gt;', r'<a href="">', out)
+    return out.replace("&lt;/a&gt;", "</a>")
+
+
 def load_guides() -> list[dict]:
     guides, errors, seen = [], [], set()
     for f in sorted(DATA.glob("*.json")) if DATA.is_dir() else []:
@@ -261,7 +270,7 @@ def render_guide(g: dict, lang: str) -> str:
       <div class="wrap hero-copy">
         <p class="crumbs"><a href="{c['hub']}">{c['back']}</a></p>
         <h1 id="hero-title">{esc(d['h1'])}</h1>
-        <p class="sub">{esc(d['intro'])}</p>
+        <p class="sub">{intro_html(d['intro'])}</p>
       </div>
     </div>
   </section>

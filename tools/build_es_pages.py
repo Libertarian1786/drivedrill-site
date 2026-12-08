@@ -416,6 +416,7 @@ def render_state_page(state: dict, es_pack: dict, questions: list[dict],
         + [("/es/#estados", "Los 50 estados y DC")])
     more_html = en.chip_list([("/es/motocicleta/", "Examen de motocicleta"),
                               ("/es/padres/", "Para padres"), ("/es/bibliotecas/", "Para bibliotecas y escuelas"),
+                              ("/es/estadisticas-examen-teorico/", "Estadísticas del examen"),
                               ("/es/garantia/", "Garantía de aprobación")])
 
     hero = en.render_hero(

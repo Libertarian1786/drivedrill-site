@@ -530,3 +530,10 @@ code { background: var(--surface); border: 1px solid var(--line); border-radius:
 .hero-test .hero-copy { padding-bottom: 6px; }
 .hero-test .sub { margin: 14px 0 0; }
 .sec-test { padding-top: 22px; }
+
+/* 2026-12-08: tables of the statistics page (tools/stats_page.py) */
+.stat-wrap { overflow-x: auto; margin: 0 0 18px; }
+.stat { border-collapse: collapse; width: 100%; font-size: 16px; background: #fff; border-radius: 12px; }
+.stat th, .stat td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #DCE6F2; vertical-align: top; }
+.stat thead th { font-weight: 700; white-space: nowrap; }
+.stat tbody tr:last-child td { border-bottom: 0; }

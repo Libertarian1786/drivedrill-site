@@ -57,7 +57,7 @@ def render_en(all_states: list[dict]) -> str:
          "No. The practice pages carry no advertising and no analytics scripts."),
         ("Are these the real test questions?",
          "No. They are practice questions written in the style of each state's knowledge test. The state's "
-         "own driver handbook is the authority, and every state page links to it."),
+         "own driver handbook is the authority, and every state page links to the state's official site."),
         ("Is DriveDrill part of the DMV?",
          "No. DriveDrill is an independent study app and is not affiliated with any state agency."),
         ("What does DriveDrill sell?",
@@ -93,7 +93,7 @@ def render_en(all_states: list[dict]) -> str:
         <li>A full-length practice exam for {full} states, with the same number of questions as the state's knowledge test.</li>
         <li>Every answer explained as soon as it is picked.</li>
         <li>Every test in English and in Spanish.</li>
-        <li>A link to each state's official driver handbook.</li>
+        <li>A link to each state's official licensing agency or driver handbook.</li>
       </ul>
     </div>
   </section>
@@ -150,15 +150,15 @@ def render_es(all_states: list[dict]) -> str:
         ("¿Cuesta algo?",
          "No. Los exámenes de práctica de este sitio web son gratis para usuarios, estudiantes y personal."),
         ("¿Hace falta una cuenta o una descarga?",
-         "No. Cada examen se abre en el navegador de una computadora, una tableta o un teléfono. No hay nada "
-         "que instalar ni registro."),
+         "No. Cada examen se abre en el navegador de una computadora, una tableta o un teléfono. No hay que "
+         "instalar nada ni registrarse."),
         ("¿Hay anuncios?",
-         "No. Las páginas de práctica no tienen publicidad ni programas de analítica."),
+         "No. Las páginas de práctica no tienen publicidad ni herramientas de análisis."),
         ("¿Son las preguntas del examen real?",
          "No. Son preguntas de práctica escritas al estilo del examen teórico de cada estado. El manual oficial "
-         "del conductor del estado es la referencia, y la página de cada estado tiene el enlace."),
+         "del conductor del estado es la referencia, y la página de cada estado enlaza al sitio oficial del estado."),
         ("¿DriveDrill es parte del DMV?",
-         "No. DriveDrill es una app de estudio independiente y no está afiliada a ninguna agencia estatal."),
+         "No. DriveDrill es una app de estudio independiente y no está afiliada a ningún organismo estatal."),
         ("¿Qué vende DriveDrill?",
          "Una app para iPhone con el banco completo de preguntas de cada estado. Las páginas de práctica tienen "
          "un botón para verla. Nadie necesita la app para usar los exámenes de este sitio web."),
@@ -192,7 +192,7 @@ def render_es(all_states: list[dict]) -> str:
         <li>Un examen de práctica completo para {full} estados, con el mismo número de preguntas que el examen teórico del estado.</li>
         <li>Cada respuesta se explica en cuanto se elige.</li>
         <li>Todos los exámenes en español y en inglés.</li>
-        <li>El enlace al manual oficial del conductor de cada estado.</li>
+        <li>El enlace a la agencia oficial de licencias o al manual del conductor de cada estado.</li>
       </ul>
     </div>
   </section>
