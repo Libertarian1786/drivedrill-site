@@ -734,6 +734,8 @@ p.t, .ticks span, .g-list li, .cap, .lede, .mini-cta p { text-wrap: pretty; }
 @media (max-width: 899px) { .step .key { border-radius: 12px; } }
 /* hero trust row on a phone: the guarantee card a little wider, so each card keeps to two lines */
 @media (max-width: 599px) { .hero-proof { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); } .hero-proof .hp .u { white-space: nowrap; } }
+/* 2026-12-12: the rating card carries the rating count, so its label may wrap to a second line on phones */
+@media (max-width: 599px) { .hero-proof .hp.rate .u { white-space: normal; } }
 @media (max-width: 370px) { .hero-proof .hp .u { font-size: 12px; } .hero-proof .shield-s { width: 26px; } }
 
 /* ---------- round 10 ---------- */

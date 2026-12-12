@@ -30,21 +30,24 @@ SITE_ROOT = Path(__file__).resolve().parent.parent
 APP_STORE = "https://apps.apple.com/us/app/id6813140105"
 # 2026-11-21: the separate app CDL Prep: Permit Practice 2026, for the /cdl-prep/ and /es/cdl-prep/ pages only
 CDL_PREP_APP_STORE = "https://apps.apple.com/app/id6837504063"
+# 2026-12-12 (owner): Spanish pages go to the Spanish custom product page (the one the Meta ads use), so a visitor
+# whose iPhone is set to English still lands on the Spanish screenshots and promo text
+APP_STORE_ES = APP_STORE + "?ppid=1120044b-a17d-48ce-b781-ee382c3ba46f"
 
 STORE_LINKS = {
     "car": APP_STORE,            # home page, /practice/, /practice/<state>/, /guarantee/
     "cdl": APP_STORE,            # /cdl/
     "motorcycle": APP_STORE,     # /motorcycle/
-    "es-car": APP_STORE,         # /es/, /es/<state>/, /es/garantia/
-    "es-cdl": APP_STORE,         # /es/cdl/
-    "es-motorcycle": APP_STORE,  # /es/motocicleta/
+    "es-car": APP_STORE_ES,         # /es/, /es/<state>/, /es/garantia/
+    "es-cdl": APP_STORE_ES,         # /es/cdl/
+    "es-motorcycle": APP_STORE_ES,  # /es/motocicleta/
     # 2026-11-11 (owner): the hidden /rate/ page, reached only by its QR code: install, then Apple's review screen
     "rate-install": APP_STORE,
     "rate-review": APP_STORE + "?action=write-review",
     # 2026-11-27 (owner: "Ok do that"): hidden /find/ + /es/buscar/ (live App Store search order); on iPhone the page
     # swaps this for an App Store search link, so the download comes from a search
     "find-get": APP_STORE,
-    "find-get-es": APP_STORE,
+    "find-get-es": APP_STORE_ES,
     "cdl-prep": CDL_PREP_APP_STORE,     # /cdl-prep/, /cdl-prep/guarantee/
     "es-cdl-prep": CDL_PREP_APP_STORE,  # /es/cdl-prep/, /es/cdl-prep/garantia/
 }
