@@ -193,16 +193,6 @@
    },
    {
     "pos": 9,
-    "id": "6799376292",
-    "name": "",
-    "subtitle": "",
-    "icon": "/img/live/6799376292.png",
-    "ratings": 0,
-    "stars": 0,
-    "us": false
-   },
-   {
-    "pos": 10,
     "id": "6478421843",
     "name": "",
     "subtitle": "",
@@ -210,9 +200,19 @@
     "ratings": 0,
     "stars": 0,
     "us": false
+   },
+   {
+    "pos": 10,
+    "id": "6799376292",
+    "name": "",
+    "subtitle": "",
+    "icon": "/img/live/6799376292.png",
+    "ratings": 0,
+    "stars": 0,
+    "us": false
    }
   ]
  },
- "checkedAt": "2026-12-12T22:05:03+00:00",
- "checkedEpoch": 1797113103
+ "checkedAt": "2026-12-12T22:35:03+00:00",
+ "checkedEpoch": 1797114903
 }
