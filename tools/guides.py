@@ -244,6 +244,16 @@ def crumbs_ld(lang: str, items: list[tuple[str, str]]) -> dict:
                                 for i, (n, p) in enumerate(items, 1)]}
 
 
+def _store_href(slot: str) -> str:
+    """The slot's App Store URL from tools/store_links.py, the one place store URLs live (2026-12-13: the Spanish
+    slots moved to the Spanish custom product page on 12-12 and a fixed URL here undid that on every rebuild)."""
+    tools = str(SITE_ROOT / "tools")
+    if tools not in sys.path:
+        sys.path.insert(0, tools)
+    import store_links
+    return store_links.STORE_LINKS[slot]
+
+
 def cta(lang: str) -> str:
     c = L[lang]
     slot, img, alt = c["badge"]
@@ -251,7 +261,7 @@ def cta(lang: str) -> str:
     <div class="wrap prose">
       <h2 class="sec-title" id="cta-title">{c['cta_h']}</h2>
       <p>{c['cta_p']}</p>
-      <p><a class="store-link appstore" data-store="{slot}" href="https://apps.apple.com/us/app/id6813140105"><img src="{img}" alt="{alt}" width="162" height="54"></a></p>
+      <p><a class="store-link appstore" data-store="{slot}" href="{html.escape(_store_href(slot), quote=True)}"><img src="{img}" alt="{alt}" width="162" height="54"></a></p>
     </div>
   </section>'''
 
