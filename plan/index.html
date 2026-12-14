@@ -1,36 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
-<title>DriveDrill plans</title>
-<meta name="description" content="Choose a DriveDrill plan and unlock the app on your iPhone.">
+<title>DriveDrill: pasa el examen del DMV en español</title>
+<meta name="description" content="Practica el examen del DMV de tu estado en español, en tu iPhone.">
 <link rel="canonical" href="https://drivedrill.app/plan/">
 <link rel="icon" href="/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#DCEBFA">
-<link rel="stylesheet" href="/style.css">
 <style>
-  body { background: #DCEBFA; }
-  .plan { max-width: 30rem; margin: 0 auto; padding: 0 0 2rem; }
-  #paywall { min-height: 34rem; }
-  .plan .wait { text-align: center; color: #3E5873; padding: 4rem 1rem; }
-  .plan .fine { text-align: center; color: #3E5873; font-size: .92rem; margin: 1rem 1rem 0; }
-  .plan .big { display: block; margin: 1.4rem 1rem .6rem; padding: 1rem 1.2rem; border-radius: 18px; text-align: center;
-    background: linear-gradient(180deg, #11895D, #0E7A53); color: #fff; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
-  .plan [hidden] { display: none !important; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  /* RevenueCat pins the plan buttons to the bottom of the screen, which covers the pass guarantee. On this page they sit in the flow. */
-  #paywall .footer-wrapper { position: static !important; }
-  .langs { display: inline-flex; border: 1.5px solid currentColor; border-radius: 999px; overflow: hidden; font-size: 13px; font-weight: 700; }
-  .langs a { padding: 4px 11px; text-decoration: none; color: inherit; }
-  .langs a[aria-current="true"] { background: #0E7A53; color: #fff; }
-  .nav .langs a:hover { text-decoration: none; }
+  /* Owner 2026-12-14: one small page for Meta ads -> web -> app. Its own styles, so nothing else has to load first. */
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #DCEBFA; color: #10263D; font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .top { display: flex; align-items: center; gap: .55rem; padding: .8rem 1rem; font-weight: 800; font-size: 1.1rem; }
+  .top img { border-radius: 8px; }
+  main { max-width: 30rem; margin: 0 auto; padding: 0 1rem 2.5rem; }
+  h1 { font-size: 1.7rem; line-height: 1.15; margin: .6rem 0 .4rem; }
+  h2 { font-size: 1.3rem; line-height: 1.2; margin: 0 0 .7rem; }
+  .sub { margin: 0 0 1.1rem; color: #2C4763; }
+  .card { background: #fff; border-radius: 20px; padding: 1.15rem; margin: 0 0 1rem; box-shadow: 0 1px 0 rgba(16,38,61,.06); }
+  .q { font-weight: 700; margin: 0 0 .6rem; }
+  select { width: 100%; font: inherit; padding: .85rem .8rem; border-radius: 14px; border: 2px solid #B9CDE2; background: #fff; color: inherit; }
+  .opts { display: grid; gap: .55rem; }
+  .opt { font: inherit; font-weight: 600; text-align: left; padding: .85rem .9rem; border-radius: 14px; border: 2px solid #B9CDE2; background: #fff; color: inherit; cursor: pointer; }
+  .opt[aria-pressed="true"] { border-color: #0E7A53; background: #E8F6EF; }
+  ul.has { list-style: none; margin: 0 0 1rem; padding: 0; }
+  ul.has li { padding: .32rem 0 .32rem 1.7rem; position: relative; }
+  ul.has li::before { content: "✓"; position: absolute; left: 0; top: .3rem; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #0E7A53; color: #fff; font-size: .8rem; font-weight: 800; text-align: center; line-height: 1.2rem; }
+  .offer { border: 2px solid #0E7A53; border-radius: 16px; padding: .9rem 1rem; margin: 0 0 .9rem; background: #F4FBF7; }
+  .offer .name { font-weight: 700; }
+  .offer .price { font-size: 1.9rem; font-weight: 800; line-height: 1.1; margin: .15rem 0; }
+  .offer .price small { font-size: 1rem; font-weight: 700; }
+  .offer .terms { font-weight: 700; margin: .3rem 0 0; }
+  .big { display: block; width: 100%; font: inherit; font-weight: 800; font-size: 1.2rem; text-align: center; text-decoration: none; padding: 1rem 1.2rem; border: 0; border-radius: 18px; color: #fff; background: linear-gradient(180deg, #11895D, #0E7A53); cursor: pointer; }
+  .big[disabled] { opacity: .6; }
+  .after { text-align: center; color: #2C4763; margin: .8rem 0 0; }
+  .fine { text-align: center; color: #3E5873; font-size: .92rem; margin: 1.2rem 0 0; }
+  .fine a { color: inherit; }
+  [hidden] { display: none !important; }
 </style>
-<!-- Owner 2026-12-05 ("lets finish tiktok"): TikTok's tracker, on this sales page only, so TikTok can count which ad
-     visits start a trial or buy. It is NOT on the unlock pages: their address carries the buyer's one-time unlock link. -->
+<!-- Owner 2026-12-05 ("lets finish tiktok"): TikTok's tracker, on this sales page only. It is NOT on the unlock pages:
+     their address carries the buyer's one-time unlock link. -->
 <script>
 !function (w, d, t) {
 w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
@@ -40,9 +54,8 @@ ttq.load('DCAFI4JC77U0JHC436RG');
 ttq.page();
 }(window, document, 'ttq');
 </script>
-<!-- Owner 2026-12-14 ("You are now in Charge of the drive drill project entirely"): Meta's tracker, on this sales page only,
-     so a Meta ad sent here can count who starts a trial or buys and look for more buyers. Same rule as TikTok's:
-     it is NOT on the unlock pages, whose address carries the buyer's one-time unlock link. -->
+<!-- Owner 2026-12-14: Meta's tracker, on this sales page only, so a Meta ad sent here can count who buys and look for
+     more buyers. It is NOT on the unlock pages, whose address carries the buyer's one-time unlock link. -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
@@ -52,150 +65,219 @@ fbq('track', 'PageView');
 </script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" id="brand" href="/"><img src="/img/icon-192.png" alt="" width="32" height="32">DriveDrill</a>
-    <nav class="nav" aria-label="Language">
-      <span class="langs">
-        <a id="to-en" href="?lang=en" hreflang="en" lang="en">English</a>
-        <a id="to-es" href="?lang=es" hreflang="es" lang="es">Español</a>
-      </span>
-    </nav>
-  </div>
-</header>
+<header class="top"><img src="/img/icon-192.png" alt="" width="32" height="32">DriveDrill</header>
 
 <main>
-  <div class="plan">
-    <!-- Owner 2026-12-05 ("1" = our own page): the sales page for ads, on our site so the buyer can switch English / Español
-         on every step. The plans, prices, trial and wording all come from RevenueCat (offering car_web_ads and its paywall);
-         this page only picks the language and hands the finished purchase to the unlock page. -->
-    <h1 class="sr" data-t="h1">DriveDrill plans</h1>
-    <div id="paywall"><p class="wait" id="wait" data-t="wait">Loading…</p></div>
-    <div id="fallback" hidden>
-      <a class="big" id="fallback-link" href="https://pay.rev.cat/ngjanvgtcbufktmg/" data-t="fb_button">See the plans</a>
+  <!-- Owner 2026-12-14 (brief): Meta ads -> this page -> the app. State, exam date, what you get, one plan, pay.
+       Owner 2026-12-14 ("Just do the 9.99 pass no trial per week"; "Renews weekly"): one plan, $9.99 a week, no free trial.
+       This page is never linked from inside the iPhone app. -->
+  <h1>Pasa el examen del DMV a la primera</h1>
+  <p class="sub">En español, con el examen de tu estado, en tu iPhone.</p>
+
+  <section class="card" id="step-state">
+    <p class="q"><label for="state">¿En qué estado es tu examen?</label></p>
+    <select id="state" translate="no">
+      <option value="">Elige tu estado</option>
+    </select>
+  </section>
+
+  <section class="card" id="step-date" hidden>
+    <p class="q" id="date-q">¿Cuándo es tu examen?</p>
+    <div class="opts" role="group" aria-labelledby="date-q">
+      <button class="opt" type="button" data-date="week" aria-pressed="false">Esta semana</button>
+      <button class="opt" type="button" data-date="two_weeks" aria-pressed="false">En unas 2 semanas</button>
+      <button class="opt" type="button" data-date="month" aria-pressed="false">En un mes o más</button>
+      <button class="opt" type="button" data-date="none" aria-pressed="false">Todavía no tengo fecha</button>
     </div>
-    <p class="fine"><span data-t="help">Need help?</span> <a href="mailto:support@drivedrill.app">support@drivedrill.app</a></p>
+  </section>
+
+  <section class="card" id="step-plan" hidden>
+    <h2 id="plan-title">Tu plan para el examen</h2>
+    <ul class="has">
+      <li id="has-format">El formato real del examen de tu estado</li>
+      <li>Escenas de manejo en 3D</li>
+      <li>Señales de tránsito</li>
+      <li>Modo audio: estudia escuchando</li>
+      <li>Funciona sin internet</li>
+    </ul>
+    <div class="offer">
+      <div class="name">Acceso completo</div>
+      <div class="price"><span id="price">$9.99</span> <small>por semana</small></div>
+      <p class="terms">Se cobra cada semana · Cancela cuando quieras</p>
+    </div>
+    <button class="big" id="pay" type="button" disabled>Cargando…</button>
+    <p class="after">Después de pagar, descargas la app y la desbloqueas con un toque.</p>
+  </section>
+
+  <div class="card" id="fallback" hidden>
+    <p class="q">No pudimos cargar el pago.</p>
+    <a class="big" href="">Intentar de nuevo</a>
   </div>
+
+  <p class="fine">¿Necesitas ayuda? <a href="mailto:support@drivedrill.app">support@drivedrill.app</a></p>
 </main>
 
 <script src="/vendor/purchases-js-1.80.0.umd.js"></script>
 <script>
 (function () {
   var KEY = "rcb_chHJVMMmadPkRqRMerGIPfUTTSKZ";          // RevenueCat Web Billing public key for "DriveDrill Web" (public by design)
-  var OFFERING = "car_web_ads";
-  var ES = { h1: "Planes de DriveDrill", wait: "Cargando…", fb_button: "Ver los planes", help: "¿Necesitas ayuda?" };
+  var OFFERING = "car_web_meta";                         // one package: $9.99 a week, no trial
+  var PRODUCT = "car_weekly_web_999_nt";
+  var EVENTS = "https://drivedrill-web-events.fly.dev/purchase";   // our server: checks the purchase with RevenueCat, then tells Meta (Conversions API)
+  var TEST_CODE = "";                                    // only the local test copy sets a Meta test code
 
-  // Language: the switch (?lang=) wins, then the last choice on this device, then the phone's language.
-  var q = new URLSearchParams(location.search);
-  var lang = q.get("lang");
-  try { if (lang !== "en" && lang !== "es") lang = sessionStorage.getItem("dd_lang"); } catch (e) {}
-  if (lang !== "en" && lang !== "es") lang = (navigator.language || "").toLowerCase().indexOf("es") === 0 ? "es" : "en";
-  try { sessionStorage.setItem("dd_lang", lang); } catch (e) {}
+  var STATES = ["Alabama","Alaska","Arizona","Arkansas","California","Carolina del Norte","Carolina del Sur","Colorado","Connecticut",
+    "Dakota del Norte","Dakota del Sur","Delaware","Florida","Georgia","Hawái","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky",
+    "Luisiana","Maine","Maryland","Massachusetts","Míchigan","Minnesota","Misisipi","Misuri","Montana","Nebraska","Nevada",
+    "Nueva Jersey","Nueva York","Nuevo Hampshire","Nuevo México","Ohio","Oklahoma","Oregón","Pensilvania","Rhode Island","Tennessee",
+    "Texas","Utah","Vermont","Virginia","Virginia Occidental","Washington","Washington D. C.","Wisconsin","Wyoming"];
+  var DATE_LINE = { week: "Tu examen es esta semana. Empieza hoy.", two_weeks: "Tienes unas 2 semanas. Vas a tiempo.",
+    month: "Tienes tiempo de sobra para llegar listo.", none: "Prepárate ahora y pon la fecha cuando estés listo." };
 
-  document.documentElement.lang = lang;
-  document.getElementById("brand").href = lang === "es" ? "/es/" : "/";
-  document.getElementById("to-" + lang).setAttribute("aria-current", "true");
-  // keep anything else on the address (ad tags) when switching language
-  ["en", "es"].forEach(function (l) {
-    var p = new URLSearchParams(location.search); p.set("lang", l);
-    document.getElementById("to-" + l).href = "?" + p.toString();
-  });
-  if (lang === "es") {
-    var nodes = document.querySelectorAll("[data-t]");
-    for (var i = 0; i < nodes.length; i++) { var k = nodes[i].getAttribute("data-t"); if (ES[k]) nodes[i].textContent = ES[k]; }
-  }
+  function $(id) { return document.getElementById(id); }
+  function keep(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+  function kept(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
 
-  // TikTok events (never let tracking break the page). Names are TikTok's standard ones.
+  // Tracking never breaks the page. Names are the standard ones of each ad platform.
   function tt(name, data) { try { if (window.ttq) window.ttq.track(name, data || {}); } catch (e) {} }
-  // Meta events, same moments as TikTok's. Names are Meta's standard ones.
-  function fb(name, data) { try { if (window.fbq) window.fbq("track", name, data || {}); } catch (e) {} }
+  function fb(name, data, opts) { try { if (window.fbq) window.fbq("track", name, data || {}, opts || {}); } catch (e) {} }
+  function cookie(name) { var m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
 
-  function fallback() {
-    document.getElementById("paywall").hidden = true;
-    document.getElementById("fallback").hidden = false;
+  // Meta's click id arrives on the address (fbclid) when the visit comes from an ad: keep it for the purchase report.
+  var q = new URLSearchParams(location.search);
+  if (q.get("fbclid") && !kept("dd_fbc")) keep("dd_fbc", "fb.1." + Date.now() + "." + q.get("fbclid"));
+
+  var item = { content_ids: [PRODUCT], content_type: "product", value: 9.99, currency: "USD" };
+  tt("ViewContent", { content_id: PRODUCT, content_type: "product", value: 9.99, currency: "USD" });
+  fb("ViewContent", item);
+
+  // --- steps -------------------------------------------------------------------------------------------------------
+  var sel = $("state");
+  STATES.forEach(function (s) { var o = document.createElement("option"); o.value = s; o.textContent = s; sel.appendChild(o); });
+  function show(el) { if (el.hidden) { el.hidden = false; try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {} } }
+  function drawPlan() {
+    var s = sel.value, d = kept("dd_date");
+    $("plan-title").textContent = s ? "Tu plan para el examen de " + s : "Tu plan para el examen";
+    $("has-format").textContent = s ? "El formato real del examen de " + s : "El formato real del examen de tu estado";
+    var line = $("date-line");
+    if (d && DATE_LINE[d]) {
+      if (!line) { line = document.createElement("p"); line.id = "date-line"; line.className = "sub"; $("plan-title").after(line); }
+      line.textContent = DATE_LINE[d];
+    }
   }
+  sel.addEventListener("change", function () { if (!sel.value) return; keep("dd_state", sel.value); drawPlan(); show($("step-date")); });
+  var opts = document.querySelectorAll(".opt");
+  for (var i = 0; i < opts.length; i++) opts[i].addEventListener("click", function () {
+    for (var j = 0; j < opts.length; j++) opts[j].setAttribute("aria-pressed", opts[j] === this ? "true" : "false");
+    keep("dd_date", this.getAttribute("data-date")); drawPlan(); show($("step-plan"));
+  });
+  // a buyer who closed the payment box comes back to where they were
+  if (kept("dd_state")) { sel.value = kept("dd_state"); $("step-date").hidden = false; }
+  if (kept("dd_date")) {
+    for (var k = 0; k < opts.length; k++) opts[k].setAttribute("aria-pressed", opts[k].getAttribute("data-date") === kept("dd_date") ? "true" : "false");
+    $("step-plan").hidden = false;
+  }
+  drawPlan();
 
+  // --- payment -----------------------------------------------------------------------------------------------------
+  function fallback() { $("pay").hidden = true; $("fallback").hidden = false; }
   function unlockUrl(redeemUrl) {
-    var base = lang === "es" ? "/es/desbloquear/" : "/unlock.html";
-    return base + "?lang=" + lang + "&from=plan&redeem_url=" + encodeURIComponent(redeemUrl);   // from=plan: this buyer came from an ad and may not have the app yet
+    return "/es/desbloquear/?lang=es&from=plan" + (redeemUrl ? "&redeem_url=" + encodeURIComponent(redeemUrl) : "&paid=1");
+  }
+  // The same id for the Pixel and for the server, so Meta counts the purchase once. Mirrors server.js eventId().
+  function eventId(appUserId) {
+    var bytes = new TextEncoder().encode(appUserId + "|" + PRODUCT);
+    return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+      var h = "", a = new Uint8Array(buf);
+      for (var i = 0; i < a.length; i++) h += ("0" + a[i].toString(16)).slice(-2);
+      return "p." + h.slice(0, 32);
+    });
+  }
+  // Our server checks the purchase with RevenueCat. When it is real it tells Meta and answers ok.
+  function ask(appUserId) {
+    var body = { app_user_id: appUserId, fbp: cookie("_fbp"), fbc: cookie("_fbc") || kept("dd_fbc") || "", url: location.origin + location.pathname };
+    if (TEST_CODE) body.test_event_code = TEST_CODE;
+    return fetch(EVENTS, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), keepalive: true })
+      .then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+  function tellServer(appUserId, again) {
+    return ask(appUserId).then(function (answer) {
+      // one more try a moment later if the server could not see the purchase yet
+      if ((!answer || !answer.ok) && !again) return new Promise(function (r) { setTimeout(r, 3000); }).then(function () { return tellServer(appUserId, true); });
+      return answer;
+    });
   }
 
-  function start() {
-    var P = window.Purchases && window.Purchases.Purchases;
-    if (!P || KEY.indexOf("rcb_") !== 0) return fallback();
-    // one anonymous buyer id per visit, kept across a language switch
-    var id = null;
-    try { id = sessionStorage.getItem("dd_web_buyer"); } catch (e) {}
-    if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); try { sessionStorage.setItem("dd_web_buyer", id); } catch (e) {} }
-    var purchases = P.configure({ apiKey: KEY, appUserId: id });
-    purchases.getOfferings().then(function (offerings) {
-      var offering = offerings.all[OFFERING];
-      if (!offering) throw new Error("offering missing");
-      var target = document.getElementById("paywall");
-      target.textContent = "";
-      // Web touch-ups on RevenueCat's drawing, re-applied whenever it redraws:
-      //  - the close button has nothing to close on a web page;
-      //  - the two plan boxes are a fixed 62px tall, too short for three lines in web fonts (text ran into the border);
-      //  - Spanish shows US dollars as "19,99 $": show "$19.99", as the app and the App Store do.
-      var busy = false;
-      function tidy() {
-        if (busy) return; busy = true;
-        var b = target.querySelectorAll("button, [role=button]");
-        for (var i = 0; i < b.length; i++) {
-          var txt = (b[i].innerText || "").trim();
-          if (!txt) { b[i].style.display = "none"; continue; }
-          if (/\$/.test(txt) && b[i].getBoundingClientRect().height < 70) {
-            b[i].style.height = "auto"; b[i].style.minHeight = "78px"; b[i].style.padding = "8px";
-            if (b[i].parentElement) { b[i].parentElement.style.height = "auto"; b[i].parentElement.style.alignItems = "stretch"; }
-          }
-        }
-        var w = document.createTreeWalker(target, NodeFilter.SHOW_TEXT), n;
-        while ((n = w.nextNode())) {
-          var v = n.nodeValue, f = v.replace(/(\d+),(\d\d)\s*(?:US)?\$/g, "$$$1.$2");
-          // the app's line says "cancel in Settings" (iPhone Settings); a web purchase is cancelled from its email link
-          f = f.replace(" cancel in Settings", " cancel").replace(" canceles en Ajustes", " canceles");
-          if (f !== v) n.nodeValue = f;
-        }
-        busy = false;
-      }
-      new MutationObserver(tidy).observe(target, { childList: true, subtree: true, characterData: true });
-      tt("ViewContent", { content_id: "car_web_ads", content_type: "product_group", content_name: "DriveDrill plans" });
-      fb("ViewContent", { content_ids: ["car_web_ads"], content_type: "product_group", content_name: "DriveDrill plans" });
-      // the payment step is on screen once its form appears (RevenueCat draws it over the page): count it once
-      var began = false;
-      new MutationObserver(function () {
-        if (began || !document.querySelector("form.rc-checkout-form, .rc-checkout-container")) return;   // RevenueCat's own payment form (a bare "form" also matched forms that browser add-ons insert)
-        began = true; tt("InitiateCheckout", { content_id: "car_web_ads", content_type: "product_group", currency: "USD" });
-        fb("InitiateCheckout", { content_ids: ["car_web_ads"], content_type: "product_group", currency: "USD" });
-      }).observe(document.body, { childList: true, subtree: true });
-      return purchases.presentPaywall({ offering: offering, htmlTarget: target, selectedLocale: lang, defaultLocale: "en" });
-    }).then(function (result) {
-      var info = result && result.redemptionInfo;
-      var next = info && info.redeemUrl ? unlockUrl(info.redeemUrl)
-        : (lang === "es" ? "/es/desbloquear/" : "/unlock.html") + "?lang=" + lang + "&paid=1";
-      // which plan was bought: the weekly plan starts as a trial, Full Access is paid now
-      var pid = "", data = { content_type: "product", currency: "USD" };
-      try {
-        var pr = (result.selectedPackage || {}).webBillingProduct || {};
-        pid = pr.identifier || (result.storeTransaction || {}).productIdentifier || "";
-        data.content_id = pid; data.content_name = pr.title || pid;
-        var m = (pr.currentPrice || {}).amountMicros; if (m) { data.value = m / 1e6; data.currency = pr.currentPrice.currency || "USD"; }
-      } catch (e) {}
-      tt(/full_access/.test(pid) ? "Purchase" : "StartTrial", data);
-      var fbData = { content_ids: [pid || "car_web_ads"], content_type: "product", currency: data.currency || "USD" };
-      if (data.value) fbData.value = data.value;
-      fb(/full_access/.test(pid) ? "Purchase" : "StartTrial", fbData);
-      setTimeout(function () { location.href = next; }, 900);   // give the event time to leave before the page changes
-    }).catch(function (err) {
-      // a closed checkout is not an error: show the plans again
-      var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
-      if (cancelled) return start2();
-      if (window.console) console.error("plan page", err);
-      fallback();
-    });
-    function start2() { location.reload(); }
+  var P = window.Purchases && window.Purchases.Purchases;
+  if (!P || KEY.indexOf("rcb_") !== 0) return fallback();
+  // one anonymous buyer id per visit
+  var id = kept("dd_web_buyer");
+  if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); keep("dd_web_buyer", id); }
+  var purchases = P.configure({ apiKey: KEY, appUserId: id });
+  var pay = $("pay"), pkg = null;
+  try { fetch(EVENTS.replace("/purchase", "/health")).catch(function () {}); } catch (e) {}   // wake the server while the buyer reads
+
+  purchases.getOfferings().then(function (offerings) {
+    var offering = offerings.all[OFFERING];
+    pkg = offering && (offering.weekly || offering.availablePackages[0]);
+    if (!pkg) throw new Error("offering missing");
+    var price = (pkg.webBillingProduct || {}).currentPrice || {};
+    if (price.amountMicros) { item.value = price.amountMicros / 1e6; $("price").textContent = "$" + item.value.toFixed(2); }
+    pay.textContent = "Continuar";
+    pay.disabled = false;
+  }).catch(function (err) { if (window.console) console.error("plan page", err); fallback(); });
+
+  // The sale is reported once: Meta Pixel and our server get the same event id, so Meta counts it one time.
+  var reported = null;
+  function report(already) {
+    if (reported) return reported;
+    tt("Purchase", { content_id: PRODUCT, content_type: "product", value: item.value, currency: "USD" });
+    var sent = already ? Promise.resolve(already) : tellServer(id);
+    reported = eventId(id).then(function (eid) {
+      fb("Purchase", item, { eventID: eid });
+      window.__dd_purchase = { event_id: eid, value: item.value };
+      // give both reports a moment to leave before the page changes
+      return Promise.race([sent, new Promise(function (r) { setTimeout(r, 2500); })]);
+    }).then(function (answer) { window.__dd_server = answer; });
+    return reported;
   }
-  start();
+  // The payment box ends on a "payment completed" screen with one more button. A buyer who stops there has still paid,
+  // so while the box is open the page asks our server every few seconds and reports the sale as soon as it is real.
+  function watch() {
+    var tries = 0;
+    var timer = setInterval(function () {
+      if (reported || ++tries > 150) return clearInterval(timer);
+      ask(id).then(function (answer) {
+        if (answer && answer.ok && !reported) { clearInterval(timer); report(answer); }
+      });
+    }, 4000);
+    return timer;
+  }
+
+  pay.addEventListener("click", function () {
+    if (!pkg || pay.disabled) return;
+    pay.disabled = true;
+    tt("InitiateCheckout", { content_id: PRODUCT, content_type: "product", value: item.value, currency: "USD" });
+    fb("InitiateCheckout", item);
+    var timer = watch();
+    purchases.purchase({ rcPackage: pkg, selectedLocale: "es", defaultLocale: "es",
+        metadata: { dd_state: kept("dd_state") || "", dd_exam: kept("dd_date") || "" } }).then(function (result) {
+      clearInterval(timer);
+      var info = result && result.redemptionInfo;
+      var next = unlockUrl(info && info.redeemUrl);
+      window.__dd_next = next;
+      return report().then(function () {
+        try { sessionStorage.removeItem("dd_web_buyer"); } catch (e) {}
+        if (!window.__dd_stay) location.href = next;
+      });
+    }).catch(function (err) {
+      // a closed payment box is not an error: the plan is still on screen
+      clearInterval(timer);
+      pay.disabled = false;
+      var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
+      if (!cancelled) { if (window.console) console.error("plan page", err); fallback(); }
+    });
+  });
 })();
 </script>
 </body>
