@@ -40,6 +40,16 @@ ttq.load('DCAFI4JC77U0JHC436RG');
 ttq.page();
 }(window, document, 'ttq');
 </script>
+<!-- Owner 2026-12-14 ("You are now in Charge of the drive drill project entirely"): Meta's tracker, on this sales page only,
+     so a Meta ad sent here can count who starts a trial or buys and look for more buyers. Same rule as TikTok's:
+     it is NOT on the unlock pages, whose address carries the buyer's one-time unlock link. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1719992389520603');
+fbq('track', 'PageView');
+</script>
 </head>
 <body>
 <header class="top">
@@ -97,6 +107,8 @@ ttq.page();
 
   // TikTok events (never let tracking break the page). Names are TikTok's standard ones.
   function tt(name, data) { try { if (window.ttq) window.ttq.track(name, data || {}); } catch (e) {} }
+  // Meta events, same moments as TikTok's. Names are Meta's standard ones.
+  function fb(name, data) { try { if (window.fbq) window.fbq("track", name, data || {}); } catch (e) {} }
 
   function fallback() {
     document.getElementById("paywall").hidden = true;
@@ -148,11 +160,13 @@ ttq.page();
       }
       new MutationObserver(tidy).observe(target, { childList: true, subtree: true, characterData: true });
       tt("ViewContent", { content_id: "car_web_ads", content_type: "product_group", content_name: "DriveDrill plans" });
+      fb("ViewContent", { content_ids: ["car_web_ads"], content_type: "product_group", content_name: "DriveDrill plans" });
       // the payment step is on screen once its form appears (RevenueCat draws it over the page): count it once
       var began = false;
       new MutationObserver(function () {
         if (began || !document.querySelector("form")) return;
         began = true; tt("InitiateCheckout", { content_id: "car_web_ads", content_type: "product_group", currency: "USD" });
+        fb("InitiateCheckout", { content_ids: ["car_web_ads"], content_type: "product_group", currency: "USD" });
       }).observe(document.body, { childList: true, subtree: true });
       return purchases.presentPaywall({ offering: offering, htmlTarget: target, selectedLocale: lang, defaultLocale: "en" });
     }).then(function (result) {
@@ -168,6 +182,9 @@ ttq.page();
         var m = (pr.currentPrice || {}).amountMicros; if (m) { data.value = m / 1e6; data.currency = pr.currentPrice.currency || "USD"; }
       } catch (e) {}
       tt(/full_access/.test(pid) ? "Purchase" : "StartTrial", data);
+      var fbData = { content_ids: [pid || "car_web_ads"], content_type: "product", currency: data.currency || "USD" };
+      if (data.value) fbData.value = data.value;
+      fb(/full_access/.test(pid) ? "Purchase" : "StartTrial", fbData);
       setTimeout(function () { location.href = next; }, 900);   // give the event time to leave before the page changes
     }).catch(function (err) {
       // a closed checkout is not an error: show the plans again
