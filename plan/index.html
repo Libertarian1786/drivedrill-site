@@ -12,35 +12,76 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#DCEBFA">
 <style>
-  /* Owner 2026-12-14: one small page for Meta ads -> web -> app. Its own styles, so nothing else has to load first. */
+  /* Owner 2026-12-14: one page for Meta ads -> web -> app, drawn like the app's own offer screen (same blue page,
+     white cards, green checks, green button). Its own styles, so nothing else has to load first. */
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; background: #DCEBFA; color: #10263D; font: 17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  .top { display: flex; align-items: center; gap: .55rem; padding: .8rem 1rem; font-weight: 800; font-size: 1.1rem; }
-  .top img { border-radius: 8px; }
-  main { max-width: 30rem; margin: 0 auto; padding: 0 1rem 2.5rem; }
-  h1 { font-size: 1.7rem; line-height: 1.15; margin: .6rem 0 .4rem; }
-  h2 { font-size: 1.3rem; line-height: 1.2; margin: 0 0 .7rem; }
-  .sub { margin: 0 0 1.1rem; color: #2C4763; }
-  .card { background: #fff; border-radius: 20px; padding: 1.15rem; margin: 0 0 1rem; box-shadow: 0 1px 0 rgba(16,38,61,.06); }
-  .q { font-weight: 700; margin: 0 0 .6rem; }
-  select { width: 100%; font: inherit; padding: .85rem .8rem; border-radius: 14px; border: 2px solid #B9CDE2; background: #fff; color: inherit; }
-  .opts { display: grid; gap: .55rem; }
-  .opt { font: inherit; font-weight: 600; text-align: left; padding: .85rem .9rem; border-radius: 14px; border: 2px solid #B9CDE2; background: #fff; color: inherit; cursor: pointer; }
-  .opt[aria-pressed="true"] { border-color: #0E7A53; background: #E8F6EF; }
-  ul.has { list-style: none; margin: 0 0 1rem; padding: 0; }
-  ul.has li { padding: .32rem 0 .32rem 1.7rem; position: relative; }
-  ul.has li::before { content: "✓"; position: absolute; left: 0; top: .3rem; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #0E7A53; color: #fff; font-size: .8rem; font-weight: 800; text-align: center; line-height: 1.2rem; }
-  .offer { border: 2px solid #0E7A53; border-radius: 16px; padding: .9rem 1rem; margin: 0 0 .9rem; background: #F4FBF7; }
-  .offer .name { font-weight: 700; }
-  .offer .price { font-size: 1.9rem; font-weight: 800; line-height: 1.1; margin: .15rem 0; }
-  .offer .price small { font-size: 1rem; font-weight: 700; }
-  .offer .terms { font-weight: 700; margin: .3rem 0 0; }
-  .big { display: block; width: 100%; font: inherit; font-weight: 800; font-size: 1.2rem; text-align: center; text-decoration: none; padding: 1rem 1.2rem; border: 0; border-radius: 18px; color: #fff; background: linear-gradient(180deg, #11895D, #0E7A53); cursor: pointer; }
+  body { margin: 0; background: #DCEBFA; color: #0B2540;
+    font: 17px/1.42 ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  a { color: inherit; }
+  .top { max-width: 30rem; margin: 0 auto; display: flex; align-items: center; gap: .6rem; padding: .85rem 1.1rem .2rem; }
+  .top img { border-radius: 9px; box-shadow: 0 2px 6px rgba(11,37,64,.18); }
+  .top .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; }
+  .top .where { margin-left: auto; font-size: .82rem; font-weight: 700; color: #3E5873; background: #fff; border-radius: 999px; padding: .32rem .7rem; }
+  main { max-width: 30rem; margin: 0 auto; padding: 0 1.1rem 7rem; }
+  h1 { font-size: 2rem; font-weight: 900; line-height: 1.08; letter-spacing: -.02em; text-align: center; margin: 1.1rem 0 .45rem; }
+  .sub { margin: 0 0 1.2rem; color: #4A6480; text-align: center; font-size: 1.08rem; }
+  h2 { font-size: 1.2rem; font-weight: 800; line-height: 1.2; margin: 0 0 .8rem; }
+
+  /* real screens from the app, in a row you can swipe */
+  .shots { display: flex; gap: .8rem; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -1.1rem 1.3rem; padding: .2rem 1.1rem .9rem;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots figure { flex: 0 0 43%; max-width: 11.5rem; margin: 0; scroll-snap-align: center; }
+  .shots img { display: block; width: 100%; height: auto; aspect-ratio: 480 / 1043; border-radius: 22px; border: 4px solid #0B2540; background: #fff;
+    box-shadow: 0 10px 22px rgba(11,37,64,.2); }
+  .shots figcaption { text-align: center; font-size: .86rem; font-weight: 700; color: #2C4763; margin-top: .55rem; line-height: 1.25; }
+
+  .card { background: #fff; border-radius: 26px; padding: 1.25rem 1.2rem; margin: 0 0 1rem; box-shadow: 0 8px 22px rgba(11,37,64,.07); }
+  ul.has { list-style: none; margin: 0; padding: 0; }
+  ul.has li { padding: .42rem 0 .42rem 2.35rem; position: relative; font-weight: 600; }
+  ul.has li::before { content: ""; position: absolute; left: 0; top: .38rem; width: 1.55rem; height: 1.55rem; border-radius: 50%; background: #12805A
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center / 62% no-repeat; }
+
+  /* the plan, drawn like the app's selected plan */
+  .offer { border-radius: 22px; padding: .95rem 1rem 1rem; margin: 0 0 .8rem; text-align: center; color: #fff;
+    background: linear-gradient(180deg, #17895F, #0C6446); box-shadow: 0 8px 18px rgba(12,100,70,.28); }
+  .offer .name { font-weight: 700; font-size: 1.02rem; }
+  .offer .price { font-size: 2rem; font-weight: 900; line-height: 1.1; margin: .1rem 0; letter-spacing: -.01em; }
+  .offer .terms { margin: 0; font-size: .98rem; font-weight: 600; opacity: .95; }
+  .big { display: block; width: 100%; font: inherit; font-weight: 900; font-size: 1.45rem; text-align: center; text-decoration: none; padding: 1.05rem 1.2rem;
+    border: 0; border-radius: 22px; color: #fff; background: linear-gradient(180deg, #17895F, #0C6446); box-shadow: 0 10px 22px rgba(12,100,70,.3); cursor: pointer; }
   .big[disabled] { opacity: .6; }
-  .after { text-align: center; color: #2C4763; margin: .8rem 0 0; }
-  .fine { text-align: center; color: #3E5873; font-size: .92rem; margin: 1.2rem 0 0; }
-  .fine a { color: inherit; }
+  .under { text-align: center; color: #4A6480; margin: .8rem 0 0; font-size: .95rem; }
+  .ways { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: .3rem; margin: .7rem 0 1.3rem; padding: 0; list-style: none; }
+  .ways li { background: #fff; border: 1px solid #C5D7EA; border-radius: 8px; padding: .24rem .42rem; font-size: .76rem; font-weight: 700; color: #2C4763; display: flex; align-items: center; gap: .22rem; white-space: nowrap; }
+  .ways svg { width: .95rem; height: .95rem; }
+
+  ol.how { list-style: none; counter-reset: n; margin: 0; padding: 0; }
+  ol.how li { counter-increment: n; position: relative; padding: .45rem 0 .45rem 2.6rem; }
+  ol.how li::before { content: counter(n); position: absolute; left: 0; top: .35rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: #DCEBFA; color: #0B2540;
+    font-weight: 900; text-align: center; line-height: 1.8rem; }
+  ol.how b { display: block; }
+  ol.how span { color: #4A6480; font-size: .95rem; }
+
+  .promise { display: flex; align-items: center; gap: .9rem; text-decoration: none; }
+  .promise img { flex: none; width: 54px; height: auto; }
+  .promise b { display: block; font-size: 1.05rem; color: #0B2540; }
+  .promise span { color: #4A6480; font-size: .95rem; }
+
+  .fine { text-align: center; color: #4A6480; font-size: .9rem; margin: 1.3rem 0 0; }
+  .fine a { text-decoration: none; }
+  .fine .dot { margin: 0 .45rem; }
+
+  /* the same button, kept in reach while the buyer reads further down */
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: rgba(220,235,250,.94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-top: 1px solid #C5D7EA; padding: .65rem 1.1rem calc(.65rem + env(safe-area-inset-bottom)); }
+  .bar .in { max-width: 30rem; margin: 0 auto; display: flex; align-items: center; gap: .8rem; }
+  .bar .what { flex: 1; line-height: 1.2; font-weight: 800; }
+  .bar .what small { display: block; font-weight: 600; color: #4A6480; font-size: .85rem; }
+  .bar button { flex: none; font: inherit; font-weight: 900; font-size: 1.1rem; padding: .8rem 1.4rem; border: 0; border-radius: 16px; color: #fff;
+    background: linear-gradient(180deg, #17895F, #0C6446); cursor: pointer; }
+  .bar button[disabled] { opacity: .6; }
   [hidden] { display: none !important; }
 </style>
 <!-- Owner 2026-12-05 ("lets finish tiktok"): TikTok's tracker, on this sales page only. It is NOT on the unlock pages:
@@ -65,57 +106,80 @@ fbq('track', 'PageView');
 </script>
 </head>
 <body>
-<header class="top"><img src="/img/icon-192.png" alt="" width="32" height="32">DriveDrill</header>
+<header class="top"><img src="/img/icon-192.png" alt="" width="38" height="38"><span class="brand">DriveDrill</span><span class="where">App para iPhone</span></header>
 
 <main>
-  <!-- Owner 2026-12-14 (brief): Meta ads -> this page -> the app. State, exam date, what you get, one plan, pay.
+  <!-- Owner 2026-12-14 (brief): Meta ads -> this page -> the app. What you get, one plan, pay.
        Owner 2026-12-14 ("Just do the 9.99 pass no trial per week"; "Renews weekly"): one plan, $9.99 a week, no free trial.
+       Owner 2026-12-14 ("the state and date of test on the paywall makes no sense also the pay wall looks scammy"):
+       no state or exam-date questions; drawn like the app's own offer screen, with real screens from the app.
        This page is never linked from inside the iPhone app. -->
   <h1>Pasa el examen del DMV a la primera</h1>
-  <p class="sub">En español, con el examen de tu estado, en tu iPhone.</p>
+  <p class="sub">En español, con el examen de tu estado.</p>
 
-  <section class="card" id="step-state">
-    <p class="q"><label for="state">¿En qué estado es tu examen?</label></p>
-    <select id="state" translate="no">
-      <option value="">Elige tu estado</option>
-    </select>
-  </section>
+  <div class="shots" role="group" aria-label="Pantallas de la app DriveDrill">
+    <figure><img src="/plan/img/app-scene.webp" width="480" height="1043" alt="Una pregunta de DriveDrill con una escena de manejo animada y el botón Escuchar." fetchpriority="high"><figcaption>Escenas de manejo en 3D</figcaption></figure>
+    <figure><img src="/plan/img/app-mock-q.webp" width="480" height="1043" alt="Un simulacro de examen en DriveDrill con una pregunta sobre una señal de tránsito."><figcaption>Señales de tránsito</figcaption></figure>
+    <figure><img src="/plan/img/app-mock-pass.webp" width="480" height="1043" alt="Resultados de un simulacro en DriveDrill: 93 por ciento, calificación aprobatoria."><figcaption>Simulacros como el examen real</figcaption></figure>
+  </div>
 
-  <section class="card" id="step-date" hidden>
-    <p class="q" id="date-q">¿Cuándo es tu examen?</p>
-    <div class="opts" role="group" aria-labelledby="date-q">
-      <button class="opt" type="button" data-date="week" aria-pressed="false">Esta semana</button>
-      <button class="opt" type="button" data-date="two_weeks" aria-pressed="false">En unas 2 semanas</button>
-      <button class="opt" type="button" data-date="month" aria-pressed="false">En un mes o más</button>
-      <button class="opt" type="button" data-date="none" aria-pressed="false">Todavía no tengo fecha</button>
-    </div>
-  </section>
-
-  <section class="card" id="step-plan" hidden>
-    <h2 id="plan-title">Tu plan para el examen</h2>
+  <section class="card" aria-label="Lo que recibes">
     <ul class="has">
-      <li id="has-format">El formato real del examen de tu estado</li>
+      <li>El formato real del examen de tu estado</li>
       <li>Escenas de manejo en 3D</li>
       <li>Señales de tránsito</li>
       <li>Modo audio: estudia escuchando</li>
       <li>Funciona sin internet</li>
     </ul>
+  </section>
+
+  <section id="step-plan" aria-label="Tu plan">
     <div class="offer">
       <div class="name">Acceso completo</div>
-      <div class="price"><span id="price">$9.99</span> <small>por semana</small></div>
-      <p class="terms">Se cobra cada semana · Cancela cuando quieras</p>
+      <div class="price"><span id="price">$9.99</span></div>
+      <p class="terms">por semana · Cancela cuando quieras</p>
     </div>
     <button class="big" id="pay" type="button" disabled>Cargando…</button>
-    <p class="after">Después de pagar, descargas la app y la desbloqueas con un toque.</p>
+    <p class="under"><span id="price2">$9.99</span> por semana · Se cobra cada semana</p>
+    <ul class="ways" aria-label="Formas de pago">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro</li>
+      <li>Apple Pay</li>
+      <li>Google Pay</li>
+      <li>Tarjeta</li>
+    </ul>
   </section>
 
   <div class="card" id="fallback" hidden>
-    <p class="q">No pudimos cargar el pago.</p>
+    <h2>No pudimos cargar el pago.</h2>
     <a class="big" href="">Intentar de nuevo</a>
   </div>
 
-  <p class="fine">¿Necesitas ayuda? <a href="mailto:support@drivedrill.app">support@drivedrill.app</a></p>
+  <section class="card" aria-labelledby="how-title">
+    <h2 id="how-title">Así funciona</h2>
+    <ol class="how">
+      <li><b>Paga aquí</b><span>Toma un minuto.</span></li>
+      <li><b>Descarga DriveDrill en el App Store</b><span>Te damos el enlace al terminar.</span></li>
+      <li><b>Toca “Desbloquear DriveDrill”</b><span>La app se abre con todo listo. Sin cuenta ni contraseña.</span></li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <a class="promise" href="/es/garantia/">
+      <img src="/concept-c/img/shield-es.webp" width="192" height="216" alt="">
+      <span><b>Garantía de aprobación</b><span>Apruebas o te devolvemos tu dinero. Aplican condiciones.</span></span>
+    </a>
+  </section>
+
+  <p class="fine">¿Necesitas ayuda? <a href="mailto:support@drivedrill.app"><u>support@drivedrill.app</u></a></p>
+  <p class="fine"><a href="/es/terminos/">Términos</a><span class="dot">·</span><a href="/es/privacidad/">Privacidad</a></p>
 </main>
+
+<div class="bar" id="bar" hidden>
+  <div class="in">
+    <div class="what">Acceso completo<small><span id="price3">$9.99</span> por semana</small></div>
+    <button type="button" id="bar-pay" disabled>Continuar</button>
+  </div>
+</div>
 
 <script src="/vendor/purchases-js-1.80.0.umd.js"></script>
 <script>
@@ -125,14 +189,6 @@ fbq('track', 'PageView');
   var PRODUCT = "car_weekly_web_999_nt";
   var EVENTS = "https://drivedrill-web-events.fly.dev/purchase";   // our server: checks the purchase with RevenueCat, then tells Meta (Conversions API)
   var TEST_CODE = "";                                    // only the local test copy sets a Meta test code
-
-  var STATES = ["Alabama","Alaska","Arizona","Arkansas","California","Carolina del Norte","Carolina del Sur","Colorado","Connecticut",
-    "Dakota del Norte","Dakota del Sur","Delaware","Florida","Georgia","Hawái","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky",
-    "Luisiana","Maine","Maryland","Massachusetts","Míchigan","Minnesota","Misisipi","Misuri","Montana","Nebraska","Nevada",
-    "Nueva Jersey","Nueva York","Nuevo Hampshire","Nuevo México","Ohio","Oklahoma","Oregón","Pensilvania","Rhode Island","Tennessee",
-    "Texas","Utah","Vermont","Virginia","Virginia Occidental","Washington","Washington D. C.","Wisconsin","Wyoming"];
-  var DATE_LINE = { week: "Tu examen es esta semana. Empieza hoy.", two_weeks: "Tienes unas 2 semanas. Vas a tiempo.",
-    month: "Tienes tiempo de sobra para llegar listo.", none: "Prepárate ahora y pon la fecha cuando estés listo." };
 
   function $(id) { return document.getElementById(id); }
   function keep(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -151,36 +207,8 @@ fbq('track', 'PageView');
   tt("ViewContent", { content_id: PRODUCT, content_type: "product", value: 9.99, currency: "USD" });
   fb("ViewContent", item);
 
-  // --- steps -------------------------------------------------------------------------------------------------------
-  var sel = $("state");
-  STATES.forEach(function (s) { var o = document.createElement("option"); o.value = s; o.textContent = s; sel.appendChild(o); });
-  function show(el) { if (el.hidden) { el.hidden = false; try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {} } }
-  function drawPlan() {
-    var s = sel.value, d = kept("dd_date");
-    $("plan-title").textContent = s ? "Tu plan para el examen de " + s : "Tu plan para el examen";
-    $("has-format").textContent = s ? "El formato real del examen de " + s : "El formato real del examen de tu estado";
-    var line = $("date-line");
-    if (d && DATE_LINE[d]) {
-      if (!line) { line = document.createElement("p"); line.id = "date-line"; line.className = "sub"; $("plan-title").after(line); }
-      line.textContent = DATE_LINE[d];
-    }
-  }
-  sel.addEventListener("change", function () { if (!sel.value) return; keep("dd_state", sel.value); drawPlan(); show($("step-date")); });
-  var opts = document.querySelectorAll(".opt");
-  for (var i = 0; i < opts.length; i++) opts[i].addEventListener("click", function () {
-    for (var j = 0; j < opts.length; j++) opts[j].setAttribute("aria-pressed", opts[j] === this ? "true" : "false");
-    keep("dd_date", this.getAttribute("data-date")); drawPlan(); show($("step-plan"));
-  });
-  // a buyer who closed the payment box comes back to where they were
-  if (kept("dd_state")) { sel.value = kept("dd_state"); $("step-date").hidden = false; }
-  if (kept("dd_date")) {
-    for (var k = 0; k < opts.length; k++) opts[k].setAttribute("aria-pressed", opts[k].getAttribute("data-date") === kept("dd_date") ? "true" : "false");
-    $("step-plan").hidden = false;
-  }
-  drawPlan();
-
   // --- payment -----------------------------------------------------------------------------------------------------
-  function fallback() { $("pay").hidden = true; $("fallback").hidden = false; }
+  function fallback() { $("pay").hidden = true; $("fallback").hidden = false; $("bar").hidden = true; }
   function unlockUrl(redeemUrl) {
     return "/es/desbloquear/?lang=es&from=plan" + (redeemUrl ? "&redeem_url=" + encodeURIComponent(redeemUrl) : "&paid=1");
   }
@@ -214,7 +242,12 @@ fbq('track', 'PageView');
   var id = kept("dd_web_buyer");
   if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); keep("dd_web_buyer", id); }
   var purchases = P.configure({ apiKey: KEY, appUserId: id });
-  var pay = $("pay"), pkg = null;
+  var pay = $("pay"), bar = $("bar-pay"), pkg = null;
+  // The bottom bar is a second way to press the same button. It shows only while the main button is off screen.
+  bar.addEventListener("click", function () { pay.click(); });
+  try {
+    new IntersectionObserver(function (seen) { $("bar").hidden = seen[0].isIntersecting || $("pay").hidden; }, { threshold: 0.6 }).observe(pay);
+  } catch (e) { $("bar").hidden = true; }
   try { fetch(EVENTS.replace("/purchase", "/health")).catch(function () {}); } catch (e) {}   // wake the server while the buyer reads
 
   purchases.getOfferings().then(function (offerings) {
@@ -225,6 +258,8 @@ fbq('track', 'PageView');
     if (price.amountMicros) { item.value = price.amountMicros / 1e6; $("price").textContent = "$" + item.value.toFixed(2); }
     pay.textContent = "Continuar";
     pay.disabled = false;
+    if (price.amountMicros) { $("price2").textContent = "$" + item.value.toFixed(2); $("price3").textContent = "$" + item.value.toFixed(2); }
+    bar.disabled = false;
   }).catch(function (err) { if (window.console) console.error("plan page", err); fallback(); });
 
   // The sale is reported once: Meta Pixel and our server get the same event id, so Meta counts it one time.
@@ -256,12 +291,11 @@ fbq('track', 'PageView');
 
   pay.addEventListener("click", function () {
     if (!pkg || pay.disabled) return;
-    pay.disabled = true;
+    pay.disabled = true; bar.disabled = true;
     tt("InitiateCheckout", { content_id: PRODUCT, content_type: "product", value: item.value, currency: "USD" });
     fb("InitiateCheckout", item);
     var timer = watch();
-    purchases.purchase({ rcPackage: pkg, selectedLocale: "es", defaultLocale: "es",
-        metadata: { dd_state: kept("dd_state") || "", dd_exam: kept("dd_date") || "" } }).then(function (result) {
+    purchases.purchase({ rcPackage: pkg, selectedLocale: "es", defaultLocale: "es" }).then(function (result) {
       clearInterval(timer);
       var info = result && result.redemptionInfo;
       var next = unlockUrl(info && info.redeemUrl);
@@ -273,7 +307,7 @@ fbq('track', 'PageView');
     }).catch(function (err) {
       // a closed payment box is not an error: the plan is still on screen
       clearInterval(timer);
-      pay.disabled = false;
+      pay.disabled = false; bar.disabled = false;
       var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
       if (!cancelled) { if (window.console) console.error("plan page", err); fallback(); }
     });
