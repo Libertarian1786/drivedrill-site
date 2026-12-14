@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/practice/pennsylvania/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -552,7 +552,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/pennsylvania/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3622,6 +3622,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://drivedrill.app/guides/pennsylvania-permit-test-18-questions-passing-score/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/pennsylvania-permit-test-18-questions-passing-score/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-pennsylvania-18-preguntas-puntaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/pennsylvania-permit-test-18-questions-passing-score/"/>
+  </url>
+  <url>
+    <loc>https://drivedrill.app/es/guias/examen-permiso-pennsylvania-18-preguntas-puntaje/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/pennsylvania-permit-test-18-questions-passing-score/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/examen-permiso-pennsylvania-18-preguntas-puntaje/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/pennsylvania-permit-test-18-questions-passing-score/"/>
   </url>
   <url>
     <loc>https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/</loc>

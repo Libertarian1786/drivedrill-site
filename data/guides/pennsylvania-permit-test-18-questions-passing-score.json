@@ -1,0 +1,93 @@
+{
+  "slug_en": "pennsylvania-permit-test-18-questions-passing-score",
+  "slug_es": "examen-permiso-pennsylvania-18-preguntas-puntaje",
+  "states": ["PA"],
+  "added": "2026-12-14",
+  "checked": "2026-12-14",
+  "main_phrase": "Pennsylvania permit practice test",
+  "search_phrases": ["Pennsylvania permit practice test", "PennDOT permit test", "permit test", "examen de manejo de Pennsylvania"],
+  "en": {
+    "title": "Pennsylvania Permit Practice Test: Questions and Score",
+    "description": "The PennDOT knowledge test has 18 questions and you need 15 correct. See retake rules, Spanish and audio options, and what to bring.",
+    "h1": "Pennsylvania permit practice test: how many questions and what passes",
+    "intro": "Before you take a Pennsylvania permit practice test, know the target: the real knowledge test has 18 multiple-choice questions. You must answer 15 correctly to pass, so you can miss no more than three.",
+    "sections": [
+      {
+        "h2": "Questions, passing score and topics",
+        "body": "<p>PennDOT, the state transportation department, gives the knowledge test. According to the Pennsylvania Driver's Manual:</p><ul><li>The test has <strong>18 multiple-choice questions</strong>.</li><li>You need <strong>15 correct answers</strong> to pass.</li><li>It covers traffic signs, Pennsylvania's driving laws and safe driving practices.</li></ul><p>You must pass it before you can get a valid learner's permit. To study, read the official manual. PennDOT says Chapters 2, 3 and 4 contain sample test questions and answers.</p><p>Then check yourself with our <a href=\"/practice/pennsylvania/\">Pennsylvania permit practice test</a>. It is a study tool, and its questions are not the official test questions.</p>"
+      },
+      {
+        "h2": "What if you fail the test",
+        "body": "<p>If you fail, PennDOT lets you take the knowledge test again the following business day. You may take it only one time on any day, no matter which location you visit. Going to a second Driver License Center the same day does not give you another try.</p><p>Use the time before your next try to review what you missed. With only three wrong answers allowed, a weak spot such as road signs can decide the result.</p>"
+      },
+      {
+        "h2": "Is the test available in Spanish",
+        "body": "<p>Yes. Spanish is one of the languages on PennDOT's list. The manual says the knowledge test can be given in both written and audio format in the listed languages, upon request, at all Driver License Centers in the state.</p><p>Ask for Spanish or for the audio version when you go to take the PennDOT permit test.</p>"
+      },
+      {
+        "h2": "What to bring to the Driver License Center",
+        "body": "<p>You cannot apply for a permit before your 16th birthday. PennDOT lists these items:</p><ul><li>The completed learner's permit application, Form DL-180. A health care provider must complete the back, no earlier than six months before your 16th birthday. Do not mail the form.</li><li>If you are under 18, the Parent or Guardian Consent Form, DL-180TD. If your parent or guardian cannot come with you, it must be signed in front of a notary.</li><li>Original proof of date of birth and identification. Photocopies are not accepted.</li><li>Your signed Social Security card.</li><li>If you are over 18, two proofs of residency.</li><li>The fee.</li></ul><p>PennDOT's payment page lists $45.50 for an initial permit and four-year license. Check the <a href=\"https://www.pa.gov/agencies/dmv/resources/payments-and-fees\">current PennDOT fee list</a> before you go. Driver License Centers take debit or credit cards, checks or money orders, but not cash.</p><p>If your health care provider or optometrist did not test your vision, it is tested at the center. Bring your glasses or contact lenses if you wear them.</p>"
+      },
+      {
+        "h2": "After you pass",
+        "body": "<p>The examiner gives you a learner's permit that is valid for one year. A licensed driver must sit in the front seat with you at all times. That person must be at least 21, or be your parent, guardian, person in loco parentis, or a spouse who is at least 18.</p><p>If you are under 18, you need at least 65 hours of behind-the-wheel practice before the road test. At least 10 of those hours must be at night and five in bad weather. You also wait six months from the date your permit was issued before taking the road test.</p><p>Still getting ready for the written part? Go back to the <a href=\"/practice/pennsylvania/\">Pennsylvania permit practice test</a> and keep reviewing until the questions you miss are rare.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "How many questions can you miss on the Pennsylvania permit test?", "a": "Three. The test has 18 questions and you must answer 15 correctly."},
+      {"q": "When can you retake the knowledge test after failing?", "a": "PennDOT allows a retake the following business day. You may take the test only one time on any day, at any location."},
+      {"q": "Can you take the Pennsylvania knowledge test in Spanish?", "a": "Yes. Spanish is on PennDOT's language list, in written and audio format, upon request at Driver License Centers."},
+      {"q": "How old do you have to be to apply for a permit in Pennsylvania?", "a": "You cannot apply before your 16th birthday. Applicants under 18 also need a parent or guardian consent form."},
+      {"q": "How long is a Pennsylvania learner's permit valid?", "a": "PennDOT says the learner's permit is valid for one year."}
+    ],
+    "sources": [
+      {"name": "PennDOT Driver's Manual: Testing", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/testing"},
+      {"name": "PennDOT Driver's Manual: Applying for a Learner's Permit", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/applying-for-a-learners-permit"},
+      {"name": "PennDOT: Get a Learner's Permit", "url": "https://www.pa.gov/services/dmv/get-a-learners-permit"},
+      {"name": "PennDOT: Test Your Knowledge", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/test-your-knowledge.html"},
+      {"name": "PennDOT: Payments and Fees", "url": "https://www.pa.gov/agencies/dmv/resources/payments-and-fees"}
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de Pennsylvania: preguntas y puntaje",
+    "description": "El examen teórico de PennDOT tiene 18 preguntas y necesitas 15 correctas. Conoce cuándo repetirlo, las opciones en español y qué llevar.",
+    "h1": "Examen de manejo de Pennsylvania: cuántas preguntas y cuántas necesitas",
+    "intro": "La parte escrita del examen de manejo de Pennsylvania tiene 18 preguntas de opción múltiple. Necesitas 15 respuestas correctas para aprobar, así que puedes fallar tres como máximo.",
+    "sections": [
+      {
+        "h2": "Preguntas, puntaje y temas",
+        "body": "<p>El examen teórico lo aplica PennDOT, el departamento de transporte del estado. Según el manual del conductor de Pennsylvania:</p><ul><li>El examen tiene <strong>18 preguntas de opción múltiple</strong>.</li><li>Necesitas <strong>15 respuestas correctas</strong> para aprobar.</li><li>Cubre las señales de tránsito, las leyes de manejo de Pennsylvania y las prácticas de manejo seguro.</li></ul><p>Tienes que aprobarlo antes de recibir un permiso de aprendizaje válido. Para estudiar, lee el manual oficial. PennDOT indica que los capítulos 2, 3 y 4 traen preguntas de muestra con sus respuestas.</p><p>Después, ponte a prueba con nuestra práctica del <a href=\"/es/pennsylvania/\">examen de manejo de Pennsylvania</a>. Es una herramienta de estudio y sus preguntas no son las del examen oficial.</p>"
+      },
+      {
+        "h2": "Qué pasa si no apruebas",
+        "body": "<p>Si repruebas, PennDOT te permite repetir el examen teórico el siguiente día hábil. Solo puedes tomarlo una vez en un mismo día, sin importar el lugar. Ir a otro centro de licencias el mismo día no te da un intento adicional.</p><p>Aprovecha el tiempo antes del siguiente intento para repasar lo que fallaste. Como solo se permiten tres errores, un punto débil como las señales puede decidir el resultado.</p>"
+      },
+      {
+        "h2": "El examen en español",
+        "body": "<p>Sí. El español está en la lista de idiomas de PennDOT.</p><p>El manual dice que el examen teórico se puede dar por escrito y en audio en los idiomas de la lista, a solicitud, en todos los centros de licencias de conducir del estado. Pide el español o la versión en audio cuando vayas a tomarlo.</p>"
+      },
+      {
+        "h2": "Qué llevar al centro de licencias",
+        "body": "<p>No puedes solicitar el permiso antes de cumplir 16 años. PennDOT pide lo siguiente:</p><ul><li>La solicitud del permiso de aprendizaje completa, formulario DL-180. Un profesional de salud debe llenar el reverso, no antes de seis meses previos a que cumplas 16 años. No envíes el formulario por correo.</li><li>Si eres menor de 18, el formulario de consentimiento de padre o tutor, DL-180TD. Si tu padre, madre o tutor no puede acompañarte, debe firmarlo ante un notario.</li><li>Comprobantes originales de tu fecha de nacimiento e identidad. No se aceptan fotocopias.</li><li>Tu tarjeta de Seguro Social firmada.</li><li>Si eres mayor de 18, dos comprobantes de domicilio.</li><li>El pago de la tarifa.</li></ul><p>La página de pagos de PennDOT indica $45.50 por el permiso inicial y la licencia de cuatro años. Revisa la <a href=\"https://www.pa.gov/agencies/dmv/resources/payments-and-fees\">lista de tarifas actual de PennDOT</a> antes de ir. Los centros aceptan tarjetas de débito o crédito, cheques o giros postales, pero no efectivo.</p><p>Si tu profesional de salud u optometrista no revisó tu vista, te la revisan en el centro. Lleva tus lentes o lentes de contacto si los usas.</p>"
+      },
+      {
+        "h2": "Después de aprobar",
+        "body": "<p>El examinador te entrega un permiso de aprendizaje válido por un año. Un conductor con licencia debe ir contigo en el asiento delantero en todo momento. Esa persona debe tener al menos 21 años, o ser tu padre, madre, tutor, persona que actúa como tus padres (\"in loco parentis\") o tu cónyuge de al menos 18 años.</p><p>Si eres menor de 18, necesitas al menos 65 horas de práctica al volante antes del examen práctico de manejo. Al menos 10 de esas horas deben ser de noche y cinco con mal tiempo. Además, debes esperar seis meses desde la fecha en que se emitió tu permiso antes de tomar el examen práctico.</p><p>¿Todavía preparas la parte escrita? Vuelve a la práctica del <a href=\"/es/pennsylvania/\">examen de manejo de Pennsylvania</a> y sigue repasando hasta que casi no falles.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Cuántas preguntas puedo fallar en el examen teórico de Pennsylvania?", "a": "Tres. El examen tiene 18 preguntas y debes contestar 15 correctamente."},
+      {"q": "¿Cuándo puedo repetir el examen si repruebo?", "a": "PennDOT permite repetirlo el siguiente día hábil. Solo puedes tomarlo una vez en un mismo día, en cualquier lugar."},
+      {"q": "¿Puedo tomar el examen en español?", "a": "Sí. El español está en la lista de idiomas de PennDOT, por escrito y en audio, a solicitud en los centros de licencias."},
+      {"q": "¿A qué edad puedo solicitar el permiso en Pennsylvania?", "a": "No puedes solicitarlo antes de cumplir 16 años. Los menores de 18 también necesitan el consentimiento de un padre o tutor."},
+      {"q": "¿Cuánto tiempo dura el permiso de aprendizaje?", "a": "PennDOT indica que el permiso de aprendizaje es válido por un año."}
+    ],
+    "sources": [
+      {"name": "PennDOT, manual del conductor: exámenes (en inglés)", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/testing"},
+      {"name": "PennDOT, manual del conductor: solicitud del permiso de aprendizaje (en inglés)", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/applying-for-a-learners-permit"},
+      {"name": "PennDOT: cómo obtener el permiso de aprendizaje (en inglés)", "url": "https://www.pa.gov/services/dmv/get-a-learners-permit"},
+      {"name": "PennDOT: preparación para el examen (en inglés)", "url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/test-your-knowledge.html"},
+      {"name": "PennDOT: pagos y tarifas (en inglés)", "url": "https://www.pa.gov/agencies/dmv/resources/payments-and-fees"}
+    ]
+  }
+}
