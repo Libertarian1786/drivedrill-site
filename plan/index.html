@@ -43,17 +43,15 @@
   ul.has li::before { content: ""; position: absolute; left: 0; top: .38rem; width: 1.55rem; height: 1.55rem; border-radius: 50%; background: #12805A
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center / 62% no-repeat; }
 
-  /* the plan, drawn like the app's selected plan */
-  .offer { border-radius: 22px; padding: .95rem 1rem 1rem; margin: 0 0 .8rem; text-align: center; color: #fff;
-    background: linear-gradient(180deg, #17895F, #0C6446); box-shadow: 0 8px 18px rgba(12,100,70,.28); }
-  .offer .name { font-weight: 700; font-size: 1.02rem; }
-  .offer .price { font-size: 2rem; font-weight: 900; line-height: 1.1; margin: .1rem 0; letter-spacing: -.01em; }
-  .offer .terms { margin: 0; font-size: .98rem; font-weight: 600; opacity: .95; }
   .big { display: block; width: 100%; font: inherit; font-weight: 900; font-size: 1.45rem; text-align: center; text-decoration: none; padding: 1.05rem 1.2rem;
     border: 0; border-radius: 22px; color: #fff; background: linear-gradient(180deg, #17895F, #0C6446); box-shadow: 0 10px 22px rgba(12,100,70,.3); cursor: pointer; }
   .big[disabled] { opacity: .6; }
-  .under { text-align: center; color: #4A6480; margin: .8rem 0 0; font-size: .95rem; }
-  .ways { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: .3rem; margin: .7rem 0 1.3rem; padding: 0; list-style: none; }
+  #checkout { background: #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 8px 22px rgba(11,37,64,.07); min-height: 9rem; margin: 0 0 1rem; }
+  /* the payment kit sizes itself to a box with a fixed height; here it must grow with its own content */
+  #checkout .rcb-ui-container { height: auto !important; max-height: none !important; overflow: visible !important; }
+  #checkout #layout-query-container { height: auto !important; overflow: visible !important; container-type: inline-size !important; }
+  .loading { text-align: center; color: #4A6480; margin: 0; padding: 3.6rem 1rem; }
+  .ways { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: .3rem; margin: .2rem 0 .8rem; padding: 0; list-style: none; }
   .ways li { background: #fff; border: 1px solid #C5D7EA; border-radius: 8px; padding: .24rem .42rem; font-size: .76rem; font-weight: 700; color: #2C4763; display: flex; align-items: center; gap: .22rem; white-space: nowrap; }
   .ways svg { width: .95rem; height: .95rem; }
 
@@ -111,6 +109,8 @@ fbq('track', 'PageView');
 <main>
   <!-- Owner 2026-12-14 (brief): Meta ads -> this page -> the app. What you get, one plan, pay.
        Owner 2026-12-14 ("Just do the 9.99 pass no trial per week"; "Renews weekly"): one plan, $9.99 a week, no free trial.
+       Owner 2026-12-14 ("Why do we havea continue button? on the paywall it should be one click"): the payment form is
+       on the page itself, no button in front of it.
        Owner 2026-12-14 ("the state and date of test on the paywall makes no sense also the pay wall looks scammy"):
        no state or exam-date questions; drawn like the app's own offer screen, with real screens from the app.
        This page is never linked from inside the iPhone app. -->
@@ -134,19 +134,14 @@ fbq('track', 'PageView');
   </section>
 
   <section id="step-plan" aria-label="Tu plan">
-    <div class="offer">
-      <div class="name">Acceso completo</div>
-      <div class="price"><span id="price">$9.99</span></div>
-      <p class="terms">por semana · Cancela cuando quieras</p>
-    </div>
-    <button class="big" id="pay" type="button" disabled>Cargando…</button>
-    <p class="under"><span id="price2">$9.99</span> por semana · Se cobra cada semana</p>
     <ul class="ways" aria-label="Formas de pago">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro</li>
       <li>Apple Pay</li>
       <li>Google Pay</li>
       <li>Tarjeta</li>
     </ul>
+    <!-- the payment form itself (plan name, price, total, card or wallet, pay button) is drawn in here -->
+    <div id="checkout" aria-label="Pago"><p class="loading" id="pay-loading">Cargando el pago…</p></div>
   </section>
 
   <div class="card" id="fallback" hidden>
@@ -177,7 +172,7 @@ fbq('track', 'PageView');
 <div class="bar" id="bar" hidden>
   <div class="in">
     <div class="what">Acceso completo<small><span id="price3">$9.99</span> por semana</small></div>
-    <button type="button" id="bar-pay" disabled>Continuar</button>
+    <button type="button" id="bar-pay">Pagar ahora</button>
   </div>
 </div>
 
@@ -208,7 +203,7 @@ fbq('track', 'PageView');
   fb("ViewContent", item);
 
   // --- payment -----------------------------------------------------------------------------------------------------
-  function fallback() { $("pay").hidden = true; $("fallback").hidden = false; $("bar").hidden = true; }
+  function fallback() { $("checkout").hidden = true; $("fallback").hidden = false; $("bar").hidden = true; }
   function unlockUrl(redeemUrl) {
     return "/es/desbloquear/?lang=es&from=plan" + (redeemUrl ? "&redeem_url=" + encodeURIComponent(redeemUrl) : "&paid=1");
   }
@@ -242,11 +237,11 @@ fbq('track', 'PageView');
   var id = kept("dd_web_buyer");
   if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); keep("dd_web_buyer", id); }
   var purchases = P.configure({ apiKey: KEY, appUserId: id });
-  var pay = $("pay"), bar = $("bar-pay"), pkg = null;
-  // The bottom bar is a second way to press the same button. It shows only while the main button is off screen.
-  bar.addEventListener("click", function () { pay.click(); });
+  var box = $("checkout"), bar = $("bar-pay"), pkg = null;
+  // The bottom bar brings the payment form into view. It shows only while the form is off screen.
+  bar.addEventListener("click", function () { try { box.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { box.scrollIntoView(); } });
   try {
-    new IntersectionObserver(function (seen) { $("bar").hidden = seen[0].isIntersecting || $("pay").hidden; }, { threshold: 0.6 }).observe(pay);
+    new IntersectionObserver(function (seen) { $("bar").hidden = seen[0].isIntersecting || box.hidden; }, { threshold: 0.15 }).observe(box);
   } catch (e) { $("bar").hidden = true; }
   try { fetch(EVENTS.replace("/purchase", "/health")).catch(function () {}); } catch (e) {}   // wake the server while the buyer reads
 
@@ -255,11 +250,9 @@ fbq('track', 'PageView');
     pkg = offering && (offering.weekly || offering.availablePackages[0]);
     if (!pkg) throw new Error("offering missing");
     var price = (pkg.webBillingProduct || {}).currentPrice || {};
-    if (price.amountMicros) { item.value = price.amountMicros / 1e6; $("price").textContent = "$" + item.value.toFixed(2); }
-    pay.textContent = "Continuar";
-    pay.disabled = false;
-    if (price.amountMicros) { $("price2").textContent = "$" + item.value.toFixed(2); $("price3").textContent = "$" + item.value.toFixed(2); }
-    bar.disabled = false;
+    if (price.amountMicros) item.value = price.amountMicros / 1e6;
+    if (price.amountMicros) $("price3").textContent = "$" + item.value.toFixed(2);
+    start();
   }).catch(function (err) { if (window.console) console.error("plan page", err); fallback(); });
 
   // The sale is reported once: Meta Pixel and our server get the same event id, so Meta counts it one time.
@@ -289,14 +282,29 @@ fbq('track', 'PageView');
     return timer;
   }
 
-  pay.addEventListener("click", function () {
-    if (!pkg || pay.disabled) return;
-    pay.disabled = true; bar.disabled = true;
+  // The payment form is drawn inside the page as soon as the plan is known: no button in front of it.
+  // The first touch of the form counts as "started paying" (once), and from then on the page asks our server about the sale.
+  var touched = false, timer = null;
+  function touch() {
+    if (touched) return;
+    touched = true;
     tt("InitiateCheckout", { content_id: PRODUCT, content_type: "product", value: item.value, currency: "USD" });
     fb("InitiateCheckout", item);
-    var timer = watch();
-    purchases.purchase({ rcPackage: pkg, selectedLocale: "es", defaultLocale: "es" }).then(function (result) {
+    timer = watch();
+  }
+  box.addEventListener("pointerdown", touch, true);
+  box.addEventListener("focusin", touch, true);
+  // the card fields live in frames: focus moving into one of them shows up here as the window losing focus
+  window.addEventListener("blur", function () {
+    setTimeout(function () { var a = document.activeElement; if (a && a.tagName === "IFRAME" && box.contains(a)) touch(); }, 0);
+  });
+
+  function start() {
+    var loading = $("pay-loading");
+    purchases.purchase({ rcPackage: pkg, htmlTarget: box, skipSuccessPage: true, selectedLocale: "es", defaultLocale: "es" }).then(function (result) {
+      touch();
       clearInterval(timer);
+      try { box.innerHTML = '<p class="loading">Pago listo. Un momento…</p>'; } catch (e) {}
       var info = result && result.redemptionInfo;
       var next = unlockUrl(info && info.redeemUrl);
       window.__dd_next = next;
@@ -305,13 +313,12 @@ fbq('track', 'PageView');
         if (!window.__dd_stay) location.href = next;
       });
     }).catch(function (err) {
-      // a closed payment box is not an error: the plan is still on screen
       clearInterval(timer);
-      pay.disabled = false; bar.disabled = false;
-      var cancelled = err && (err.errorCode === 1 || /cancel/i.test(String(err.message || "")));
-      if (!cancelled) { if (window.console) console.error("plan page", err); fallback(); }
+      if (window.console) console.error("plan page", err);
+      fallback();
     });
-  });
+    if (loading) setTimeout(function () { if (loading.parentNode && box.children.length > 1) loading.remove(); }, 1500);
+  }
 })();
 </script>
 </body>
