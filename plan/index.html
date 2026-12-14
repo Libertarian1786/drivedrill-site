@@ -117,7 +117,7 @@ fbq('track', 'PageView');
 
   function unlockUrl(redeemUrl) {
     var base = lang === "es" ? "/es/desbloquear/" : "/unlock.html";
-    return base + "?lang=" + lang + "&redeem_url=" + encodeURIComponent(redeemUrl);
+    return base + "?lang=" + lang + "&from=plan&redeem_url=" + encodeURIComponent(redeemUrl);   // from=plan: this buyer came from an ad and may not have the app yet
   }
 
   function start() {
@@ -164,7 +164,7 @@ fbq('track', 'PageView');
       // the payment step is on screen once its form appears (RevenueCat draws it over the page): count it once
       var began = false;
       new MutationObserver(function () {
-        if (began || !document.querySelector("form")) return;
+        if (began || !document.querySelector("form.rc-checkout-form, .rc-checkout-container")) return;   // RevenueCat's own payment form (a bare "form" also matched forms that browser add-ons insert)
         began = true; tt("InitiateCheckout", { content_id: "car_web_ads", content_type: "product_group", currency: "USD" });
         fb("InitiateCheckout", { content_ids: ["car_web_ads"], content_type: "product_group", currency: "USD" });
       }).observe(document.body, { childList: true, subtree: true });

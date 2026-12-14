@@ -103,6 +103,22 @@
     document.getElementById("none").hidden = true;
     document.getElementById("redeem").hidden = false;
     document.getElementById("open").href = "drivedrill://redeem_web_purchase?redemption_token=" + m[1];
+    // 2026-12-14: a buyer who paid on the sales page (/plan/, reached from an ad) usually does not have the app yet,
+    // so the download comes first and the unlock button second. Everyone else sees the page as before.
+    if (q.get("from") === "plan") {
+      var box = document.getElementById("redeem"), open = document.getElementById("open");
+      box.querySelector("h1").textContent = "Pago listo. Faltan 2 pasos.";
+      var p1 = box.querySelector("p"); p1.textContent = "1. Descarga DriveDrill en este iPhone.";
+      var old = box.querySelector("p.fine"), link = old.querySelector("a");
+      var get = document.createElement("a");
+      get.className = "big store-link"; get.setAttribute("data-store", "es-car"); get.href = link.href;
+      get.textContent = "Descargar DriveDrill";
+      p1.parentNode.insertBefore(get, open);
+      var p2 = document.createElement("p"); p2.textContent = "2. Vuelve a esta página y toca este botón.";
+      p1.parentNode.insertBefore(p2, open);
+      open.textContent = "Desbloquear DriveDrill";
+      old.hidden = true;
+    }
     document.getElementById("share").addEventListener("click", function () {
       var url = location.href;
       if (navigator.share) {
