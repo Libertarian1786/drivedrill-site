@@ -28,13 +28,14 @@
   .sub { margin: 0 0 1.2rem; color: #4A6480; text-align: center; font-size: 1.08rem; }
   h2 { font-size: 1.2rem; font-weight: 800; line-height: 1.2; margin: 0 0 .8rem; }
 
-  /* real screens from the app, in a row you can swipe */
+  /* short recordings of the real app, in a row you can swipe */
   .shots { display: flex; gap: .8rem; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -1.1rem 1.3rem; padding: .2rem 1.1rem .9rem;
     -webkit-overflow-scrolling: touch; scrollbar-width: none; }
   .shots::-webkit-scrollbar { display: none; }
   .shots figure { flex: 0 0 43%; max-width: 11.5rem; margin: 0; scroll-snap-align: center; }
-  .shots img { display: block; width: 100%; height: auto; aspect-ratio: 480 / 1043; border-radius: 22px; border: 4px solid #0B2540; background: #fff;
+  .shots video { display: block; width: 100%; height: auto; aspect-ratio: 480 / 1043; object-fit: cover; border-radius: 22px; border: 4px solid #0B2540; background: #DCE9F8;
     box-shadow: 0 10px 22px rgba(11,37,64,.2); }
+  .shots video::-webkit-media-controls-start-playback-button { display: none !important; -webkit-appearance: none; }
   .shots figcaption { text-align: center; font-size: .86rem; font-weight: 700; color: #2C4763; margin-top: .55rem; line-height: 1.25; }
 
   .card { background: #fff; border-radius: 26px; padding: 1.25rem 1.2rem; margin: 0 0 1rem; box-shadow: 0 8px 22px rgba(11,37,64,.07); }
@@ -102,6 +103,7 @@ s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'
 fbq('init', '1719992389520603');
 fbq('track', 'PageView');
 </script>
+<link rel="preload" as="image" href="/plan/vid/app-ambulancia.webp">
 </head>
 <body>
 <header class="top"><img src="/img/icon-192.png" alt="" width="38" height="38"><span class="brand">DriveDrill</span><span class="where">App para iPhone</span></header>
@@ -117,11 +119,27 @@ fbq('track', 'PageView');
   <h1>Pasa el examen del DMV a la primera</h1>
   <p class="sub">En español, con el examen de tu estado.</p>
 
-  <div class="shots" role="group" aria-label="Pantallas de la app DriveDrill">
-    <figure><img src="/plan/img/app-scene.webp" width="480" height="1043" alt="Una pregunta de DriveDrill con una escena de manejo animada y el botón Escuchar." fetchpriority="high"><figcaption>Escenas de manejo en 3D</figcaption></figure>
-    <figure><img src="/plan/img/app-mock-q.webp" width="480" height="1043" alt="Un simulacro de examen en DriveDrill con una pregunta sobre una señal de tránsito."><figcaption>Señales de tránsito</figcaption></figure>
-    <figure><img src="/plan/img/app-mock-pass.webp" width="480" height="1043" alt="Resultados de un simulacro en DriveDrill: 93 por ciento, calificación aprobatoria."><figcaption>Simulacros como el examen real</figcaption></figure>
+  <!-- Owner 2026-12-14 ("short videos of the app being used the same size as the still that are on there now several of them"):
+       silent recordings of the real app in Spanish. Each one plays only while it is on screen; its still shows until then. -->
+  <div class="shots" role="group" aria-label="Videos de la app DriveDrill en uso">
+    <figure><video src="/plan/vid/app-ambulancia.mp4" poster="/plan/vid/app-ambulancia.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta con una escena de manejo animada en la que pasa una ambulancia."></video><figcaption>Escenas de manejo en 3D</figcaption></figure>
+    <figure><video src="/plan/vid/app-senales.mp4" poster="/plan/vid/app-senales.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: preguntas de un simulacro sobre semáforos y señales de tránsito."></video><figcaption>Señales de tránsito</figcaption></figure>
+    <figure><video src="/plan/vid/app-resultado.mp4" poster="/plan/vid/app-resultado.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: resultado de un simulacro, 96 por ciento, calificación aprobatoria."></video><figcaption>Simulacros como el examen real</figcaption></figure>
+    <figure><video src="/plan/vid/app-tren.mp4" poster="/plan/vid/app-tren.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta sobre un cruce de ferrocarril que se responde tocando la imagen."></video><figcaption>Toca la imagen y mira qué pasa</figcaption></figure>
+    <figure><video src="/plan/vid/app-leccion.mp4" poster="/plan/vid/app-leccion.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una lección aprobada y el progreso del día."></video><figcaption>Lecciones cortas</figcaption></figure>
   </div>
+  <script>
+  (function () {
+    var vids = document.querySelectorAll(".shots video");
+    function go(v) { try { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+    try { if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch (e) {}
+    if (!("IntersectionObserver" in window)) { for (var i = 0; i < 2 && i < vids.length; i++) go(vids[i]); return; }
+    var io = new IntersectionObserver(function (list) {
+      list.forEach(function (e) { if (e.isIntersecting) go(e.target); else e.target.pause(); });
+    }, { threshold: 0.5 });
+    for (var j = 0; j < vids.length; j++) io.observe(vids[j]);
+  })();
+  </script>
 
   <section class="card" aria-label="Lo que recibes">
     <ul class="has">
