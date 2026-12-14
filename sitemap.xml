@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://drivedrill.app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://drivedrill.app/practice/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -187,7 +187,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/practice/kansas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -442,7 +442,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/kansas/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3609,7 +3609,7 @@
   </url>
   <url>
     <loc>https://drivedrill.app/guides/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/"/>
@@ -3617,11 +3617,27 @@
   </url>
   <url>
     <loc>https://drivedrill.app/es/guias/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/permiso-aprendizaje-kansas-edad-reglas-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/"/>
+  </url>
+  <url>
+    <loc>https://drivedrill.app/es/guias/permiso-aprendizaje-kansas-edad-reglas-examen/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://drivedrill.app/es/guias/permiso-aprendizaje-kansas-edad-reglas-examen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://drivedrill.app/guides/kansas-instruction-permit-age-rules-retakes/"/>
   </url>
   <url>
     <loc>https://drivedrill.app/guides/washington-permit-test-40-questions-passing-score/</loc>
