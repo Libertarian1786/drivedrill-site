@@ -20,7 +20,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6787,
+    "ratings": 6788,
     "stars": 5,
     "us": false
    },
@@ -30,7 +30,7 @@
     "name": "DMV Permit Practice Test・2026",
     "subtitle": "Driving License: Drivers prep",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3710,
+    "ratings": 3713,
     "stars": 4.5,
     "us": false
    },
@@ -40,7 +40,7 @@
     "name": "DMV Practice Test: 2027",
     "subtitle": "Drivers Ed: DMV permit test",
     "icon": "/img/live/1553740877.png",
-    "ratings": 62053,
+    "ratings": 62055,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV Genie: Permit Test 2026",
     "subtitle": "Driving Practice License Prep",
     "icon": "/img/live/513850893.png",
-    "ratings": 184854,
+    "ratings": 184859,
     "stars": 5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV Practice Test 2026 OneDMV",
     "subtitle": "Permit Test & Driving Rules",
     "icon": "/img/live/6451404633.png",
-    "ratings": 3488,
+    "ratings": 3489,
     "stars": 4.5,
     "us": false
    },
@@ -109,7 +109,7 @@
  "es": {
   "term": "Examen DMV: Permiso de Manejo",
   "ourPosition": 1,
-  "outOf": 248,
+  "outOf": 246,
   "top": [
    {
     "pos": 1,
@@ -157,7 +157,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6787,
+    "ratings": 6788,
     "stars": 5,
     "us": false
    },
@@ -177,7 +177,7 @@
     "name": "DMV Test Pro - 2026 Permit",
     "subtitle": "Pass Car/CDL/Moto. All States.",
     "icon": "/img/live/6755137598.png",
-    "ratings": 192,
+    "ratings": 193,
     "stars": 4.5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-14T16:20:02+00:00",
- "checkedEpoch": 1797265202
+ "checkedAt": "2026-12-14T17:20:02+00:00",
+ "checkedEpoch": 1797268802
 }
