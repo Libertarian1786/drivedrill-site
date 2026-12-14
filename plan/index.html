@@ -47,6 +47,8 @@
   .big { display: block; width: 100%; font: inherit; font-weight: 900; font-size: 1.45rem; text-align: center; text-decoration: none; padding: 1.05rem 1.2rem;
     border: 0; border-radius: 22px; color: #fff; background: linear-gradient(180deg, #17895F, #0C6446); box-shadow: 0 10px 22px rgba(12,100,70,.3); cursor: pointer; }
   .big[disabled] { opacity: .6; }
+  .deal { text-align: center; color: #0B2540; font-size: 1.05rem; margin: 0 0 .7rem; }
+  .deal b { font-weight: 800; }
   #checkout { background: #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 8px 22px rgba(11,37,64,.07); min-height: 9rem; margin: 0 0 1rem; }
   /* the payment kit sizes itself to a box with a fixed height; here it must grow with its own content */
   #checkout .rcb-ui-container { height: auto !important; max-height: none !important; overflow: visible !important; }
@@ -68,6 +70,17 @@
   .promise b { display: block; font-size: 1.05rem; color: #0B2540; }
   .promise span { color: #4A6480; font-size: .95rem; }
 
+  .more { margin-top: .9rem; color: #2C4763; font-size: .95rem; }
+  .more summary { cursor: pointer; font-weight: 700; color: #12805C; }
+  .more p { margin: .7rem 0 0; } .more ol { margin: .6rem 0 0; padding-left: 1.2rem; } .more li { margin: .35rem 0; }
+  .doc-open { font: inherit; color: inherit; background: none; border: 0; padding: .3rem .2rem; cursor: pointer; }
+  #doc { position: fixed; inset: 0; z-index: 60; background: rgba(11,37,64,.55); display: flex; align-items: flex-end; justify-content: center; }
+  #doc[hidden] { display: none; }
+  .doc-in { background: #fff; width: 100%; max-width: 34rem; max-height: 88vh; overflow-y: auto; -webkit-overflow-scrolling: touch; border-radius: 22px 22px 0 0; padding: 0 1.2rem 2rem; }
+  #doc-close { position: sticky; top: 0; display: block; width: 100%; font: inherit; font-weight: 800; color: #12805C; background: #fff; border: 0; border-bottom: 1px solid #E3ECF6; padding: .95rem 0; margin-bottom: .6rem; cursor: pointer; }
+  #doc-body { color: #2C4763; font-size: .95rem; line-height: 1.5; overflow-wrap: anywhere; }
+  #doc-body h1 { font-size: 1.3rem; color: #0B2540; margin: .6rem 0; line-height: 1.2; } #doc-body h2 { font-size: 1.08rem; color: #0B2540; margin: 1.2rem 0 .4rem; }
+  #doc-body ul, #doc-body ol { padding-left: 1.2rem; }
   .fine { text-align: center; color: #4A6480; font-size: .9rem; margin: 1.3rem 0 0; }
   .fine a { text-decoration: none; }
   .fine .dot { margin: 0 .45rem; }
@@ -159,6 +172,8 @@ fbq('track', 'PageView');
       <li>Tarjeta</li>
     </ul>
     <!-- the payment form itself (plan name, price, total, card or wallet, pay button) is drawn in here -->
+    <!-- Owner 2026-12-14 ("normalize the price to $9.99 USD per week no free trial"): the price reads the same everywhere on this page. -->
+    <p class="deal"><b><span id="price4">$9.99 USD</span> por semana</b> · Sin prueba gratis</p>
     <div id="checkout" aria-label="Pago"><p class="loading" id="pay-loading">Cargando el pago…</p></div>
   </section>
 
@@ -176,20 +191,69 @@ fbq('track', 'PageView');
     </ol>
   </section>
 
+  <!-- Owner 2026-12-14 ("I want this to be an island page into itself not linking other places on the website"):
+       nothing on this page links to another page of the site. The guarantee's conditions are written here;
+       the terms and the privacy text open in a sheet on top of this page. -->
   <section class="card">
-    <a class="promise" href="/es/garantia/">
+    <div class="promise">
       <img src="/concept-c/img/shield-es.webp" width="192" height="216" alt="">
-      <span><b>Garantía de aprobación</b><span>Apruebas o te devolvemos tu dinero. Aplican condiciones.</span></span>
-    </a>
+      <span><b>Garantía de aprobación</b><span>Apruebas o te devolvemos tu dinero.</span></span>
+    </div>
+    <details class="more">
+      <summary>Ver cómo funciona</summary>
+      <p>Si estudias con DriveDrill y no apruebas el examen de conocimientos de tu estado, te devolvemos lo que pagaste en los 45 días anteriores a tu examen. Se tienen que cumplir las tres:</p>
+      <ol>
+        <li>Aprobaste por lo menos 5 simulacros completos en DriveDrill, para tu estado, y el último lo hiciste en los 30 días anteriores a tu examen.</li>
+        <li>Tomaste el examen dentro de los 45 días siguientes a cada cobro que reclamas.</li>
+        <li>Haces tu reclamo dentro de los 30 días siguientes a la fecha en que no aprobaste.</li>
+      </ol>
+      <p>Para reclamar, escríbenos a <a href="mailto:support@drivedrill.app">support@drivedrill.app</a> con una foto del resultado del DMV, una captura de tu historial de simulacros (Ajustes → Historial de simulacros) y el correo con el recibo de tu pago. Te respondemos en 5 días hábiles y el reembolso va a la tarjeta con la que pagaste.</p>
+      <p>No cubre las pruebas de manejo ni los exámenes fuera de los Estados Unidos. Un reclamo por persona.</p>
+    </details>
   </section>
 
   <p class="fine">¿Necesitas ayuda? <a href="mailto:support@drivedrill.app"><u>support@drivedrill.app</u></a></p>
-  <p class="fine"><a href="/es/terminos/">Términos</a><span class="dot">·</span><a href="/es/privacidad/">Privacidad</a></p>
+  <p class="fine"><button type="button" class="doc-open" data-doc="/es/terminos/">Términos</button><span class="dot">·</span><button type="button" class="doc-open" data-doc="/es/privacidad/">Privacidad</button></p>
+
+  <div id="doc" hidden role="dialog" aria-modal="true" aria-label="Documento">
+    <div class="doc-in">
+      <button type="button" id="doc-close">Cerrar</button>
+      <div id="doc-body"></div>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var doc = document.getElementById("doc"), body = document.getElementById("doc-body");
+    function close() { doc.hidden = true; body.innerHTML = ""; document.documentElement.style.overflow = ""; }
+    function show(url) {
+      body.innerHTML = '<p class="loading">Cargando…</p>';
+      doc.hidden = false; document.documentElement.style.overflow = "hidden";
+      fetch(url).then(function (r) { if (!r.ok) throw new Error("no"); return r.text(); }).then(function (t) {
+        var d = new DOMParser().parseFromString(t, "text/html"), main = d.querySelector("main");
+        if (!main) throw new Error("no");
+        [].forEach.call(main.querySelectorAll("script,style,nav,img,svg,form,button,a[hreflang]"), function (n) { n.remove(); });
+        // the text stays on this page: links to other pages become plain words
+        [].forEach.call(main.querySelectorAll("a"), function (a) {
+          if (/^mailto:/i.test(a.getAttribute("href") || "")) return;
+          if (/^\s*←/.test(a.textContent)) { var up = a.parentNode; a.remove(); if (up && up !== main && !up.textContent.trim()) up.remove(); return; }
+          var w = d.createElement("span"); w.textContent = a.textContent; a.parentNode.replaceChild(w, a);
+        });
+        body.innerHTML = main.innerHTML;
+        doc.querySelector(".doc-in").scrollTop = 0;
+      }).catch(function () {
+        body.innerHTML = '<p>No se pudo cargar. Escríbenos a <a href="mailto:support@drivedrill.app">support@drivedrill.app</a>.</p>';
+      });
+    }
+    [].forEach.call(document.querySelectorAll(".doc-open"), function (b) { b.addEventListener("click", function () { show(b.getAttribute("data-doc")); }); });
+    document.getElementById("doc-close").addEventListener("click", close);
+    doc.addEventListener("click", function (e) { if (e.target === doc) close(); });
+  })();
+  </script>
 </main>
 
 <div class="bar" id="bar" hidden>
   <div class="in">
-    <div class="what">Acceso completo<small><span id="price3">$9.99</span> por semana</small></div>
+    <div class="what">Acceso completo<small><span id="price3">$9.99 USD</span> por semana</small></div>
     <button type="button" id="bar-pay">Pagar ahora</button>
   </div>
 </div>
@@ -197,6 +261,28 @@ fbq('track', 'PageView');
 <script src="/vendor/purchases-js-1.80.0.umd.js"></script>
 <script>
 (function () {
+  // The payment form writes US dollar prices the Spain way ("9,99 USD"). Buyers here are in the US: write "$9.99 USD".
+  (function () {
+    try {
+      var NF = Intl.NumberFormat;
+      var Fixed = function (loc, opt) {
+        var f = new NF(loc, opt);
+        if (!opt || opt.style !== "currency" || opt.currency !== "USD") return f;
+        var o = { style: "currency", currency: "USD" };
+        if (opt.minimumFractionDigits != null) o.minimumFractionDigits = opt.minimumFractionDigits;
+        if (opt.maximumFractionDigits != null) o.maximumFractionDigits = opt.maximumFractionDigits;
+        var us = new NF("en-US", o);
+        return {
+          format: function (n) { return us.format(n) + " USD"; },
+          formatToParts: function (n) { return us.formatToParts(n); },
+          resolvedOptions: function () { return f.resolvedOptions(); }
+        };
+      };
+      Fixed.prototype = NF.prototype;
+      Fixed.supportedLocalesOf = NF.supportedLocalesOf;
+      Intl.NumberFormat = Fixed;
+    } catch (e) {}
+  })();
   var KEY = "rcb_chHJVMMmadPkRqRMerGIPfUTTSKZ";          // RevenueCat Web Billing public key for "DriveDrill Web" (public by design)
   var OFFERING = "car_web_meta";                         // one package: $9.99 a week, no trial
   var PRODUCT = "car_weekly_web_999_nt";
@@ -269,7 +355,7 @@ fbq('track', 'PageView');
     if (!pkg) throw new Error("offering missing");
     var price = (pkg.webBillingProduct || {}).currentPrice || {};
     if (price.amountMicros) item.value = price.amountMicros / 1e6;
-    if (price.amountMicros) $("price3").textContent = "$" + item.value.toFixed(2);
+    if (price.amountMicros) { $("price3").textContent = "$" + item.value.toFixed(2) + " USD"; $("price4").textContent = "$" + item.value.toFixed(2) + " USD"; }
     start();
   }).catch(function (err) { if (window.console) console.error("plan page", err); fallback(); });
 

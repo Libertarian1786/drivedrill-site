@@ -97,6 +97,13 @@
   var sw = document.getElementById("lang-switch");
   if (sw) { var q0 = new URLSearchParams(location.search); q0.set("lang", "en"); sw.href = sw.getAttribute("href") + "?" + q0.toString(); }
   var q = new URLSearchParams(location.search);
+  // 2026-12-14 (owner: the sales page is "an island page into itself not linking other places on the website"):
+  // a buyer who came from it sees no menu, no footer links and no link on the logo here either.
+  if (q.get("from") === "plan") {
+    var nav0 = document.querySelector(".top .nav"); if (nav0) nav0.style.display = "none";
+    var foot0 = document.querySelector("footer.foot"); if (foot0) foot0.style.display = "none";
+    var brand0 = document.querySelector(".top .brand"); if (brand0) brand0.removeAttribute("href");
+  }
   var redeem = q.get("redeem_url") || "";
   var m = /[?&]redemption_token=([A-Za-z0-9_.\-]+)/.exec(redeem);
   if (m) {
@@ -122,6 +129,7 @@
       open.textContent = "2. Desbloquear DriveDrill";
       open.style.marginTop = ".4rem";
       old.hidden = true;
+      var other = box.querySelector(".step p"); if (other) other.textContent = "Envía esta página al iPhone que tiene DriveDrill, ábrela ahí y toca el botón.";
     }
     document.getElementById("share").addEventListener("click", function () {
       var url = location.href;
