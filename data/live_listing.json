@@ -2,7 +2,7 @@
  "name": {
   "term": "DMV Practice Test・2027",
   "ourPosition": 1,
-  "outOf": 245,
+  "outOf": 246,
   "top": [
    {
     "pos": 1,
@@ -56,22 +56,22 @@
    },
    {
     "pos": 6,
-    "id": "513850893",
-    "name": "DMV Genie: Permit Test 2026",
-    "subtitle": "Driving Practice License Prep",
-    "icon": "/img/live/513850893.png",
-    "ratings": 184859,
-    "stars": 5,
-    "us": false
-   },
-   {
-    "pos": 7,
     "id": "1215870281",
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
     "ratings": 30655,
     "stars": 4.5,
+    "us": false
+   },
+   {
+    "pos": 7,
+    "id": "513850893",
+    "name": "DMV Genie: Permit Test 2026",
+    "subtitle": "Driving Practice License Prep",
+    "icon": "/img/live/513850893.png",
+    "ratings": 184859,
+    "stars": 5,
     "us": false
    },
    {
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-15T00:50:04+00:00",
- "checkedEpoch": 1797295804
+ "checkedAt": "2026-12-15T01:50:03+00:00",
+ "checkedEpoch": 1797299403
 }
