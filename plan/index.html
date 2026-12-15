@@ -258,7 +258,69 @@ fbq('track', 'PageView');
   </div>
 </div>
 
-<script src="/vendor/purchases-js-1.80.0.umd.js"></script>
+<!-- Observe only this checkout's readiness. No field values, iframe contents, wallet queries,
+     buyer IDs, click IDs or ad events. One outcome per page; "visible" is a subset, not another checkout. -->
+<script id="checkout-health">
+(function () {
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
+  var box = document.getElementById("checkout"), fallback = document.getElementById("fallback");
+  var params = new URLSearchParams(location.search), source = params.get("utm_source");
+  var traffic = location.hostname !== "drivedrill.app" || source === "qa" || params.get("utm_medium") === "test" ? "qa" :
+    source === "meta" && params.get("utm_medium") === "paid" ? "meta" : "site";
+  function count(stage, outcome) {
+    try {
+      fetch("https://drivedrill-web-events.fly.dev/checkout-health", {
+        method: "POST", body: traffic + " " + stage + " " + outcome,
+        credentials: "omit", referrerPolicy: "no-referrer", keepalive: true
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  function drawn(frame) {
+    if (!frame || frame.closest('[hidden], [aria-hidden="true"]')) return false;
+    var rect = frame.getBoundingClientRect();
+    return rect.width > 0 && rect.height > 0 && getComputedStyle(frame).visibility === "visible" &&
+      (!frame.checkVisibility || frame.checkVisibility({ opacityProperty: true, visibilityProperty: true }));
+  }
+  var finished = false;
+  function finish(outcome, frame) {
+    finished = true;
+    clearInterval(poll);
+    clearTimeout(deadline);
+    window.removeEventListener("pagehide", leave);
+    count(frame ? "ready" : "incomplete", outcome);
+    if (!frame || !window.IntersectionObserver) return;
+    // Observe the actual Stripe frame, never the Apple Pay badge or the sticky scroll button.
+    var observer = new IntersectionObserver(function (entries) {
+      if (entries[0].intersectionRatio < 0.5 || document.hidden || !drawn(frame)) return;
+      observer.disconnect();
+      count("visible", outcome);
+    }, { threshold: 0.5 });
+    observer.observe(frame);
+  }
+  function check(end) {
+    if (finished) return;
+    if (!fallback.hidden || box.querySelector('[data-dd-card="error"]')) return finish("load_error");
+    var elements = box.querySelector('[data-dd-card="ready"]');
+    var card = elements && elements.querySelector("#payment-element iframe");
+    if (!drawn(card)) {
+      if (end) finish(end);
+      return;
+    }
+    // Apple/Google are Stripe's availablePaymentMethods, not an inference from an iPhone user agent.
+    // Express can finish AFTER the card. A missing event or a hidden frame is not "card only".
+    var method = elements.getAttribute("data-dd-wallet");
+    if (method === "none" || method === "error") return finish(method, card);
+    var express = elements.querySelector('[id^="express-checkout-element-"] iframe');
+    if (method && drawn(express)) return finish(method, express);
+    if (end) finish(method ? "hidden" : "unknown", card);
+  }
+  function leave() { check("left_early"); }
+  var poll = setInterval(check, 250);
+  var deadline = setTimeout(function () { check("timeout"); }, 15000);
+  window.addEventListener("pagehide", leave);
+})();
+</script>
+<script src="/vendor/purchases-js-1.80.0.umd.js?checkout-health=1"></script>
 <script>
 (function () {
   // The payment form writes US dollar prices the Spain way ("9,99 USD"). Buyers here are in the US: write "$9.99 USD".
