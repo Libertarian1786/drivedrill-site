@@ -120,3 +120,31 @@ test("load failures, slow loads and early exits are distinct; respect privacy pr
   assert.equal(checkout({ globalPrivacyControl: true }).tick, undefined);
   assert.equal(checkout({ doNotTrack: "1" }).tick, undefined);
 });
+const page = read("plan/index.html");
+test("checkout starts before autoplay and reuses the exact SDK preload", () => {
+  const src = page.match(/<script src="([^"]*purchases-js[^"]*)"/)[1];
+  assert.ok(page.includes('fetchpriority="high" href="'+src+'"'));
+  for (const match of page.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)) new Function(match[1]);
+});
+test("show only wallets actually available and drawn, including late updates", () => {
+  const ui = page.match(/<script id="wallet-labels">([\s\S]*?)<\/script>/)[1];
+  let method, height = 0, tick, resize, mounted = true;
+  const frame = { getBoundingClientRect:()=>({width:300,height}), closest:()=>null };
+  const host = {querySelector:()=>frame, getAttribute:()=>method};
+  const a={}, g={}, box={querySelector:()=>mounted?host:null};
+  const ctx = {
+    document:{getElementById:id=>({checkout:box,"way-apple":a,"way-google":g})[id]},
+    MutationObserver:class{constructor(f){tick=f} observe(){}},
+    ResizeObserver:class{constructor(f){resize=f} observe(){} disconnect(){}},
+    getComputedStyle:()=>({visibility:"visible"})
+  };
+  ctx.window=ctx;
+  vm.runInNewContext(ui,ctx);
+  function visible(){return [!a.hidden,!g.hidden]}
+  method="apple"; tick(); assert.deepEqual(visible(),[false,false]);
+  height=50; resize(); assert.deepEqual(visible(),[true,false]);
+  for (const m of ["none","other","error","google","both"]) {
+    method=m;tick();assert.deepEqual(visible(),[m==="both",m==="both"||m==="google"]);
+  }
+  mounted=false;tick();assert.deepEqual(visible(),[false,false]);
+});

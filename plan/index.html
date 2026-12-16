@@ -2,6 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<link rel="preload" as="script" fetchpriority="high" href="/vendor/purchases-js-1.80.0.umd.js?checkout-health=1">
+<link rel="preconnect" href="https://api.revenuecat.com" crossorigin>
+<link rel="preconnect" href="https://js.stripe.com">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex">
@@ -143,6 +146,8 @@ fbq('track', 'PageView');
   </div>
   <script>
   (function () {
+    // Start the checkout SDK before autoplay competes for mobile bandwidth.
+    document.addEventListener("DOMContentLoaded", function () {
     var vids = document.querySelectorAll(".shots video");
     function go(v) { try { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
     try { if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch (e) {}
@@ -151,6 +156,7 @@ fbq('track', 'PageView');
       list.forEach(function (e) { if (e.isIntersecting) go(e.target); else e.target.pause(); });
     }, { threshold: 0.5 });
     for (var j = 0; j < vids.length; j++) io.observe(vids[j]);
+    }, { once: true });
   })();
   </script>
 
@@ -167,8 +173,8 @@ fbq('track', 'PageView');
   <section id="step-plan" aria-label="Tu plan">
     <ul class="ways" aria-label="Formas de pago">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro</li>
-      <li>Apple Pay</li>
-      <li>Google Pay</li>
+      <li id="way-apple" hidden>Apple Pay</li>
+      <li id="way-google" hidden>Google Pay</li>
       <li>Tarjeta</li>
     </ul>
     <!-- the payment form itself (plan name, price, total, card or wallet, pay button) is drawn in here -->
@@ -260,6 +266,32 @@ fbq('track', 'PageView');
 
 <!-- Observe only this checkout's readiness. No field values, iframe contents, wallet queries,
      buyer IDs, click IDs or ad events. One outcome per page; "visible" is a subset, not another checkout. -->
+<script id="wallet-labels">
+(function () {
+  var box = document.getElementById("checkout");
+  var apple = document.getElementById("way-apple"), google = document.getElementById("way-google");
+  var frame, size = window.ResizeObserver && new ResizeObserver(sync);
+  function sync() {
+    var host = box.querySelector("[data-dd-wallet]");
+    var next = host && host.querySelector('[id^="express-checkout-element-"] iframe');
+    if (next !== frame) {
+      if (size) size.disconnect();
+      frame = next;
+      if (size && frame) size.observe(frame);
+    }
+    var rect = frame && frame.getBoundingClientRect();
+    var visible = rect && rect.height > 0 && rect.width > 0 &&
+      !frame.closest('[hidden], [aria-hidden="true"]') && getComputedStyle(frame).visibility === "visible" &&
+      (!frame.checkVisibility || frame.checkVisibility({ opacityProperty: true, visibilityProperty: true }));
+    var method = visible && host.getAttribute("data-dd-wallet");
+    apple.hidden = method !== "apple" && method !== "both";
+    google.hidden = method !== "google" && method !== "both";
+  }
+  new MutationObserver(sync).observe(box, {childList:true, subtree:true, attributes:true,
+    attributeFilter:["data-dd-wallet","hidden","aria-hidden","style","class"]});
+  sync();
+})();
+</script>
 <script id="checkout-health">
 (function () {
   if (navigator.globalPrivacyControl || navigator.doNotTrack === "1") return;
