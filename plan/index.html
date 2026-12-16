@@ -479,7 +479,7 @@ fbq('track', 'PageView');
   // Tracking never breaks the page. Names are the standard ones of each ad platform.
   function tt(name, data) { try { if (window.ttq) window.ttq.track(name, data || {}); } catch (e) {} }
   function fb(name, data, opts) { try { if (window.fbq) window.fbq("track", name, data || {}, opts || {}); } catch (e) {} }
-  function cookie(name) { var m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
+  function cookie(name) { var m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)")); try { return m ? decodeURIComponent(m[1]) : ""; } catch (e) { return ""; } }
 
   // Meta's click id arrives on the address (fbclid) when the visit comes from an ad: keep it for the purchase report.
   var q = new URLSearchParams(location.search);
@@ -555,12 +555,12 @@ fbq('track', 'PageView');
     if (reported) return reported;
     tt("Purchase", { content_id: PRODUCT, content_type: "product", value: item.value, currency: "USD" });
     var sent = already ? Promise.resolve(already) : tellServer(id);
-    reported = eventId(id).then(function (eid) {
+    reported = Promise.resolve().then(function () { return eventId(id); }).then(function (eid) {
       fb("Purchase", item, { eventID: eid });
       window.__dd_purchase = { event_id: eid, value: item.value };
-      // give both reports a moment to leave before the page changes
-      return Promise.race([sent, new Promise(function (r) { setTimeout(r, 2500); })]);
-    }).then(function (answer) { window.__dd_server = answer; });
+    }).catch(function () {
+      // The server can still report a verified sale without browser crypto.
+    }).then(function () { return sent; }).then(function (answer) { window.__dd_server = answer; });
     return reported;
   }
   // The payment box ends on a "payment completed" screen with one more button. A buyer who stops there has still paid,
@@ -602,17 +602,21 @@ fbq('track', 'PageView');
   function start() {
     var loading = $("pay-loading");
     purchases.purchase({ rcPackage: pkg, htmlTarget: box, skipSuccessPage: true, selectedLocale: "es", defaultLocale: "es" }).then(function (result) {
-      touch();
+      // RevenueCat succeeded. No analytics failure should ask this buyer to pay again.
+      try { touch(); } catch (e) {}
       clearInterval(timer);
       try { box.innerHTML = '<p class="loading">Pago listo. Un momento…</p>'; } catch (e) {}
       var info = result && result.redemptionInfo;
       var next = unlockUrl(info && info.redeemUrl);
       window.__dd_next = next;
-      return report().then(function () {
-        try { sessionStorage.removeItem("dd_web_buyer"); } catch (e) {}
-        if (!window.__dd_stay) location.href = next;
-      });
-    }).catch(function (err) {
+      try { sessionStorage.removeItem("dd_web_buyer"); } catch (e) {}
+      function unlock() { if (!window.__dd_stay) location.href = next; }
+      // Bound the entire reporting path, including the asynchronous event ID.
+      return Promise.race([
+        Promise.resolve().then(function () { return report(); }),
+        new Promise(function (resolve) { setTimeout(resolve, 2500); })
+      ]).then(unlock, unlock);
+    }, function (err) {
       clearInterval(timer);
       if (window.console) console.error("plan page", err);
       fallback();
