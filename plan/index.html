@@ -523,7 +523,8 @@ fbq('track', 'PageView');
   }
 
   // The payment form is drawn inside the page as soon as the plan is known: no button in front of it.
-  // The first touch of the form counts as "started paying" (once), and from then on the page asks our server about the sale.
+  // Count engagement with payment controls once. Swiping through the box or tapping
+  // its explanatory text must not send InitiateCheckout or start purchase polling.
   var touched = false, timer = null;
   function touch() {
     if (touched) return;
@@ -532,8 +533,13 @@ fbq('track', 'PageView');
     fb("InitiateCheckout", item);
     timer = watch();
   }
-  box.addEventListener("pointerdown", touch, true);
-  box.addEventListener("focusin", touch, true);
+  function paymentControl(event) {
+    if (!event.isTrusted || !event.target.closest) return;
+    if (event.target.closest('input:not([type="hidden"]),select,textarea,button[type="submit"]')) touch();
+  }
+  box.addEventListener("click", paymentControl, true);
+  box.addEventListener("input", paymentControl, true);
+  box.addEventListener("submit", function (event) { if (event.isTrusted) touch(); }, true);
   // the card fields live in frames: focus moving into one of them shows up here as the window losing focus
   window.addEventListener("blur", function () {
     setTimeout(function () { var a = document.activeElement; if (a && a.tagName === "IFRAME" && box.contains(a)) touch(); }, 0);
