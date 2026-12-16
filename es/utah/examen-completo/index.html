@@ -655,6 +655,68 @@
   var questions = quiz.querySelectorAll('.quiz-q');
   var total = questions.length;
   var answered = 0, correct = 0;
+  // Share the unanswered question, never the visitor's score, answer or URL parameters.
+  var spanish = document.documentElement.lang.indexOf('es') === 0;
+  var canonical = document.querySelector('link[rel="canonical"]');
+  function questionKey(q) {
+    var text = q.querySelector('legend').textContent.replace(/^\s*\D*\d+\.\s*/, '').trim();
+    var hash = 0;
+    for (var i = 0; i < text.length; i++) hash = (Math.imul(31, hash) + text.charCodeAt(i)) | 0;
+    return 'question-' + (hash >>> 0).toString(36);
+  }
+  // Preserve keys before browser translation changes the question wording.
+  for (var n = 0; n < total; n++) questions[n].id = questionKey(questions[n]);
+  function offerShare(q) {
+    if (!canonical) return;
+    var link = canonical.href.split(/[?#]/)[0] + '#' + q.id;
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'share-practice';
+    var label = spanish ? 'Compartir esta pregunta' : 'Share this question';
+    button.textContent = label;
+    function manual() {
+      var field = document.createElement('input');
+      field.type = 'text';
+      field.readOnly = true;
+      field.className = 'share-address';
+      field.setAttribute('aria-label', spanish ? 'Enlace para copiar' : 'Link to copy');
+      field.value = link;
+      button.replaceWith(field);
+      field.select();
+    }
+    function copy() {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) return manual();
+      navigator.clipboard.writeText(link).then(function () {
+        button.textContent = spanish ? 'Enlace copiado' : 'Link copied';
+        setTimeout(function () { button.textContent = label; }, 2600);
+      }, manual);
+    }
+    button.addEventListener('click', function () {
+      try {
+        if (!navigator.share) return copy();
+        navigator.share({title: document.title, url: link,
+          text: spanish ? '¿Qué responderías tú?' : 'Which answer would you pick?'
+        }).catch(function (err) { if (err.name !== 'AbortError') manual(); });
+      } catch (err) { manual(); }
+    });
+    q.appendChild(button);
+  }
+  function openChallenge() {
+    if (location.hash.indexOf('#question-') !== 0) return;
+    for (var i = 0; i < total; i++) {
+      var item = questions[i];
+      if ('#' + item.id !== location.hash) continue;
+      var previous = quiz.querySelector('.shared-question');
+      if (previous) previous.classList.remove('shared-question');
+      item.classList.add('shared-question');
+      item.setAttribute('tabindex', '-1');
+      item.focus({preventScroll:true});
+      item.scrollIntoView({block:'start'});
+      break;
+    }
+  }
+  window.addEventListener('hashchange', openChallenge);
+  if (location.hash.indexOf('#question-') === 0) window.addEventListener('load', openChallenge);
 
   function updateScore() {
     scoreEl.textContent = answered < total ? T.progress(answered, correct, total) : T.done(correct, total);
@@ -688,6 +750,7 @@
     answered++;
     if (isRight) correct++;
     updateScore();
+    offerShare(q);
   });
 })();
 </script>

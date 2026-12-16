@@ -537,3 +537,14 @@ code { background: var(--surface); border: 1px solid var(--line); border-radius:
 .stat th, .stat td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #DCE6F2; vertical-align: top; }
 .stat thead th { font-weight: 700; white-space: nowrap; }
 .stat tbody tr:last-child td { border-bottom: 0; }
+
+/* Local practice challenges. No additional requests or visitor tracking. */
+.quiz-q.shared-question { scroll-margin-top: 88px; outline: 3px solid var(--blue); outline-offset: 2px; }
+.quiz-q .share-practice {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+  margin: 10px 0 0; padding: 8px 14px; border: 1px solid var(--line); border-radius: 14px;
+  color: var(--ink); background: var(--card); font: 650 15px/1.4 var(--font); cursor: pointer;
+}
+.quiz-q .share-practice::before { content: "↗"; font-size: 19px; color: var(--blue); }
+.quiz-q .share-practice:hover, .quiz-q .share-practice:focus-visible { border-color: var(--blue); }
+.quiz-q .share-address { width: 100%; min-height: 44px; margin-top: 10px; font-size: 16px; }
