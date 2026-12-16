@@ -548,3 +548,18 @@ code { background: var(--surface); border: 1px solid var(--line); border-radius:
 .quiz-q .share-practice::before { content: "↗"; font-size: 19px; color: var(--blue); }
 .quiz-q .share-practice:hover, .quiz-q .share-practice:focus-visible { border-color: var(--blue); }
 .quiz-q .share-address { width: 100%; min-height: 44px; margin-top: 10px; font-size: 16px; }
+
+/* Local results for the questions the visitor just answered. */
+.study-review { margin-top: 28px; padding: 22px 20px; background:var(--card); border-radius:20px; border:1px solid var(--line); scroll-margin-top:100px; color:var(--ink); }
+.study-review h2 { margin:0; font:750 24px/1.18 var(--font); }
+.study-review p { margin:10px 0 0; font-size:16px; line-height:1.4; color:var(--ink-2); }
+.study-review div { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:16px 0 0; }
+.study-review h3 { margin:0 0 2px; width:100%; font:700 17px/1.3 var(--font); }
+.study-review strong { display:block; color:var(--blue); font-size:20px; line-height:1.25; margin-top:6px; }
+.study-review div + p { margin-top:22px; border-top:1px solid var(--line); padding-top:16px; }
+.study-review button, .quiz-q button.review-back, #score button { font:700 15px/1.2 var(--font); border-radius:14px; border:1px solid var(--blue); color:var(--blue); background:var(--card); min-width:48px; min-height:44px; padding:8px 12px; cursor:pointer; }
+.quiz-q button.review-back { display:block; margin-top:10px; }
+.quiz-q[tabindex="-1"] { scroll-margin-top:100px; }
+#score:has(button) { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:6px 0; }
+#score button { background:var(--blue); color:#fff; font-size:14px; }
+.study-review :focus-visible, .study-review:focus-visible, .quiz-q[tabindex="-1"]:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }

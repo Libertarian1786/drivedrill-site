@@ -719,7 +719,13 @@ def render_question_block(q: dict, idx: int, qprefix: str = "Q") -> str:
         )
     choices_block = "\n".join(choices_html)
 
-    return f"""  <fieldset class="quiz-q" data-correct="{int(q['answerIndex'])}">
+    labels = TOPIC_EN
+    if qprefix == "P":
+        from build_es_pages import TOPIC_ES
+        labels = TOPIC_ES
+    tag = next((v for v in q.get("tags", []) if v in labels), None)
+    attr = f' data-topic="{esc(labels[tag])}"' if tag else ""
+    return f"""  <fieldset class="quiz-q" data-correct="{int(q['answerIndex'])}"{attr}>
     <legend><span class="qnum">{qprefix}{idx}.</span> {esc(q['prompt'])}</legend>
     <div class="choices">
 {choices_block}
@@ -810,6 +816,60 @@ __WORDS__
   window.addEventListener('hashchange', openChallenge);
   if (location.hash.indexOf('#question-') === 0) window.addEventListener('load', openChallenge);
 
+  function showReview() {
+    var topics = Object.create(null);
+    for (var i = 0; i < questions.length; i++) {
+      var field = questions[i];
+      if (!field.querySelector('.choice.wrong')) continue;
+      var label = field.getAttribute('data-topic') || (spanish ? 'Otras preguntas' : 'Other questions');
+      (topics[label] || (topics[label] = [])).push(field);
+    }
+    var order = Object.keys(topics).sort(function (a,b) { return topics[b].length - topics[a].length; });
+    function make(parent, type, text) {
+      var el = document.createElement(type);
+      if (text) el.textContent = text;
+      parent.appendChild(el);
+      return el;
+    }
+    var panel = document.createElement('section');
+    panel.className = 'study-review';
+    panel.tabIndex = -1;
+    var title = make(panel, 'h2', T.done(correct,total));
+    title.id = 'review-title';
+    panel.setAttribute('aria-labelledby', title.id);
+    function jump(el) {
+      el.focus({preventScroll:true});
+      el.scrollIntoView({block:'start'});
+    }
+    function link(parent, text, dest) {
+      var btn = make(parent, 'button', text);
+      btn.type = 'button';
+      btn.addEventListener('click', function () { jump(dest); });
+      return btn;
+    }
+    if (order.length) {
+      make(panel, 'p', spanish ? 'Repasa las preguntas que fallaste. Toca un número para ver la explicación.' :
+        'Review the questions you missed. Tap a number to see the explanation.');
+      order.forEach(function (topic) {
+        var group = make(panel, 'div');
+        make(group, 'h3', topic);
+        topics[topic].forEach(function (q) {
+          var number = q.querySelector('.qnum').textContent.trim().replace('.', '');
+          q.tabIndex = -1;
+          var btn = link(group, number, q);
+          btn.setAttribute('aria-label', (spanish ? 'Repasar ' : 'Review ') + number + ', ' + topic);
+          link(q, spanish ? 'Volver a mis resultados' : 'Back to my results', panel).className = 'review-back';
+        });
+      });
+    }
+    make(panel, 'p', order.length ? (spanish ?
+      'Tu próximo tema de práctica en DriveDrill' : 'What to practice next in DriveDrill') :
+      (spanish ? '¡Todas correctas! Practica con un simulacro completo en DriveDrill.' :
+      'All correct! Try a full mock exam in DriveDrill.'));
+    if (order.length) make(panel, 'strong', order[0]);
+    quiz.parentNode.insertBefore(panel, quiz.nextSibling);
+    link(scoreEl, spanish ? 'Ver resultados' : 'View results', panel);
+  }
   function updateScore() {
     scoreEl.textContent = answered < total ? T.progress(answered, correct, total) : T.done(correct, total);
   }
@@ -843,6 +903,7 @@ __WORDS__
     if (isRight) correct++;
     updateScore();
     offerShare(q);
+    if (answered === total) showReview();
   });
 })();
 </script>"""
