@@ -690,15 +690,19 @@ def facts_line(first: str, second: str) -> str:
             f'<span class="f bl-m">{esc(second)}</span></p>')
 
 
-def render_hero(*, crumbs: str, pill: str, h1: str, facts: str, cta: str, phone: tuple[str, str]) -> str:
+def render_hero(*, spanish: bool = False, crumbs: str, pill: str, h1: str, facts: str, cta: str, phone: tuple[str, str]) -> str:
     """The blue hero of a state page (mockup A): the h1 sits inside <main>."""
     src, alt = phone
-    return f"""  <section class="hero" aria-labelledby="hero-title">
+    sample = "25 preguntas gratis aquí" if spanish else "Try 25 free questions"
+    label = "En la app" if spanish else "In the app"
+    facts = facts.replace('<p class="facts-line">', f'<p class="facts-line"><strong>{label}</strong> · ', 1)
+    return f"""  <section class="hero sample-access" aria-labelledby="hero-title">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         {crumbs}
         <span class="pill">{pill}</span>
         <h1 id="hero-title" class="h1-long">{h1}</h1>
+        <a class="try-sample" href="#score">{sample} <span aria-hidden="true">↓</span></a>
         {facts}
         <div class="cta">
           {cta}

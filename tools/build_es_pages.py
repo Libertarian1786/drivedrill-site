@@ -413,6 +413,7 @@ def render_state_page(state: dict, es_pack: dict, questions: list[dict],
                               ("/es/garantia/", "Garantía de aprobación")])
 
     hero = en.render_hero(
+        spanish=True,
         crumbs=(f'<p class="crumbs"><a href="/es/#estados">&larr; Los 51 exámenes de práctica</a>'
                 f'<a href="/practice/{slug}/" hreflang="en" lang="en">In English</a></p>'),
         pill=PILL_ES,
