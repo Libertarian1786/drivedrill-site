@@ -377,6 +377,30 @@ fbq('track', 'PageView');
     return rect.width > 0 && rect.height > 0 && getComputedStyle(frame).visibility === "visible" &&
       (!frame.checkVisibility || frame.checkVisibility({ opacityProperty: true, visibilityProperty: true }));
   }
+  // Preserve the 15-second result. Follow a slow card for another 30 seconds,
+  // independent of the wallet. Do not restart checkout or attribute a purchase.
+  function followSlowCard() {
+    var done = false;
+    function checkLate(end) {
+      if (done) return;
+      var state = end;
+      if (!fallback.hidden || box.querySelector('[data-dd-card="error"]')) state = "error";
+      else {
+        var el = box.querySelector('[data-dd-card="ready"]');
+        if (el && drawn(el.querySelector("#payment-element iframe"))) state = "ready";
+      }
+      if (!state) return;
+      done = true;
+      clearInterval(timer);
+      clearTimeout(limit);
+      window.removeEventListener("pagehide", leaving);
+      count("late", state);
+    }
+    function leaving() { checkLate("left"); }
+    var timer = setInterval(function () { checkLate(); }, 500);
+    var limit = setTimeout(function () { checkLate("pending"); }, 30000);
+    window.addEventListener("pagehide", leaving);
+  }
   var finished = false;
   function finish(outcome, frame) {
     finished = true;
@@ -384,6 +408,7 @@ fbq('track', 'PageView');
     clearTimeout(deadline);
     window.removeEventListener("pagehide", leave);
     count(frame ? "ready" : "incomplete", outcome);
+    if (!frame && outcome === "timeout") followSlowCard();
     if (!frame || !window.IntersectionObserver) return;
     // Observe the actual Stripe frame, never the Apple Pay badge or the sticky scroll button.
     var observer = new IntersectionObserver(function (entries) {

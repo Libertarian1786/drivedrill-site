@@ -69,7 +69,7 @@ function checkout(options = {}) {
   vm.runInNewContext(script, context);
   signal("data-dd-card", "ready", () => {})();
   return {
-    calls, fallback, card, wallet, tick, timeout, leave, submit,
+    calls, fallback, card, wallet, tick, timeout, leave, submit, late: () => ({tick, timeout, leave}),
     show: ratio => intersection?.([{ intersectionRatio: ratio }]),
     methods: methods => signal("data-dd-wallet", "methods", () => {})({ availablePaymentMethods: methods }),
     error: () => signal("data-dd-wallet", "error", () => {})({ message: "private" }),
@@ -167,3 +167,20 @@ test("show only wallets actually available and drawn, including late updates", (
   }
   mounted=false;tick();assert.deepEqual(visible(),[false,false]);
 });
+
+for (const result of ["ready","left","error","pending"]) {
+  test("timeout keeps original denominator then reports late " + result + " once", () => {
+    const c = checkout();
+    c.card.height = 0;
+    c.timeout();
+    const late = c.late();
+    late.tick();
+    assert.deepEqual(c.calls, ["meta incomplete timeout"]);
+    if (result === "ready") c.card.height = 300;
+    if (result === "error") c.fallback.hidden = false;
+    if (result === "left") late.leave();
+    late.tick();
+    late.timeout(); late.leave(); c.tick();
+    assert.deepEqual(c.calls, ["meta incomplete timeout", "meta late " + result]);
+  });
+}
