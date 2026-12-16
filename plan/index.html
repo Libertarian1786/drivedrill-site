@@ -387,6 +387,44 @@ fbq('track', 'PageView');
   }
   // One native payment-form submit per page. No values, no iframe inspection.
   // A browser submit does not imply Stripe accepted a payment. Wallet sheets may bypass it.
+  // Separate the price shortcut from the actual form. At most one of each per page.
+  // Use the same input rules as InitiateCheckout, excluding automatic purchase callbacks.
+  var steps = Object.create(null), payObserver;
+  function once(name) {
+    if (steps[name]) return;
+    steps[name] = true;
+    count("step", name);
+  }
+  document.getElementById("bar-pay").addEventListener("click", function (e) {
+    if (e.isTrusted) once("shortcut");
+  }, true);
+  function control(e) {
+    if (!e.isTrusted || !e.target.closest) return;
+    if (e.target.closest('input:not([type="hidden"]),select,textarea,button[data-testid="PayButton"]')) once("interaction");
+    if (e.type === "click" && e.target.closest('button[data-testid="PayButton"]')) once("payclick");
+  }
+  box.addEventListener("click", control, true);
+  box.addEventListener("input", control, true);
+  window.addEventListener("blur", function () {
+    setTimeout(function () {
+      var frame = document.activeElement;
+      if (frame && frame.tagName === "IFRAME" && box.contains(frame)) once("interaction");
+    }, 0);
+  });
+  if (window.IntersectionObserver && window.MutationObserver) {
+    var seenButton = new IntersectionObserver(function (entries) {
+      if (entries.some(function (e) { return e.intersectionRatio >= 0.5 && !document.hidden && drawn(e.target); })) {
+        once("payvisible");
+        seenButton.disconnect();
+        payObserver.disconnect();
+      }
+    }, {threshold: 0.5});
+    payObserver = new MutationObserver(function () {
+      var button = box.querySelector('form.rc-checkout-form button[data-testid="PayButton"]');
+      if (button) seenButton.observe(button);
+    });
+    payObserver.observe(box, {childList:true, subtree:true});
+  }
   var submitted = false;
   box.addEventListener("submit", function (event) {
     if (submitted || !event.isTrusted || !event.target.matches('form.rc-checkout-form[data-testid="payment-form"]')) return;
