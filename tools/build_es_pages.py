@@ -241,23 +241,16 @@ def facts_es(state: dict) -> tuple[str, str]:
 
 
 def state_title(state: dict, n: Names) -> str:
-    """No "gratis" in a Spanish title or description (tools/check_site.py)."""
-    return en.fit([f"Examen de práctica del permiso {n.de} 2026 | DriveDrill",
-                   f"Examen de manejo {n.de} 2026: práctica | DriveDrill",
-                   f"Examen de manejo {n.de} 2026 | DriveDrill"], en.TITLE_MAX, "Spanish title")
+    # Name the language of our practice material, even where the official test is in English.
+    return en.fit([f"Examen de manejo {n.de}: práctica en español",
+                   f"{n.bare}: examen de práctica en español"], en.TITLE_MAX, "Spanish title")
 
 
 def meta_description(state: dict, n: Names) -> str:
-    count, k = len(state["questions"]), en.NUM_QUIZ_QUESTIONS
-    if state.get("examFormatVerified"):
-        exam = (f"{count} preguntas en la app, simulacro de {state['examQuestionCount']}, "
-                f"apruebas con {state['passScore']}.")
-    else:
-        exam = f"{count} preguntas y exámenes de práctica completos en la app."
+    k = en.NUM_QUIZ_QUESTIONS
     return en.fit([
-        f"Examen de práctica del permiso {n.de} 2026, en español: {k} preguntas con cada respuesta explicada. {exam}",
-        f"Examen de práctica del permiso {n.de} 2026: {k} preguntas con cada respuesta explicada. {exam}",
-        f"Práctica del permiso {n.de}: {k} preguntas con cada respuesta explicada. {exam}",
+        f"Practica en español con {k} preguntas para el examen escrito {n.de}. Lee la explicación de cada respuesta y descubre qué temas repasar.",
+        f"Practica en español con {k} preguntas para el examen escrito {n.de}. Revisa tus errores y descubre qué temas repasar.",
     ], en.DESCRIPTION_MAX, "Spanish description")
 
 
