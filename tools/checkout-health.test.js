@@ -37,7 +37,14 @@ function checkout(options = {}) {
     getAttribute: key => attrs[key],
   };
   const signal = vm.runInNewContext(`(${adapter})`, { ee: elements });
-  const box = { querySelector: selector => selector.includes(`"${attrs["data-dd-card"]}"`) ? elements : null };
+  let submit;
+  const box = { querySelector: selector => selector.includes(`"${attrs["data-dd-card"]}"`) ? elements : null,
+    addEventListener(name, fn, options) {
+      assert.equal(name, "submit");
+      assert.equal(options.capture && options.passive, true);
+      submit = fn;
+    }
+  };
   const fallback = { hidden: true };
   const context = {
     document: { getElementById: name => name === "checkout" ? box : fallback, hidden: false },
@@ -62,7 +69,7 @@ function checkout(options = {}) {
   vm.runInNewContext(script, context);
   signal("data-dd-card", "ready", () => {})();
   return {
-    calls, fallback, card, wallet, tick, timeout, leave,
+    calls, fallback, card, wallet, tick, timeout, leave, submit,
     show: ratio => intersection?.([{ intersectionRatio: ratio }]),
     methods: methods => signal("data-dd-wallet", "methods", () => {})({ availablePaymentMethods: methods }),
     error: () => signal("data-dd-wallet", "error", () => {})({ message: "private" }),
@@ -119,6 +126,18 @@ test("load failures, slow loads and early exits are distinct; respect privacy pr
   assert.deepEqual(early.calls, ["meta incomplete left_early"]);
   assert.equal(checkout({ globalPrivacyControl: true }).tick, undefined);
   assert.equal(checkout({ doNotTrack: "1" }).tick, undefined);
+});
+test("only one genuine payment form submit and no values or ad events", () => {
+  const c = checkout();
+  const target = { matches: sel => sel === 'form.rc-checkout-form[data-testid="payment-form"]' };
+  c.submit({isTrusted:false,target});
+  c.submit({isTrusted:true,target:{matches:()=>false}});
+  assert.deepEqual(c.calls,[]);
+  c.submit({isTrusted:true,target});
+  c.submit({isTrusted:true,target});
+  assert.deepEqual(c.calls,["meta submit form"]);
+  assert.equal(checkout({globalPrivacyControl:true}).submit,undefined);
+  assert.equal(checkout({doNotTrack:"1"}).submit,undefined);
 });
 const page = read("plan/index.html");
 test("checkout starts before autoplay and reuses the exact SDK preload", () => {

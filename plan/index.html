@@ -307,6 +307,14 @@ fbq('track', 'PageView');
       }).catch(function () {});
     } catch (e) {}
   }
+  // One native payment-form submit per page. No values, no iframe inspection.
+  // A browser submit does not imply Stripe accepted a payment. Wallet sheets may bypass it.
+  var submitted = false;
+  box.addEventListener("submit", function (event) {
+    if (submitted || !event.isTrusted || !event.target.matches('form.rc-checkout-form[data-testid="payment-form"]')) return;
+    submitted = true;
+    count("submit", "form");
+  }, { capture: true, passive: true });
   function drawn(frame) {
     if (!frame || frame.closest('[hidden], [aria-hidden="true"]')) return false;
     var rect = frame.getBoundingClientRect();
