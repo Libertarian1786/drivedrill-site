@@ -54,6 +54,8 @@
   .deal b { font-weight: 800; }
   #checkout { background: #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 8px 22px rgba(11,37,64,.07); min-height: 9rem; margin: 0 0 1rem; }
   /* the payment kit sizes itself to a box with a fixed height; here it must grow with its own content */
+  /* Once checkout draws its own loader, avoid a second loading block shifting the fields. */
+  #checkout:has(.rcb-ui-container) #pay-loading { display: none; }
   #checkout .rcb-ui-container { height: auto !important; max-height: none !important; overflow: visible !important; }
   #checkout #layout-query-container { height: auto !important; overflow: visible !important; container-type: inline-size !important; }
   .loading { text-align: center; color: #4A6480; margin: 0; padding: 3.6rem 1rem; }
@@ -320,6 +322,26 @@ fbq('track', 'PageView');
   </div>
 </div>
 
+<script id="jump-to-payment">
+(function () {
+  // The scroll shortcut must work even while the payment SDK is downloading.
+  var holder = document.getElementById("bar"), bar = document.getElementById("bar-pay");
+  var box = document.getElementById("checkout"), fallback = document.getElementById("fallback");
+  // The bottom bar brings the payment form into view. It shows only while the form is off screen.
+  bar.addEventListener("click", function () {
+    // Keep the weekly price and no-trial disclosure above the payment fields.
+    var target = document.querySelector("#step-plan .deal") || box;
+    try {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
+    } catch (e) { target.scrollIntoView(); }
+  });
+  try {
+    new IntersectionObserver(function (seen) { holder.hidden = seen[0].isIntersecting || box.hidden || !fallback.hidden; }, { threshold: 0.15 }).observe(box);
+  } catch (e) { holder.hidden = true; }
+})();
+</script>
+
 <!-- Observe only this checkout's readiness. No field values, iframe contents, wallet queries,
      buyer IDs, click IDs or ad events. One outcome per page; "visible" is a subset, not another checkout. -->
 <script id="wallet-labels">
@@ -524,19 +546,7 @@ fbq('track', 'PageView');
   var id = kept("dd_web_buyer");
   if (!id) { id = P.generateRevenueCatAnonymousAppUserId(); keep("dd_web_buyer", id); }
   var purchases = P.configure({ apiKey: KEY, appUserId: id });
-  var box = $("checkout"), bar = $("bar-pay"), pkg = null;
-  // The bottom bar brings the payment form into view. It shows only while the form is off screen.
-  bar.addEventListener("click", function () {
-    // Keep the weekly price and no-trial disclosure above the payment fields.
-    var target = document.querySelector("#step-plan .deal") || box;
-    try {
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      target.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
-    } catch (e) { target.scrollIntoView(); }
-  });
-  try {
-    new IntersectionObserver(function (seen) { $("bar").hidden = seen[0].isIntersecting || box.hidden; }, { threshold: 0.15 }).observe(box);
-  } catch (e) { $("bar").hidden = true; }
+  var box = $("checkout"), pkg = null;
   try { fetch(EVENTS.replace("/purchase", "/health")).catch(function () {}); } catch (e) {}   // wake the server while the buyer reads
 
   purchases.getOfferings().then(function (offerings) {
