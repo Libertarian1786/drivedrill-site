@@ -445,7 +445,14 @@ fbq('track', 'PageView');
   var purchases = P.configure({ apiKey: KEY, appUserId: id });
   var box = $("checkout"), bar = $("bar-pay"), pkg = null;
   // The bottom bar brings the payment form into view. It shows only while the form is off screen.
-  bar.addEventListener("click", function () { try { box.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { box.scrollIntoView(); } });
+  bar.addEventListener("click", function () {
+    // Keep the weekly price and no-trial disclosure above the payment fields.
+    var target = document.querySelector("#step-plan .deal") || box;
+    try {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
+    } catch (e) { target.scrollIntoView(); }
+  });
   try {
     new IntersectionObserver(function (seen) { $("bar").hidden = seen[0].isIntersecting || box.hidden; }, { threshold: 0.15 }).observe(box);
   } catch (e) { $("bar").hidden = true; }
