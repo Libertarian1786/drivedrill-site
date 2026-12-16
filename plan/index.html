@@ -141,9 +141,30 @@ fbq('track', 'PageView');
     <figure><video src="/plan/vid/app-ambulancia.mp4" poster="/plan/vid/app-ambulancia.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta con una escena de manejo animada en la que pasa una ambulancia."></video><figcaption>Escenas de manejo en 3D</figcaption></figure>
     <figure><video src="/plan/vid/app-senales.mp4" poster="/plan/vid/app-senales.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: preguntas de un simulacro sobre semáforos y señales de tránsito."></video><figcaption>Señales de tránsito</figcaption></figure>
     <figure><video src="/plan/vid/app-resultado.mp4" poster="/plan/vid/app-resultado.webp" width="480" height="1044" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: resultado de un simulacro, 96 por ciento, calificación aprobatoria."></video><figcaption>Simulacros como el examen real</figcaption></figure>
-    <figure><video src="/plan/vid/app-tren.mp4" poster="/plan/vid/app-tren.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta sobre un cruce de ferrocarril que se responde tocando la imagen."></video><figcaption>Toca la imagen y mira qué pasa</figcaption></figure>
-    <figure><video src="/plan/vid/app-leccion.mp4" poster="/plan/vid/app-leccion.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una lección aprobada y el progreso del día."></video><figcaption>Lecciones cortas</figcaption></figure>
+    <figure><video src="/plan/vid/app-tren.mp4" data-still="/plan/vid/app-tren.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta sobre un cruce de ferrocarril que se responde tocando la imagen."></video><figcaption>Toca la imagen y mira qué pasa</figcaption></figure>
+    <figure><video src="/plan/vid/app-leccion.mp4" data-still="/plan/vid/app-leccion.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una lección aprobada y el progreso del día."></video><figcaption>Lecciones cortas</figcaption></figure>
   </div>
+  <script>
+  (function () {
+    var strip = document.querySelector(".shots");
+    function posters() {
+      strip.querySelectorAll("video[data-still]").forEach(function (v) {
+        v.poster = v.getAttribute("data-still");
+        v.removeAttribute("data-still");
+      });
+    }
+    strip.addEventListener("scroll", posters, {once:true, passive:true});
+    // Keep the last two offscreen posters out of the initial download.
+    var limit = Date.now() + 18000;
+    var interval = setInterval(function () {
+      if (Date.now() >= limit || document.querySelector("#checkout [data-dd-card]") ||
+          !document.getElementById("fallback").hidden) {
+        clearInterval(interval);
+        posters();
+      }
+    }, 300);
+  })();
+  </script>
   <script id="demo-playback">
   (function () {
     document.addEventListener("DOMContentLoaded", function () {
@@ -163,6 +184,14 @@ fbq('track', 'PageView');
       }
       // On a slow load play the first demo immediately and let checkout load before the rest.
       var slow = window.performance && performance.now && performance.now() >= 1600;
+      if (slow && vids.length) {
+        var first = vids[0], original = first.src;
+        first.addEventListener("error", function () {
+          first.src = original;
+          if (first.getBoundingClientRect().bottom > 0) go(first);
+        }, { once: true });
+        first.src = "/plan/vid/app-ambulancia-mobile.mp4";
+      }
       var io = new IntersectionObserver(function (list) {
         list.forEach(function (e) {
           if (e.isIntersecting && e.intersectionRatio >= 0.5) go(e.target);
