@@ -144,18 +144,45 @@ fbq('track', 'PageView');
     <figure><video src="/plan/vid/app-tren.mp4" poster="/plan/vid/app-tren.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una pregunta sobre un cruce de ferrocarril que se responde tocando la imagen."></video><figcaption>Toca la imagen y mira qué pasa</figcaption></figure>
     <figure><video src="/plan/vid/app-leccion.mp4" poster="/plan/vid/app-leccion.webp" width="392" height="852" muted loop playsinline preload="none" disableremoteplayback aria-label="Video de la app DriveDrill: una lección aprobada y el progreso del día."></video><figcaption>Lecciones cortas</figcaption></figure>
   </div>
-  <script>
+  <script id="demo-playback">
   (function () {
-    // Start the checkout SDK before autoplay competes for mobile bandwidth.
     document.addEventListener("DOMContentLoaded", function () {
-    var vids = document.querySelectorAll(".shots video");
-    function go(v) { try { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
-    try { if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch (e) {}
-    if (!("IntersectionObserver" in window)) { for (var i = 0; i < 2 && i < vids.length; i++) go(vids[i]); return; }
-    var io = new IntersectionObserver(function (list) {
-      list.forEach(function (e) { if (e.isIntersecting) go(e.target); else e.target.pause(); });
-    }, { threshold: 0.5 });
-    for (var j = 0; j < vids.length; j++) io.observe(vids[j]);
+      try { if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; } catch (e) {}
+      var vids = document.querySelectorAll(".shots video");
+      var started = false, timer;
+      function go(v) {
+        try {
+          v.muted = true;
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        } catch (e) {}
+      }
+      if (!("IntersectionObserver" in window)) {
+        for (var i = 0; i < 2 && i < vids.length; i++) go(vids[i]);
+        return;
+      }
+      // On a slow load play the first demo immediately and let checkout load before the rest.
+      var slow = window.performance && performance.now && performance.now() >= 1600;
+      var io = new IntersectionObserver(function (list) {
+        list.forEach(function (e) {
+          if (e.isIntersecting && e.intersectionRatio >= 0.5) go(e.target);
+          else e.target.pause();
+        });
+      }, { threshold: 0.5 });
+      function start() {
+        if (started) return;
+        started = true;
+        clearInterval(timer);
+        for (var j = 1; j < vids.length; j++) io.observe(vids[j]);
+      }
+      if (vids.length) io.observe(vids[0]);
+      if (!slow) return start();
+      document.querySelector(".shots").addEventListener("scroll", start, { passive: true, once: true });
+      var until = performance.now() + 12000;
+      timer = setInterval(function () {
+        if (performance.now() >= until || document.querySelector("#checkout [data-dd-card]") ||
+            !document.getElementById("fallback").hidden) start();
+      }, 150);
     }, { once: true });
   })();
   </script>
