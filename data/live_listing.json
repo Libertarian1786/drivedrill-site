@@ -30,7 +30,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30660,
+    "ratings": 30659,
     "stars": 4.5,
     "us": false
    },
@@ -40,7 +40,7 @@
     "name": "DMV Permit & Driving Test Prep",
     "subtitle": "Car, CDL & Moto by DriverStart",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8391,
+    "ratings": 8390,
     "stars": 5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV Practice Test · 2027",
     "subtitle": "DMV Practice Test · 2027",
     "icon": "/img/live/1634978578.png",
-    "ratings": 92,
+    "ratings": 91,
     "stars": 4.5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV 2027 Permit Practice Test",
     "subtitle": "Driving School for 50 States",
     "icon": "/img/live/1570205914.png",
-    "ratings": 4174,
+    "ratings": 4175,
     "stars": 4.5,
     "us": false
    },
@@ -127,7 +127,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30660,
+    "ratings": 30659,
     "stars": 4.5,
     "us": false
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6788,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-17T16:35:04+00:00",
- "checkedEpoch": 1797525304
+ "checkedAt": "2026-12-17T17:50:03+00:00",
+ "checkedEpoch": 1797529803
 }
