@@ -107,6 +107,10 @@ def render_en(all_states: list[dict]) -> str:
         <li><span class="n">3</span><h3>That is all</h3><p>Patrons and students open the link and start a test.</p></li>
       </ol>
       <div class="prose">
+        <h3>Printable partner activity in Spanish</h3>
+        <p>One student reads a question. The other explains their answer. They switch roles after each question. Each worksheet has space for five answers and a QR code that opens the practice questions in a browser.</p>
+        <p><a href="/es/bibliotecas/Practica-en-parejas.pdf" hreflang="es">All-state worksheet in Spanish (PDF, 1 page)</a></p>
+        <p><a href="/es/bibliotecas/Practica-por-estado.pdf" hreflang="es">Spanish worksheets by state and DC (PDF, 51 pages)</a>. Print just the page for your state.</p>
         <h3>Wording you can copy</h3>
         <p>Free permit practice tests for every state, in English and Spanish, from DriveDrill: https://drivedrill.app/practice/</p>
         <p lang="es">Exámenes de práctica gratis para el permiso de conducir de cada estado, en español y en inglés, de DriveDrill: https://drivedrill.app/es/</p>
@@ -206,6 +210,10 @@ def render_es(all_states: list[dict]) -> str:
         <li><span class="n">3</span><h3>Eso es todo</h3><p>Los usuarios y estudiantes abren el enlace y empiezan un examen.</p></li>
       </ol>
       <div class="prose">
+        <h3>Práctica en parejas para imprimir</h3>
+        <p>Una persona lee la pregunta y la otra explica su respuesta. Cambien de papel en cada turno. La hoja incluye espacio para cinco respuestas y un código QR para abrir la práctica en el navegador.</p>
+        <p><a href="/es/bibliotecas/Practica-en-parejas.pdf">Hoja para cualquier estado (PDF, 1 página)</a></p>
+        <p><a href="/es/bibliotecas/Practica-por-estado.pdf">Hojas por estado y DC (PDF, 51 páginas)</a>. Imprima solo la página de su estado.</p>
         <h3>Texto que puede copiar</h3>
         <p>Exámenes de práctica gratis para el permiso de conducir de cada estado, en español y en inglés, de DriveDrill: https://drivedrill.app/es/</p>
         <p lang="en">Free permit practice tests for every state, in English and Spanish, from DriveDrill: https://drivedrill.app/practice/</p>
