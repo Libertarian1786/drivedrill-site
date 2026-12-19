@@ -1,0 +1,89 @@
+{
+  "slug_en": "alabama-learners-permit-age-fee-documents-stage-1",
+  "slug_es": "alabama-permiso-aprendizaje-edad-tarifa-documentos",
+  "states": ["AL"],
+  "added": "2026-12-19",
+  "checked": "2026-12-19",
+  "main_phrase": "alabama learners permit",
+  "search_phrases": ["alabama learners permit", "learner's permit", "written test", "permit test"],
+  "en": {
+    "title": "Alabama Learners Permit: Age, Fees and Documents",
+    "description": "What Alabama asks for a Stage I learner's license: age 15, a written test, the exam fee, documents, 50 hours of practice and the rules for driving.",
+    "h1": "Alabama Learners Permit: What You Need for the Stage I Learner's License",
+    "intro": "To get an Alabama learners permit (the Stage I learner's license) you must be 15 or older and pass the written exam, which is based on the Alabama Driver Manual. This guide lists the fees, documents and driving rules, and our practice questions can help you study.",
+    "sections": [
+      {
+        "h2": "Age and the written exam",
+        "body": "<p>The Alabama Law Enforcement Agency (ALEA) runs a graduated driver license program. Stage I is the learner's license. ALEA says you must be age 15 or older, and you must complete the written examination and receive a passing grade.</p><p>ALEA says the exam is based on information in the Alabama Driver Manual, which you can download from its website. The pages we read do not say how many questions the test has or what score passes, so we do not give a number here. Ask ALEA or check the manual before you go.</p><p>To study, read the manual and try our <a href=\"/practice/alabama/\">Alabama learners permit</a> practice questions. It is an independent study tool. DriveDrill is not affiliated with ALEA, and its questions are not the real test questions.</p>"
+      },
+      {
+        "h2": "Fees",
+        "body": "<p>ALEA lists two charges for a learner license: a $5 exam fee and $36.25 to buy the license. ALEA does not accept checks. It takes cash or money orders. The page also says fees may be slightly higher in counties where local law permits. Fees change, so check the ALEA fee page before you go.</p>"
+      },
+      {
+        "h2": "Documents to bring",
+        "body": "<p>For a learner license at age 15, ALEA lists:</p><ul><li>A certified U.S. birth certificate from the Bureau of Vital Statistics. Photocopies are not accepted.</li><li>Your Social Security card.</li><li>Acceptable proof of school enrollment or graduation.</li><li>Two proofs of principal residence.</li></ul><p>For a driver or learner license at age 16 or older, ALEA asks for either two forms of identification (at least one with a photo, and one from its primary list) plus the Social Security card, or three non-photo forms (one from the primary list) plus the Social Security card. You also need proof of school enrollment or graduation if you are under 19 and applying for the first time, and two proofs of principal residence.</p><p>ALEA's primary list includes a certified U.S. birth certificate, an unexpired U.S. passport, a certificate of naturalization or citizenship, and a Permanent Resident Card. Proof of residence can include a voter registration card, a current lease or a utility bill less than 90 days old. See the ALEA document page for the full lists.</p>"
+      },
+      {
+        "h2": "Practice hours and driving rules",
+        "body": "<p>Before licensing, ALEA says teens need one of two things: a verification form signed by a parent, grandparent, legal guardian or certified driving instructor showing at least 50 hours of behind-the-wheel practice, or a completion form for a driver education course approved by the State Department of Education.</p><p>With a Stage I learner's license you may drive only with a parent, legal guardian or licensed driver age 21 or older in the front seat beside you. A licensed or certified driving instructor in the front seat also counts. ALEA's driver license information page says the learner's license is valid for four years.</p>"
+      },
+      {
+        "h2": "What comes next: Stage II",
+        "body": "<p>Stage II is the restricted license. You must be 16 or older. If you are under 18, you must have held Stage I for at least 6 months. A parent, grandparent or guardian must give permission, and you must pass a road skills exam.</p><p>Stage II limits include no driving from midnight to 6 a.m. (with exceptions such as being with a parent or guardian, going to or from an event sponsored by a school or religious organization, going to or from your place of employment, or a medical, fire or law-enforcement emergency), no more than one passenger other than parents, guardians or family members, and no handheld communication devices. ALEA says a violation extends the restricted period by six months or until age 18.</p><p>When you are ready for your written exam, take another round of <a href=\"/practice/alabama/\">Alabama learners permit</a> practice questions to check what you still need to review.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "How old do you have to be to get an Alabama learner's license?", "a": "ALEA says Stage I requires you to be age 15 or older."},
+      {"q": "How much does the Alabama learner's license cost?", "a": "ALEA lists a $5 exam fee and $36.25 for the license. No checks are accepted. Check the ALEA fee page before you go, because fees change."},
+      {"q": "How many questions are on the Alabama written test?", "a": "The ALEA pages we read do not give a number of questions or a passing score. They say the exam is based on the Alabama Driver Manual."},
+      {"q": "Who can ride with me while I drive?", "a": "A parent, legal guardian or licensed driver age 21 or older in the front seat. A licensed or certified driving instructor also counts."},
+      {"q": "How long before I can get the restricted license?", "a": "If you are under 18, you must hold Stage I for at least 6 months and be 16 or older."}
+    ],
+    "sources": [
+      {"name": "ALEA: Graduated Driver License", "url": "https://www.alea.gov/dps/driver-license/license-and-id-cards/graduated-driver-license"},
+      {"name": "ALEA: Document Requirements and Fees", "url": "https://www.alea.gov/dps/document-requirements-and-fees"},
+      {"name": "ALEA: Driver License Information", "url": "https://www.alea.gov/dps/driver-license/driver-license-information"}
+    ]
+  },
+  "es": {
+    "title": "Licencia de aprendizaje de Alabama: edad, tarifa, papeles",
+    "description": "Qué pide Alabama para la licencia de aprendizaje Etapa I: 15 años, examen escrito, tarifas, documentos, 50 horas de práctica y reglas para manejar.",
+    "h1": "Examen de permiso de Alabama y qué necesitas para la licencia de aprendizaje",
+    "intro": "Para sacar el permiso de aprendizaje de Alabama (la licencia de aprendizaje Etapa I) debes tener 15 años o más y aprobar el examen escrito, que se basa en el manual del conductor de Alabama. Esta guía explica las tarifas, los documentos y las reglas para manejar, y nuestro examen de práctica del permiso de Alabama te ayuda a estudiar.",
+    "sections": [
+      {
+        "h2": "Edad y examen escrito",
+        "body": "<p>La Agencia de Cumplimiento de la Ley de Alabama (ALEA) maneja un programa de licencia de conducir graduada. La Etapa I es la licencia de aprendizaje. ALEA dice que debes tener 15 años o más y completar el examen escrito con una calificación aprobatoria.</p><p>ALEA dice que el examen se basa en el manual del conductor de Alabama, que puedes descargar de su sitio web. Las páginas que leímos no dicen cuántas preguntas tiene el examen ni qué puntaje se necesita, así que no damos un número. Pregunta a ALEA o revisa el manual antes de ir.</p><p>Para estudiar, lee el manual y prueba nuestro <a href=\"/es/alabama/\">examen de práctica del permiso de Alabama</a>. Es una herramienta de estudio independiente. DriveDrill no está afiliada a ALEA y sus preguntas no son las del examen real.</p>"
+      },
+      {
+        "h2": "Tarifas",
+        "body": "<p>ALEA indica dos cobros para la licencia de aprendizaje: $5 por el examen y $36.25 por la licencia. ALEA no acepta cheques. Acepta efectivo o giros postales. La página también dice que las tarifas pueden ser un poco más altas en condados donde la ley local lo permite. Las tarifas cambian, así que revisa la página de tarifas de ALEA antes de ir.</p>"
+      },
+      {
+        "h2": "Documentos que debes llevar",
+        "body": "<p>Para la licencia de aprendizaje a los 15 años, ALEA pide:</p><ul><li>Un acta de nacimiento certificada de Estados Unidos, emitida por la Oficina de Estadísticas Vitales. No se aceptan fotocopias.</li><li>Tu tarjeta del Seguro Social.</li><li>Prueba aceptable de inscripción escolar o de graduación.</li><li>Dos pruebas de domicilio principal.</li></ul><p>Para una licencia de conducir o de aprendizaje a los 16 años o más, ALEA pide dos formas de identificación (al menos una con foto y una de su lista principal) más la tarjeta del Seguro Social, o tres formas sin foto (una de la lista principal) más la tarjeta del Seguro Social. También necesitas prueba de inscripción escolar o graduación si tienes menos de 19 años y es tu primera solicitud, y dos pruebas de domicilio principal.</p><p>La lista principal de ALEA incluye un acta de nacimiento certificada de Estados Unidos, un pasaporte estadounidense vigente, un certificado de naturalización o ciudadanía y una tarjeta de residente permanente. La prueba de domicilio puede ser una tarjeta de registro de votante, un contrato de arrendamiento vigente o una factura de servicios de menos de 90 días. Mira la página de documentos de ALEA para ver las listas completas.</p>"
+      },
+      {
+        "h2": "Horas de práctica y reglas para manejar",
+        "body": "<p>Antes de la licencia, ALEA dice que los jóvenes necesitan una de dos cosas: un formulario de verificación firmado por un padre, abuelo, tutor legal o instructor de manejo certificado que muestre al menos 50 horas de práctica al volante, o un formulario de finalización de un curso de educación vial aprobado por el Departamento de Educación del Estado.</p><p>Con la licencia de aprendizaje de la Etapa I solo puedes manejar con un padre, tutor legal o conductor con licencia de 21 años o más sentado en el asiento delantero a tu lado. Un instructor de manejo con licencia o certificado en el asiento delantero también cuenta. La página de información de licencias de ALEA dice que la licencia de aprendizaje es válida por cuatro años.</p>"
+      },
+      {
+        "h2": "Lo que sigue: la Etapa II",
+        "body": "<p>La Etapa II es la licencia restringida. Debes tener 16 años o más. Si tienes menos de 18, debes haber tenido la Etapa I al menos 6 meses. Un padre, abuelo o tutor debe dar su permiso, y debes pasar un examen de habilidades de manejo.</p><p>Los límites de la Etapa II incluyen no manejar de medianoche a las 6 a. m. (con excepciones, como ir con un padre o tutor, ir o volver de un evento patrocinado por la escuela o por una organización religiosa, ir o volver del lugar de trabajo, o una emergencia médica, de incendio o de las fuerzas del orden), no llevar más de un pasajero que no sea padre, tutor o familiar, y no usar aparatos de comunicación de mano. ALEA dice que una infracción extiende el periodo restringido seis meses o hasta los 18 años.</p><p>Cuando estés por presentar tu examen escrito, haz otro <a href=\"/es/alabama/\">examen de práctica del permiso de Alabama</a> para ver qué te falta repasar.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Qué edad necesitas para la licencia de aprendizaje de Alabama?", "a": "ALEA dice que la Etapa I requiere tener 15 años o más."},
+      {"q": "¿Cuánto cuesta la licencia de aprendizaje de Alabama?", "a": "ALEA indica $5 por el examen y $36.25 por la licencia. No se aceptan cheques. Revisa la página de tarifas de ALEA antes de ir, porque las tarifas cambian."},
+      {"q": "¿Cuántas preguntas tiene el examen escrito de Alabama?", "a": "Las páginas de ALEA que leímos no dan un número de preguntas ni un puntaje para aprobar. Dicen que el examen se basa en el manual del conductor de Alabama."},
+      {"q": "¿Quién puede ir conmigo mientras manejo?", "a": "Un padre, tutor legal o conductor con licencia de 21 años o más en el asiento delantero. Un instructor de manejo con licencia o certificado también cuenta."},
+      {"q": "¿Cuánto debo esperar para la licencia restringida?", "a": "Si tienes menos de 18 años, debes tener la Etapa I al menos 6 meses y tener 16 años o más."}
+    ],
+    "sources": [
+      {"name": "ALEA: licencia de conducir graduada (en inglés)", "url": "https://www.alea.gov/dps/driver-license/license-and-id-cards/graduated-driver-license"},
+      {"name": "ALEA: requisitos de documentos y tarifas (en inglés)", "url": "https://www.alea.gov/dps/document-requirements-and-fees"},
+      {"name": "ALEA: información de licencias de conducir (en inglés)", "url": "https://www.alea.gov/dps/driver-license/driver-license-information"}
+    ]
+  }
+}
