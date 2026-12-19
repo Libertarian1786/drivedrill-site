@@ -20,7 +20,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6790,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -50,7 +50,7 @@
     "name": "DMV Practice Test 2027: Prep",
     "subtitle": "Permit Test & CDL Prep 2027",
     "icon": "/img/live/6764521094.png",
-    "ratings": 134,
+    "ratings": 135,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV Permit & Driving Test Prep",
     "subtitle": "Car, CDL & Moto by DriverStart",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8394,
+    "ratings": 8396,
     "stars": 5,
     "us": false
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6790,
+    "ratings": 6789,
     "stars": 5,
     "us": false
    },
@@ -157,8 +157,8 @@
     "name": "PermitGo: DMV Test Prep",
     "subtitle": "DMV Prep Test 2026",
     "icon": "/img/live/6803260851.png",
-    "ratings": 2,
-    "stars": 3,
+    "ratings": 3,
+    "stars": 2.5,
     "us": false
    },
    {
@@ -167,7 +167,7 @@
     "name": "DMV Permit: Practice Test 2026",
     "subtitle": "Driver's License & CDL Prep",
     "icon": "/img/live/6817308515.png",
-    "ratings": 15,
+    "ratings": 16,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-19T10:50:03+00:00",
- "checkedEpoch": 1797677403
+ "checkedAt": "2026-12-19T12:05:02+00:00",
+ "checkedEpoch": 1797681902
 }
