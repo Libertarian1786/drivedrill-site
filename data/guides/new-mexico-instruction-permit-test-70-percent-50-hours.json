@@ -1,0 +1,61 @@
+{
+"slug_en": "new-mexico-instruction-permit-test-70-percent-50-hours",
+"slug_es": "permiso-aprendizaje-nuevo-mexico-examen-70-por-ciento",
+"states": ["NM"],
+"added": "2026-12-20",
+"checked": "2026-12-20",
+"main_phrase": "New Mexico permit practice test",
+"search_phrases": ["New Mexico permit practice test", "instruction permit", "knowledge exam", "examen de manejo de Nuevo México", "examen teórico", "permiso de aprendizaje"],
+"en": {
+"title": "New Mexico Permit Practice Test: 70% to Pass, Spanish Too",
+"description": "New Mexico permit practice test facts: 70% to pass, offered in Spanish, age 15 with driver education, 50 practice hours, six months and retake limits.",
+"h1": "New Mexico permit practice test: passing score, age and permit rules",
+"intro": "A New Mexico permit practice test helps you prepare for the written test for the instruction permit, which needs 70 percent or better to pass. The MVD gives knowledge exams in English, Spanish and several other languages.",
+"sections": [
+{"h2": "Passing score and languages", "body": "<p>Try our <a href=\"/practice/new-mexico/\">New Mexico permit practice test</a> to find weak topics. Our questions are for study. They are not the questions on the state test, and DriveDrill is not affiliated with the New Mexico Motor Vehicle Division (MVD).</p><p>The MVD <a href=\"https://www.mvd.newmexico.gov/chapter-11-road-and-written-test-requirements/\">written test requirements</a> page says all class D and M written test scores must be 70 percent or better to pass. It also says the exams are available in English, Spanish, Tagalog, Italian, German, French, Vietnamese and Chinese.</p><p>The MVD pages used for this guide do not state the number of questions, so this guide does not give one.</p>"},
+{"h2": "Age and driver education", "body": "<p>The MVD <a href=\"https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/\">learner's permit page</a> says a teen must be at least 15 years old to get the permit. The MVD <a href=\"https://www.mvd.newmexico.gov/chapter-3-instructional-permit/\">instruction permit chapter</a> says the person must be enrolled in, attending or have completed a driver education course approved by the Traffic Safety Bureau.</p><p>The same chapter lists what you need to show:</p><ul><li>Proof of identification number, identity and New Mexico residency</li><li>Proof that you are enrolled in or have completed an approved driver education program</li><li>Proof of financial responsibility</li><li>A vision test</li><li>The written test, or a certificate of completion from an MVD-contracted driver education school</li></ul><p>The permit page lists the exact documents for each type of license. Check it before you go.</p>"},
+{"h2": "Fee", "body": "<p>The learner's permit page lists the instructional permit at $10.00. Check the current amount before you go, because fees change. Some MVD pages carry older dates.</p>"},
+{"h2": "Practice hours and holding time", "body": "<p>The chapter says to move on you must:</p><ul><li>Hold the instructional permit for at least six months.</li><li>Complete 50 hours of supervised driving practice, including at least 10 hours at night.</li><li>Drive with an adult who is 21 or older and has been licensed for at least 3 years.</li></ul><p>The learner's permit page adds that the six-month minimum is extended by 30 days for each traffic violation you commit while you hold the permit. The chapter says permits are issued for a four-year period.</p>"},
+{"h2": "If you fail", "body": "<p>An MVD notice from 2016 about <a href=\"https://www.mvd.newmexico.gov/knowledge-written-examination-changes/\">knowledge exam changes</a> says non-commercial tests can be taken twice per week, and scores are valid for five years. It also says that after a third failure, the applicant may not test again for 6 months from the date of the first exam. That page is old, so ask the MVD whether the rule still applies.</p><p>While you wait, retake the <a href=\"/practice/new-mexico/\">New Mexico permit practice test</a> and look up each miss in the driver manual.</p>"}
+],
+"faq": [
+{"q": "What score passes the New Mexico written test?", "a": "The MVD says class D and M written test scores must be 70 percent or better to pass."},
+{"q": "Is the New Mexico written test in Spanish?", "a": "Yes. The MVD says the exams are available in English, Spanish, Tagalog, Italian, German, French, Vietnamese and Chinese."},
+{"q": "How old do I have to be for the permit?", "a": "At least 15, and you must be in or have finished an approved driver education course."},
+{"q": "How many practice hours are needed?", "a": "The MVD says 50 hours of supervised driving, including at least 10 at night, with an adult who is 21 or older and licensed for at least 3 years."},
+{"q": "How long do I hold the permit?", "a": "At least six months. The MVD says that is extended by 30 days for each traffic violation while you hold it."}
+],
+"sources": [
+{"name": "New Mexico MVD: apply for a learner's permit", "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/"},
+{"name": "New Mexico MVD: instruction permit procedures", "url": "https://www.mvd.newmexico.gov/chapter-3-instructional-permit/"},
+{"name": "New Mexico MVD: road and written test requirements", "url": "https://www.mvd.newmexico.gov/chapter-11-road-and-written-test-requirements/"},
+{"name": "New Mexico MVD: knowledge exam changes", "url": "https://www.mvd.newmexico.gov/knowledge-written-examination-changes/"}
+]
+},
+"es": {
+"title": "Examen de manejo de Nuevo México: 70 % para aprobar",
+"description": "Examen de manejo de Nuevo México: 70 % para aprobar, disponible en español, edad de 15 años, 50 horas de práctica, seis meses y repeticiones.",
+"h1": "Examen de manejo de Nuevo México: puntaje, edad y reglas del permiso",
+"intro": "La parte escrita del examen de manejo de Nuevo México para el permiso de aprendizaje requiere 70 por ciento o más para aprobar. La MVD ofrece los exámenes teóricos en español, inglés y otros idiomas.",
+"sections": [
+{"h2": "Puntaje y idiomas", "body": "<p>Para encontrar tus puntos débiles, practica con el <a href=\"/es/new-mexico/\">examen de manejo de Nuevo México</a>. Nuestras preguntas son para estudiar. No son las del examen del estado, y DriveDrill no está afiliado a la División de Vehículos Motorizados de Nuevo México (MVD).</p><p>La página de <a href=\"https://www.mvd.newmexico.gov/chapter-11-road-and-written-test-requirements/\">requisitos de exámenes escritos y prácticos</a> (en inglés) dice que las calificaciones de los exámenes escritos de clase D y M deben ser de 70 por ciento o más para aprobar. También dice que las pruebas están disponibles en inglés, español, tagalo, italiano, alemán, francés, vietnamita y chino.</p><p>Las páginas de la MVD usadas para esta guía no indican el número de preguntas, así que no lo damos.</p>"},
+{"h2": "Edad y educación vial", "body": "<p>La <a href=\"https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/\">página del permiso de aprendizaje</a> de la MVD (en inglés) dice que un adolescente debe tener al menos 15 años para recibir el permiso de instrucción. El <a href=\"https://www.mvd.newmexico.gov/chapter-3-instructional-permit/\">capítulo del permiso de instrucción</a> dice que la persona debe estar inscrita, asistiendo o haber terminado un curso de educación vial aprobado por la Oficina de Seguridad Vial.</p><p>El mismo capítulo enumera lo que debes mostrar:</p><ul><li>Prueba de tu número de identificación, tu identidad y tu residencia en Nuevo México</li><li>Prueba de que estás inscrito o terminaste un programa de educación vial aprobado</li><li>Prueba de responsabilidad financiera</li><li>Examen de la vista</li><li>El examen escrito, o un certificado de finalización de una escuela de educación vial contratada por la MVD</li></ul><p>La página del permiso indica los documentos exactos para cada tipo de licencia. Revísala antes de ir.</p>"},
+{"h2": "Costo", "body": "<p>La página del permiso indica $10.00 para el permiso de instrucción. Confirma la cantidad antes de ir, porque los costos cambian. Algunas páginas de la MVD tienen fechas antiguas.</p>"},
+{"h2": "Horas de práctica y tiempo con el permiso", "body": "<p>El capítulo del permiso de instrucción dice que, para avanzar, debes:</p><ul><li>Tener el permiso de instrucción al menos seis meses.</li><li>Completar 50 horas de práctica de manejo supervisada, con al menos 10 horas de noche.</li><li>Manejar con un adulto de 21 años o más que tenga licencia desde hace al menos 3 años.</li></ul><p>La página del permiso añade que los seis meses mínimos se extienden 30 días por cada infracción de tránsito que cometas mientras tienes el permiso. El capítulo dice que los permisos se emiten por un período de cuatro años.</p>"},
+{"h2": "Si repruebas", "body": "<p>Un aviso de la MVD de 2016 sobre <a href=\"https://www.mvd.newmexico.gov/knowledge-written-examination-changes/\">cambios en los exámenes escritos</a> dice que las pruebas no comerciales se pueden presentar dos veces por semana y que las calificaciones valen cinco años. También dice que, después de reprobar por tercera vez, el solicitante no puede volver a presentarlo hasta 6 meses después de la fecha del primer examen. Esa página es antigua, así que pregunta a la MVD si la regla sigue vigente.</p><p>Mientras esperas, repite el <a href=\"/es/new-mexico/\">examen de manejo de Nuevo México</a> de práctica y busca cada falla en el manual del conductor.</p>"}
+],
+"faq": [
+{"q": "¿Qué puntaje aprueba el examen escrito de Nuevo México?", "a": "La MVD dice que las calificaciones de los exámenes escritos de clase D y M deben ser de 70 por ciento o más."},
+{"q": "¿El examen teórico de Nuevo México está en español?", "a": "Sí. La MVD dice que las pruebas escritas están disponibles en inglés, español, tagalo, italiano, alemán, francés, vietnamita y chino."},
+{"q": "¿Qué edad necesito para el permiso de instrucción?", "a": "Al menos 15 años, y debes estar inscrito o haber terminado un curso de educación vial aprobado."},
+{"q": "¿Cuántas horas de práctica se necesitan?", "a": "La MVD dice 50 horas de manejo supervisado, con al menos 10 de noche, con un adulto de 21 años o más con licencia desde hace al menos 3 años."},
+{"q": "¿Cuánto tiempo debo tener el permiso?", "a": "Al menos seis meses. La MVD dice que se extiende 30 días por cada infracción de tránsito mientras lo tienes."}
+],
+"sources": [
+{"name": "MVD de Nuevo México: solicitar un permiso de aprendizaje (en inglés)", "url": "https://www.mvd.newmexico.gov/nm-drivers-licenses-ids/drivers-license/apply-for-a-learners-permit/"},
+{"name": "MVD de Nuevo México: procedimientos del permiso de instrucción (en inglés)", "url": "https://www.mvd.newmexico.gov/chapter-3-instructional-permit/"},
+{"name": "MVD de Nuevo México: requisitos de exámenes escritos y prácticos (en inglés)", "url": "https://www.mvd.newmexico.gov/chapter-11-road-and-written-test-requirements/"},
+{"name": "MVD de Nuevo México: cambios en los exámenes escritos (en inglés)", "url": "https://www.mvd.newmexico.gov/knowledge-written-examination-changes/"}
+]
+}
+}

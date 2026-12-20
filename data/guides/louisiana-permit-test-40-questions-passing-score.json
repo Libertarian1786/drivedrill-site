@@ -1,0 +1,61 @@
+{
+"slug_en": "louisiana-permit-test-40-questions-passing-score",
+"slug_es": "examen-teorico-louisiana-40-preguntas-puntaje",
+"states": ["LA"],
+"added": "2026-12-20",
+"checked": "2026-12-20",
+"main_phrase": "Louisiana permit practice test",
+"search_phrases": ["Louisiana permit practice test", "learner's permit", "knowledge test", "examen de manejo de Louisiana", "examen teórico", "permiso de aprendizaje"],
+"en": {
+"title": "Louisiana Permit Practice Test: 40 Questions, 80% to Pass",
+"description": "Louisiana permit practice test facts: 40 questions, 80% to pass, age 15 for a learner's permit, documents to bring, the 180-day hold and the TIP.",
+"h1": "Louisiana permit practice test: 40 questions and what score passes",
+"intro": "A Louisiana permit practice test helps you prepare for the learner's permit test, which has 40 questions. You need a score of at least 80 percent to pass.",
+"sections": [
+{"h2": "The test: 40 questions, 80 percent", "body": "<p>Try our <a href=\"/practice/louisiana/\">Louisiana permit practice test</a> to find the topics you miss. Our questions are for study. They are not the questions on the state test, and DriveDrill is not affiliated with the Louisiana Office of Motor Vehicles (OMV).</p><p>The OMV <a href=\"https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/\">permits page</a> says to get the permit you must pass a 40-question test with a minimum score of 80 percent. That is 32 correct answers out of 40. The OMV <a href=\"https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/new-licenses/\">new licenses page</a> also says 80 percent is the minimum passing score for the test.</p><p>Both pages say the written and road skills tests are given by the driver education provider. Ask your driving school where and when it gives the test.</p>"},
+{"h2": "Start with the Temporary Instructional Permit", "body": "<p>In Louisiana, the first step is a Temporary Instructional Permit, called a TIP. The OMV pages say it may be issued to anyone at least 14 years old. They say you need a TIP before the written test, before on-road instruction and before the road skills test.</p><p>The pages say a TIP lets a driver education student drive only with a driver education instructor. The permits page says there is no extra cost to change a TIP into a permit or a full license.</p>"},
+{"h2": "Age and how long you hold the permit", "body": "<p>The new licenses page says you must be at least 15 before the permit can be issued. Applicants age 15 and 16 must go through the graduated licensing program and start with a permit.</p><p>The pages also give hold times:</p><ul><li>Age 15: hold the permit at least 180 days and until age 16.</li><li>Age 16: hold the permit at least 180 days or until age 17.</li><li>Age 17: you may get a permit or a full license. A full license needs vision, written and road skills tests.</li></ul><p>The new licenses page says the permit must be held at least 180 days unless you are 17 or older. With a permit, you may drive with a licensed parent, guardian or adult who is at least 21, or a licensed sibling who is at least 18. The OMV also has a graduated driver license program PDF on the permits page. Read it for the full driving rules.</p>"},
+{"h2": "What to bring", "body": "<p>The OMV says photocopies are not accepted. The permits page lists these documents.</p><h3>Applicants under 18</h3><ul><li>A certified birth certificate</li><li>Verification of your Social Security number</li><li>Proof of address</li><li>A custodial parent or legal guardian present to sign</li></ul><h3>Adults</h3><ul><li>One primary document, such as a certified birth certificate, Louisiana ID card, current passport or current military ID</li><li>Social Security number verification</li><li>One more form of identification, such as a photo work ID, high school diploma or insurance card</li><li>Proof of address</li></ul><p>You also take a vision test. The two OMV pages word the rule slightly differently, so ask your office about the 20/40 standard.</p>"},
+{"h2": "Fee", "body": "<p>The permits page shows a $32.25 basic license fee, plus a service fee at some field offices. The permits page says up to $6.00 and the new licenses page says up to $8.00. Check the amount with the OMV before you go, because fees change.</p>"},
+{"h2": "Spanish", "body": "<p>The OMV pages do not list a Spanish knowledge test. The new licenses page says an applicant who does not have a good understanding of written English may bring a translator to help with the test, except for a CDL. Ask your driver education provider how it handles this. Before your test, take the <a href=\"/practice/louisiana/\">Louisiana permit practice test</a> again and check each miss in the OMV <a href=\"https://expresslane.la.gov/omv/resources/driver-manuals/\">driver manuals</a>.</p>"}
+],
+"faq": [
+{"q": "How many questions are on the Louisiana permit test?", "a": "The OMV permits page says the permit test has 40 questions."},
+{"q": "What score do I need to pass?", "a": "At least 80 percent, which is 32 correct answers out of 40."},
+{"q": "How old do I have to be for a permit in Louisiana?", "a": "At least 15. A Temporary Instructional Permit can be issued from age 14."},
+{"q": "How long do I have to hold the permit?", "a": "For ages 15 and 16, at least 180 days, plus an age limit: age 15 holds it until 16, and age 16 until 17. The new licenses page says 180 days unless you are 17 or older."},
+{"q": "Does Louisiana have the permit test in Spanish?", "a": "The OMV pages do not list one. They say an applicant who does not understand written English well may bring a translator, except for a CDL."}
+],
+"sources": [
+{"name": "Louisiana OMV: permits", "url": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/"},
+{"name": "Louisiana OMV: new licenses", "url": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/new-licenses/"},
+{"name": "Louisiana OMV: driver manuals", "url": "https://expresslane.la.gov/omv/resources/driver-manuals/"}
+]
+},
+"es": {
+"title": "Examen de manejo de Louisiana: 40 preguntas y 80 %",
+"description": "Examen de manejo de Louisiana: 40 preguntas, 80 % para aprobar, edad mínima de 15 años, documentos que llevar, los 180 días y el permiso TIP.",
+"h1": "Examen de manejo de Louisiana: 40 preguntas y puntaje para aprobar",
+"intro": "La parte escrita del examen de manejo de Louisiana para el permiso de aprendizaje tiene 40 preguntas. Necesitas al menos 80 por ciento para aprobar.",
+"sections": [
+{"h2": "El examen: 40 preguntas, 80 por ciento", "body": "<p>Para ver qué temas fallas, practica con el <a href=\"/es/louisiana/\">examen de manejo de Louisiana</a>. Nuestras preguntas son para estudiar. No son las del examen del estado, y DriveDrill no está afiliado a la Oficina de Vehículos Motorizados de Louisiana (OMV).</p><p>La <a href=\"https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/\">página de permisos de la OMV</a> (en inglés) dice que para el permiso debes aprobar un examen de 40 preguntas con un mínimo de 80 por ciento. Son 32 respuestas correctas de 40. La <a href=\"https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/new-licenses/\">página de licencias nuevas</a> también dice que 80 por ciento es el mínimo para aprobar la prueba escrita.</p><p>Ambas páginas dicen que la prueba escrita y el examen práctico los da el proveedor de educación vial. Pregunta en tu escuela de manejo dónde y cuándo lo presentan.</p>"},
+{"h2": "Primero, el Permiso Temporal de Instrucción", "body": "<p>En Louisiana, el primer paso es el Permiso Temporal de Instrucción, llamado TIP. Las páginas de la OMV dicen que se puede dar a cualquier persona de al menos 14 años. También dicen que lo necesitas antes de la prueba escrita, de las clases en la calle y del examen práctico de manejo.</p><p>Según las páginas, con el TIP un estudiante de educación vial solo puede manejar con su instructor. Cambiar el TIP por un permiso o una licencia completa no cuesta más.</p>"},
+{"h2": "Edad y tiempo con el permiso", "body": "<p>La página de licencias nuevas dice que debes tener al menos 15 años para recibir el permiso. Los solicitantes de 15 y 16 años deben pasar por el programa de licencia por etapas y empezar con un permiso.</p><p>Las páginas indican cuánto tiempo debes tenerlo:</p><ul><li>15 años: al menos 180 días y hasta cumplir 16.</li><li>16 años: al menos 180 días o hasta cumplir 17.</li><li>17 años: puedes recibir un permiso o una licencia completa. La licencia completa requiere exámenes de la vista, escrito y práctico.</li></ul><p>La página de licencias nuevas dice que el permiso se mantiene al menos 180 días, salvo que tengas 17 años o más. Con el permiso puedes manejar con un padre, tutor o adulto con licencia de al menos 21 años, o con un hermano con licencia de al menos 18. En la página de permisos hay también un PDF del programa de licencia por etapas. Léelo para ver todas las reglas.</p>"},
+{"h2": "Qué llevar", "body": "<p>La OMV dice que no acepta fotocopias. La página de permisos enumera estos documentos.</p><h3>Menores de 18 años</h3><ul><li>Acta de nacimiento certificada</li><li>Verificación de tu número de Seguro Social</li><li>Comprobante de domicilio</li><li>Un padre con custodia o tutor legal presente para firmar</li></ul><h3>Adultos</h3><ul><li>Un documento principal, como acta de nacimiento certificada, tarjeta de identificación de Louisiana, pasaporte vigente o identificación militar vigente</li><li>Verificación del número de Seguro Social</li><li>Otra identificación, como credencial de trabajo con foto, diploma de secundaria o tarjeta del seguro</li><li>Comprobante de domicilio</li></ul><p>También te hacen un examen de la vista. Las dos páginas de la OMV describen la regla de forma un poco distinta, así que pregunta en tu oficina por el estándar de 20/40.</p>"},
+{"h2": "Costo", "body": "<p>La página de permisos muestra una tarifa básica de $32.25, más un cargo por servicio en algunas oficinas. La página de permisos dice hasta $6.00 y la de licencias nuevas dice hasta $8.00. Confirma la cantidad con la OMV antes de ir, porque los costos cambian.</p>"},
+{"h2": "Examen en español", "body": "<p>Las páginas de la OMV no mencionan un examen en español. La página de licencias nuevas dice que quien no entienda bien el inglés escrito puede llevar un traductor para la prueba escrita, excepto para la licencia comercial (CDL). Pregunta a tu proveedor de educación vial cómo lo manejan. Antes del examen, repite el <a href=\"/es/louisiana/\">examen de manejo de Louisiana</a> de práctica y busca cada error en los <a href=\"https://expresslane.la.gov/omv/resources/driver-manuals/\">manuales del conductor</a> de la OMV (en inglés).</p>"}
+],
+"faq": [
+{"q": "¿Cuántas preguntas tiene el examen teórico de Louisiana?", "a": "La página de permisos de la OMV dice que el examen del permiso tiene 40 preguntas."},
+{"q": "¿Qué puntaje necesito para aprobar?", "a": "Al menos 80 por ciento, es decir, 32 respuestas correctas de 40."},
+{"q": "¿Qué edad necesito para el permiso en Louisiana?", "a": "Al menos 15 años. El Permiso Temporal de Instrucción se puede dar desde los 14."},
+{"q": "¿Cuánto tiempo debo tener el permiso?", "a": "A los 15 y 16 años, al menos 180 días, y además un límite de edad: a los 15, hasta cumplir 16; a los 16, hasta cumplir 17. La página de licencias nuevas dice 180 días, salvo que tengas 17 años o más."},
+{"q": "¿Hay examen en español en Louisiana?", "a": "Las páginas de la OMV no mencionan uno. Dicen que quien no entienda bien el inglés escrito puede llevar un traductor, excepto para la CDL."}
+],
+"sources": [
+{"name": "OMV de Louisiana: permisos (en inglés)", "url": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/permits/"},
+{"name": "OMV de Louisiana: licencias nuevas (en inglés)", "url": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/new-licenses/"},
+{"name": "OMV de Louisiana: manuales del conductor (en inglés)", "url": "https://expresslane.la.gov/omv/resources/driver-manuals/"}
+]
+}
+}
