@@ -153,16 +153,6 @@
    },
    {
     "pos": 5,
-    "id": "1553740877",
-    "name": "DMV Practice Test: 2027",
-    "subtitle": "Drivers Ed: DMV permit test",
-    "icon": "/img/live/1553740877.png",
-    "ratings": 62091,
-    "stars": 4.5,
-    "us": false
-   },
-   {
-    "pos": 6,
     "id": "6504637703",
     "name": "DMV Prep & Test Practice",
     "subtitle": "Ace Your Permit, License",
@@ -172,17 +162,17 @@
     "us": false
    },
    {
-    "pos": 7,
-    "id": "6803260851",
-    "name": "PermitGo: DMV Test Prep",
-    "subtitle": "DMV Prep Test 2026",
-    "icon": "/img/live/6803260851.png",
-    "ratings": 3,
-    "stars": 2.5,
+    "pos": 6,
+    "id": "1553740877",
+    "name": "DMV Practice Test: 2027",
+    "subtitle": "Drivers Ed: DMV permit test",
+    "icon": "/img/live/1553740877.png",
+    "ratings": 62091,
+    "stars": 4.5,
     "us": false
    },
    {
-    "pos": 8,
+    "pos": 7,
     "id": "6817308515",
     "name": "DMV Permit: Practice Test 2026",
     "subtitle": "Driver's License & CDL Prep",
@@ -192,11 +182,21 @@
     "us": false
    },
    {
-    "pos": 9,
+    "pos": 8,
     "id": "6764189214",
+    "name": "DMV Practice Test 2027, Permit",
+    "subtitle": "Drivers Written, Driving Rules",
+    "icon": "/img/live/6764189214.png",
+    "ratings": 54,
+    "stars": 5,
+    "us": false
+   },
+   {
+    "pos": 9,
+    "id": "6803260851",
     "name": "",
     "subtitle": "",
-    "icon": "/img/live/6764189214.png",
+    "icon": "/img/live/6803260851.png",
     "ratings": 0,
     "stars": 0,
     "us": false
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-20T01:05:02+00:00",
- "checkedEpoch": 1797728702
+ "checkedAt": "2026-12-20T01:35:02+00:00",
+ "checkedEpoch": 1797730502
 }
