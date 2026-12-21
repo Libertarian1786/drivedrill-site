@@ -56,22 +56,22 @@
    },
    {
     "pos": 6,
-    "id": "1293325206",
-    "name": "DMV Permit & Driving Test Prep",
-    "subtitle": "Car, CDL & Moto by DriverStart",
-    "icon": "/img/live/1293325206.png",
-    "ratings": 8395,
-    "stars": 5,
-    "us": false
-   },
-   {
-    "pos": 7,
     "id": "444873616",
     "name": "DMV Driving Permit Test Prep",
     "subtitle": "Online Drivers Ed Course Hub",
     "icon": "/img/live/444873616.png",
     "ratings": 12614,
     "stars": 4.5,
+    "us": false
+   },
+   {
+    "pos": 7,
+    "id": "1293325206",
+    "name": "DMV Permit & Driving Test Prep",
+    "subtitle": "Car, CDL & Moto by DriverStart",
+    "icon": "/img/live/1293325206.png",
+    "ratings": 8395,
+    "stars": 5,
     "us": false
    },
    {
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-21T07:35:02+00:00",
- "checkedEpoch": 1797838502
+ "checkedAt": "2026-12-21T07:50:02+00:00",
+ "checkedEpoch": 1797839402
 }
