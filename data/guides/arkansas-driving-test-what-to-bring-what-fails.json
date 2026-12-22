@@ -1,0 +1,109 @@
+{
+  "slug_en": "arkansas-driving-test-what-to-bring-what-fails",
+  "slug_es": "examen-practico-manejo-arkansas-que-llevar-que-reprueba",
+  "states": ["AR"],
+  "added": "2026-12-22",
+  "checked": "2026-12-22",
+  "main_phrase": "arkansas driving test",
+  "search_phrases": ["arkansas driving test", "arkansas permit practice test", "instruction permit"],
+  "en": {
+    "title": "Arkansas Driving Test: What to Bring and What Fails You",
+    "description": "What to bring to the Arkansas driving test, which car problems stop the test, the vehicle controls you must find, and what makes you fail.",
+    "h1": "Arkansas Driving Test: What to Bring and What Can Fail You",
+    "intro": "The Arkansas driving test is the last step to a license, and you must bring your original permit, a licensed driver age 21 or older, proof of insurance, and your own registered car. The test will not be given in a car with a broken light, horn or speedometer, so check the car before you go.",
+    "sections": [
+      {
+        "h2": "What you must bring",
+        "body": "<p>The Arkansas State Police (ASP) 1-2-3 Skills Checklist, revised October 6, 2026, says every applicant needs three things before the skills exam can begin:</p><ol><li><strong>Your original permit.</strong> Do not photocopy or laminate it.</li><li><strong>A valid licensed driver.</strong> That person shows a hard-copy license, which must not be expired, suspended or revoked. If you are driving, a licensed driver who is 21 or older must ride in the front passenger seat.</li><li><strong>Current proof of insurance and current vehicle registration.</strong> Insurance can be a paper or electronic card.</li></ol><p>You provide the vehicle yourself. If you wear glasses or contacts, bring them. If you have immigration documents, bring all of them each time.</p>"
+      },
+      {
+        "h2": "How to book and when it must be done",
+        "body": "<p>Schedule the driving part online on the ASP appointment page. You must already hold an instruction permit before you can book it. If you have not passed the written part yet, start with our <a href=\"/guides/arkansas-instruction-permit-age-14-documents-vision-2-years/\">Arkansas instruction permit guide</a>.</p><p>The permit is valid for two years and cannot be renewed. ASP says the skills exam must be finished, and the license bought, before the two years end. If not, you retake all phases of the driver's exam. Permits cannot be extended for any reason, including bad weather.</p><p>ASP tests only when the weather is safe. The Troop Commander decides whether skills exams are canceled.</p>"
+      },
+      {
+        "h2": "Car problems that stop the test",
+        "body": "<p>The examiner inspects the car first. ASP says the test will not be given if:</p><ul><li>the inside of the car is very dirty;</li><li>any light does not work;</li><li>the windshield is cracked in a way that blocks the view;</li><li>the muffler or exhaust is not working properly;</li><li>the horn or the speedometer does not work;</li><li>the tires are so worn they are unsafe, or the car has a donut spare on it;</li><li>the windows are tinted too much;</li><li>the examiner sees a serious defect, such as bad brakes;</li><li>the car is not properly licensed or the license is not displayed correctly;</li><li>you do not know where the vehicle controls are.</li></ul><p>The checklist adds some exact limits. Window tint darker than 25% on the front and darker than 10% on the back will be denied, and no tint is allowed on the front windshield. A windshield brow that measures more than 5 inches from the center of the windshield is denied. Cameras and recording devices are not allowed. If you want your windshield checked early, ASP says to visit your local Troop Headquarters.</p>"
+      },
+      {
+        "h2": "The vehicle controls part",
+        "body": "<p>You will be asked to find each of these controls: rear turn signals, brake lights, horn, side mirrors and rearview mirror adjustment, emergency flashers, headlights (on and off), front turn signals, and windshield wipers.</p><p>If you cannot find a control, the examiner marks an infraction. Three infractions fail the exam. The examiner also checks your tire tread, and if the tires have no tread or show wires, the test is not done.</p>"
+      },
+      {
+        "h2": "How the road part is graded",
+        "body": "<p>You are graded on how well you know the rules of the road. ASP says two missed attempts in the same category fail the exam. Its example: the examiner warns you after your first rolling stop. If you make another rolling stop, you get a two-week penalty. Automatic failures carry a 30-day penalty. Breaking any law can mean a failing grade.</p><p>Because the road part follows the driver's manual, studying that manual is the best preparation. A written-test <a href=\"/practice/arkansas/\">Arkansas permit practice test</a> will not replace driving time, but it helps with stop signs, right of way and lane rules the examiner expects you to know. DriveDrill is independent and not affiliated with ASP, and our questions are not the real test questions.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who can ride with me on the Arkansas driving test?",
+        "a": "A valid licensed driver who is 21 or older must ride in the front passenger seat. That driver shows a hard-copy license that is not expired, suspended or revoked."
+      },
+      {
+        "q": "Can I use a car with a cracked windshield or dark tint?",
+        "a": "Not if the crack blocks the view or the tint is too dark. ASP says tint darker than 25% on the front windows and 10% on the back will be denied, and no tint is allowed on the front windshield."
+      },
+      {
+        "q": "How many mistakes make me fail the vehicle controls part?",
+        "a": "Three. If you cannot find a required control, it counts as an infraction, and three infractions fail the exam."
+      },
+      {
+        "q": "What if my Arkansas permit runs out before I pass the driving test?",
+        "a": "ASP says the permit cannot be renewed or extended. If it expires before you finish and buy your license, you retake all phases of the driver's exam."
+      }
+    ],
+    "sources": [
+      {"name": "Arkansas State Police: Arkansas Driver License Study Guide (Nov. 2026), Skills Test Guidelines and 1-2-3 Skills Checklist", "url": "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf"},
+      {"name": "Arkansas State Police: Driver Examination", "url": "https://dps.arkansas.gov/law-enforcement/arkansas-state-police/services-programs/driver-examination/"}
+    ]
+  },
+  "es": {
+    "title": "Examen práctico de manejo de Arkansas: qué llevar",
+    "description": "Qué llevar al examen práctico de manejo de Arkansas, qué fallas del auto detienen la prueba, los controles que debes ubicar y qué te hace reprobar.",
+    "h1": "Examen práctico de manejo de Arkansas: qué llevar y qué te hace reprobar",
+    "intro": "El examen práctico de manejo de Arkansas es el último paso para la licencia, y debes llevar tu permiso original, un conductor con licencia de 21 años o más, comprobante de seguro y tu propio auto con registro vigente. No se hace el examen con un auto que tenga una luz, la bocina o el velocímetro descompuestos, así que revisa el auto antes de ir.",
+    "sections": [
+      {
+        "h2": "Qué debes llevar",
+        "body": "<p>La Lista 1-2-3 de la prueba práctica de la Policía Estatal de Arkansas (ASP), revisada el 6 de octubre de 2026, dice que todo solicitante necesita tres cosas antes de que empiece el examen:</p><ol><li><strong>Tu permiso original.</strong> No lo fotocopies ni lo plastifiques.</li><li><strong>Un conductor con licencia válida.</strong> Esa persona muestra su licencia física (no una foto ni una copia digital), que no esté vencida, suspendida ni revocada. Si tú manejas, un conductor con licencia de 21 años o más debe ir en el asiento del pasajero delantero.</li><li><strong>Comprobante de seguro vigente y registro vigente del vehículo.</strong> El seguro puede ser una tarjeta en papel o electrónica.</li></ol><p>El vehículo lo pones tú. Si usas lentes o lentes de contacto, llévalos. Si tienes documentos de inmigración, llévalos todos cada vez.</p>"
+      },
+      {
+        "h2": "Cómo reservar y cuándo debes terminar",
+        "body": "<p>Programa la parte de manejo en línea, en la página de citas de ASP. Debes tener ya un permiso de aprendizaje para poder reservar. Si todavía no apruebas la parte escrita, empieza con nuestra <a href=\"/es/guias/permiso-aprendizaje-arkansas-14-anos-documentos-vision/\">guía del permiso de aprendizaje de Arkansas</a>.</p><p>El permiso vale dos años y no se puede renovar. ASP dice que debes terminar el examen práctico y comprar la licencia antes de que se cumplan los dos años. Si no, repites todas las partes del examen de conducir. Los permisos no se extienden por ningún motivo, ni siquiera por mal clima.</p><p>ASP solo hace el examen cuando el clima es seguro. El comandante de la tropa decide si se cancelan los exámenes.</p>"
+      },
+      {
+        "h2": "Fallas del auto que detienen el examen",
+        "body": "<p>El examinador revisa primero el auto. ASP dice que no se hace el examen si:</p><ul><li>el interior del auto está muy sucio;</li><li>alguna luz no funciona;</li><li>el parabrisas tiene una grieta que tapa la vista;</li><li>el silenciador o el escape no funcionan bien;</li><li>la bocina o el velocímetro no funcionan;</li><li>las llantas están tan gastadas que no son seguras, o el auto lleva una llanta de repuesto pequeña puesta;</li><li>las ventanas tienen demasiado tinte;</li><li>el examinador ve un defecto grave, como frenos defectuosos;</li><li>el auto no tiene el registro correcto o no lo muestra como corresponde;</li><li>no sabes dónde están los controles del vehículo.</li></ul><p>La lista agrega límites exactos. Se rechaza el tinte más oscuro que 25 % en las ventanas delanteras y más oscuro que 10 % en las traseras, y no se permite tinte en el parabrisas delantero. También se rechaza una franja superior del parabrisas de más de 5 pulgadas medidas desde el centro. No se permiten cámaras ni aparatos de grabación. Si quieres que revisen tu parabrisas antes, ASP dice que vayas al cuartel de tu tropa local.</p>"
+      },
+      {
+        "h2": "La parte de los controles del vehículo",
+        "body": "<p>Te pedirán ubicar cada uno de estos controles: luces traseras de giro, luces de freno, bocina, ajuste de los espejos laterales y del retrovisor, luces de emergencia, faros (encender y apagar), luces delanteras de giro y limpiaparabrisas.</p><p>Si no encuentras un control, el examinador marca una infracción. Con tres infracciones repruebas el examen. El examinador también revisa el dibujo de tus llantas, y si no tienen dibujo o se ve el alambre, no se hace la prueba.</p>"
+      },
+      {
+        "h2": "Cómo se califica la parte en la calle",
+        "body": "<p>Te califican según qué tan bien conoces las reglas de tránsito. ASP dice que con dos fallas en la misma categoría repruebas el examen. Su ejemplo: el examinador te advierte después de tu primer alto sin detenerte del todo. Si haces otro, recibes una penalización de dos semanas. Las reprobaciones automáticas llevan una penalización de 30 días. Infringir cualquier ley puede significar una calificación reprobatoria.</p><p>Como la parte en la calle sigue el manual del conductor, estudiar ese manual es la mejor preparación. Una <a href=\"/es/arkansas/\">práctica del examen de manejo de Arkansas</a> no reemplaza las horas al volante, pero te ayuda con señales de alto, derecho de paso y reglas de carril que el examinador espera que conozcas. DriveDrill es independiente y no está afiliado a ASP, y nuestras preguntas no son las del examen real.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Quién puede ir conmigo en el examen práctico de Arkansas?",
+        "a": "Un conductor con licencia válida de 21 años o más debe ir en el asiento del pasajero delantero. Esa persona muestra una licencia física que no esté vencida, suspendida ni revocada."
+      },
+      {
+        "q": "¿Puedo usar un auto con el parabrisas roto o con tinte oscuro?",
+        "a": "No si la grieta tapa la vista o el tinte es demasiado oscuro. ASP dice que se rechaza el tinte más oscuro que 25 % en las ventanas delanteras y 10 % en las traseras, y no se permite tinte en el parabrisas delantero."
+      },
+      {
+        "q": "¿Cuántos errores me reprueban en la parte de controles del vehículo?",
+        "a": "Tres. Si no encuentras un control requerido, cuenta como infracción, y con tres infracciones repruebas el examen."
+      },
+      {
+        "q": "¿Qué pasa si mi permiso de Arkansas vence antes de aprobar el examen práctico?",
+        "a": "ASP dice que el permiso no se puede renovar ni extender. Si vence antes de que termines y compres la licencia, repites todas las partes del examen de conducir."
+      }
+    ],
+    "sources": [
+      {"name": "Policía Estatal de Arkansas: Guía de estudio para la licencia de conducir, nov. 2026, pautas del examen práctico y lista 1-2-3 (en inglés)", "url": "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf"},
+      {"name": "Policía Estatal de Arkansas: Examen de conducir (en inglés)", "url": "https://dps.arkansas.gov/law-enforcement/arkansas-state-police/services-programs/driver-examination/"}
+    ]
+  }
+}
