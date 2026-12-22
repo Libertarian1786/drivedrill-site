@@ -20,7 +20,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30662,
+    "ratings": 30661,
     "stars": 4.5,
     "us": false
    },
@@ -50,7 +50,7 @@
     "name": "DMV Permit & Driving Test Prep",
     "subtitle": "Car, CDL & Moto by DriverStart",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8397,
+    "ratings": 8398,
     "stars": 5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV: Practice Test Before Exam",
     "subtitle": "Prepare for Driver Permit Test",
     "icon": "/img/live/6757428581.png",
-    "ratings": 567,
+    "ratings": 569,
     "stars": 4.5,
     "us": false
    },
@@ -127,7 +127,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30662,
+    "ratings": 30661,
     "stars": 4.5,
     "us": false
    },
@@ -167,7 +167,7 @@
     "name": "DMV Permit: Practice Test 2026",
     "subtitle": "Driver's License & CDL Prep",
     "icon": "/img/live/6817308515.png",
-    "ratings": 16,
+    "ratings": 17,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-22T08:50:03+00:00",
- "checkedEpoch": 1797929403
+ "checkedAt": "2026-12-22T09:50:03+00:00",
+ "checkedEpoch": 1797933003
 }
