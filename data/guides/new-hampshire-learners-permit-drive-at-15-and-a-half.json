@@ -1,0 +1,97 @@
+{
+  "slug_en": "new-hampshire-learners-permit-drive-at-15-and-a-half",
+  "slug_es": "permiso-de-aprendizaje-new-hampshire-manejar-a-los-15-y-medio",
+  "states": ["NH"],
+  "added": "2026-12-23",
+  "checked": "2026-12-23",
+  "main_phrase": "New Hampshire permit practice test",
+  "search_phrases": ["New Hampshire permit practice test", "learner's permit", "driver's license"],
+  "en": {
+    "title": "New Hampshire Permit Practice Test: Is There a Permit?",
+    "description": "New Hampshire law lets you practice driving at 15 1/2 without a car permit. See the supervisor rules, the 40 hours and youth license limits.",
+    "h1": "New Hampshire permit practice test: do you need a permit to drive?",
+    "intro": "Before you take a New Hampshire permit practice test, know that state law does not ask for a learner's permit to practice in a car. From age 15 1/2, you can drive while being taught, with a qualified licensed driver beside you.",
+    "sections": [
+      {
+        "h2": "Practicing without a license at 15 1/2",
+        "body": "<p>State law (RSA 263:25) lets a person with no driver's license drive while being taught. These are the conditions:</p><ul><li>You are at least 15 1/2 years old.</li><li>You carry proof that shows you are old enough.</li><li>A person with a driver's license for that type of vehicle sits in the seat beside you.</li><li>That person is a certified driving instructor, parent, legal guardian, or responsible adult who is 25 or older, and who is a licensed driver.</li></ul><p>The adult beside you has a real duty. The law makes that person liable for traffic law violations that the unlicensed driver commits.</p><p>This rule does not apply to a person whose license or driving privilege was suspended or revoked for cause.</p><p>You can study the rules of the road before your first drive. Start with our <a href=\"/practice/new-hampshire/\">New Hampshire permit practice test</a>.</p>"
+      },
+      {
+        "h2": "Motorcycles and commercial trucks are different",
+        "body": "<p>The rule above does not mean every vehicle is permit-free. A motorcycle rider needs a motorcycle license or endorsement, or a permit for learning to ride.</p><p>The motorcycle permit is for people 18 or older. A 16- or 17-year-old can get one after an approved driver education course, if they also hold a valid New Hampshire license. It allows riding only between sunrise and sunset, with no passengers. It is good for 45 days and can be renewed once for 45 days.</p><p>Commercial vehicles have their own learner permit and stricter rules.</p>"
+      },
+      {
+        "h2": "Getting a license before 18",
+        "body": "<p>Under state law, a person under 18 can be licensed starting at age 16. You need these things:</p><ul><li>A certificate from an approved driver education course. The course has at least 30 hours of classroom instruction, 10 hours of behind-the-wheel training and 6 hours of observation.</li><li>Certification of 40 more hours of supervised driving. At least 10 of those hours must be at night, from half an hour after sunset to half an hour before sunrise.</li></ul><p>State law (RSA 263:17) also says a person under 18 shall not be issued a driver's license unless the person's father, mother, or guardian, or, if there is no father, mother, or guardian, another responsible adult gives written permission for the license, insurance coverage is presented at the time of application or the person is emancipated by marriage.</p><p>For the 40 hours, the supervisor is a licensed parent or guardian. If there is none, it can be a licensed adult over 25.</p><p>No more than 15 of the classroom hours can be taken online. The law also has a narrow exception for a school-only license when there is no ready transportation to school and the course would cause undue hardship.</p>"
+      },
+      {
+        "h2": "What the state exam can cover",
+        "body": "<p>For people not licensed in New Hampshire before, the state may test vision, knowledge and road skill. The law says the exam includes knowledge questions about distracted driving, driving under the influence and driving in poor weather.</p><p>Before your visit, ask the New Hampshire Division of Motor Vehicles which documents to bring.</p>"
+      },
+      {
+        "h2": "Limits on a youth operator's license",
+        "body": "<p>Drivers who are 16 to 20 get a youth operator's license. These limits apply to younger holders:</p><ul><li>No driving between 1:00 a.m. and 4:00 a.m.</li><li>For the first 6 months, no more than one passenger under 25 who is not a family member. This does not apply when a licensed adult who is at least 25 rides with you.</li><li>Never more people in the vehicle than there are safety restraints.</li></ul><p>The night and passenger limits do not apply to drivers over 18. A first violation can bring a fine of up to $100 and a suspension of up to 30 days. Later violations can cost more.</p><p>When your practice hours start, keep reviewing the rules with the <a href=\"/practice/new-hampshire/\">New Hampshire permit practice test</a> page.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "Does New Hampshire have a learner's permit for cars?", "a": "State law does not ask for one. From age 15 1/2, you can drive while being taught if a qualified licensed driver sits beside you and you carry proof of your age. Motorcycles do have their own permit."},
+      {"q": "Can my 24-year-old sibling teach me to drive?", "a": "The law lists a certified driving instructor, parent, legal guardian, or responsible adult 25 or older. A 24-year-old sibling who is not your guardian or a certified instructor does not fit that list."},
+      {"q": "How many supervised hours does a New Hampshire teen need?", "a": "A person under 18 certifies 40 hours of supervised driving on top of driver education. At least 10 of those hours are at night."},
+      {"q": "How old do you have to be for a license?", "a": "A person under 18 can be licensed starting at 16, after an approved driver education course and 40 more hours of supervised driving. State law also has a rule on written permission from a parent or guardian, insurance coverage and emancipation by marriage."}
+    ],
+    "sources": [
+      {"name": "New Hampshire RSA 263:25: Persons learning to drive", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-25.htm"},
+      {"name": "New Hampshire RSA 263:19: Driver education", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-19.htm"},
+      {"name": "New Hampshire RSA 263:17: Licenses for minors", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-17.htm"},
+      {"name": "New Hampshire RSA 263:14: Original and youth operator licenses", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-14.htm"},
+      {"name": "New Hampshire RSA 263:21: Exception for school transportation", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-21.htm"},
+      {"name": "New Hampshire RSA 263:6: Examination", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-6.htm"},
+      {"name": "New Hampshire RSA 263:30: Motorcycle license", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-30.htm"},
+      {"name": "New Hampshire RSA 263:32: Motorcycle learner's permit", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-32.htm"}
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de New Hampshire: ¿necesitas permiso?",
+    "description": "En New Hampshire puedes practicar desde los 15 y medio sin permiso de aprendizaje de auto. Mira las reglas del adulto, las 40 horas y la licencia juvenil.",
+    "h1": "Examen de manejo de New Hampshire: ¿hace falta un permiso para practicar?",
+    "intro": "Si vas a estudiar la parte escrita del examen de manejo de New Hampshire, debes saber que la ley estatal no pide un permiso de aprendizaje para practicar en auto. Desde los 15 años y medio puedes manejar mientras te enseñan, con un conductor con licencia que cumpla los requisitos sentado a tu lado.",
+    "sections": [
+      {
+        "h2": "Practicar sin licencia desde los 15 años y medio",
+        "body": "<p>La ley estatal (RSA 263:25) permite que una persona sin licencia de conducir maneje mientras aprende. Estas son las condiciones:</p><ul><li>Tienes al menos 15 años y medio.</li><li>Llevas contigo una prueba de que tienes la edad.</li><li>Una persona con licencia para ese tipo de vehículo va en el asiento junto a ti.</li><li>Esa persona es un instructor de manejo certificado, padre o madre, tutor legal o adulto responsable de 25 años o más, y es un conductor con licencia.</li></ul><p>El adulto que te acompaña tiene una responsabilidad real. La ley lo hace responsable de las infracciones de tránsito que cometa el conductor sin licencia.</p><p>Esta regla no aplica a una persona cuya licencia o privilegio de manejar fue suspendido o revocado con causa.</p><p>Puedes estudiar las reglas antes de tu primera práctica. Empieza con nuestra página del <a href=\"/es/new-hampshire/\">examen de manejo de New Hampshire</a>.</p>"
+      },
+      {
+        "h2": "Las motocicletas y los camiones comerciales son distintos",
+        "body": "<p>La regla anterior no significa que todos los vehículos se puedan practicar sin permiso. Para andar en motocicleta necesitas una licencia o un endoso de motocicleta, o un permiso de aprendizaje de motocicleta.</p><p>Ese permiso es para personas de 18 años o más. Un joven de 16 o 17 puede obtenerlo después de un curso aprobado de educación vial, si además tiene una licencia válida de New Hampshire. Solo permite circular entre el amanecer y el atardecer, sin pasajeros. Dura 45 días y se puede renovar una vez por 45 días.</p><p>Los vehículos comerciales tienen su propio permiso de aprendizaje y reglas más estrictas.</p>"
+      },
+      {
+        "h2": "Sacar la licencia antes de los 18",
+        "body": "<p>Según la ley estatal, una persona menor de 18 puede recibir licencia a partir de los 16 años. Necesitas lo siguiente:</p><ul><li>Un certificado de un curso aprobado de educación vial. El curso tiene al menos 30 horas de clase, 10 horas de práctica al volante y 6 horas de observación.</li><li>Certificar otras 40 horas de manejo supervisado. Al menos 10 deben ser de noche, desde media hora después del atardecer hasta media hora antes del amanecer.</li></ul><p>La ley estatal (RSA 263:17) también dice que no se le dará licencia de conducir a una persona menor de 18 años a menos que su padre, madre o tutor, o, si no tiene padre, madre ni tutor, otro adulto responsable dé permiso por escrito para la licencia, se presente cobertura de seguro al momento de la solicitud o la persona esté emancipada por matrimonio.</p><p>Para esas 40 horas, quien supervisa es tu padre, madre o tutor con licencia. Si no hay ninguno, puede ser un adulto con licencia mayor de 25 años.</p><p>No más de 15 horas de clase se pueden tomar en línea. La ley también tiene una excepción limitada: una licencia solo para ir a la escuela cuando no hay transporte disponible y el curso causaría una dificultad excesiva.</p>"
+      },
+      {
+        "h2": "Qué puede incluir el examen del estado",
+        "body": "<p>A las personas que no han tenido licencia en New Hampshire, el estado les puede evaluar la vista, los conocimientos y la habilidad al volante. La ley dice que el examen incluye preguntas sobre manejar distraído, manejar bajo los efectos del alcohol o las drogas y manejar con mal tiempo.</p><p>Antes de ir, pregunta a la División de Vehículos Motorizados de New Hampshire qué documentos debes llevar.</p>"
+      },
+      {
+        "h2": "Límites de la licencia juvenil",
+        "body": "<p>Los conductores de 16 a 20 años reciben una licencia juvenil (\"youth operator's license\"). Estos límites aplican a los más jóvenes:</p><ul><li>No puedes manejar entre la 1:00 y las 4:00 de la madrugada.</li><li>Durante los primeros 6 meses, no puedes llevar más de un pasajero menor de 25 que no sea de tu familia. Esto no aplica si te acompaña un adulto con licencia de al menos 25 años.</li><li>Nunca puede haber más personas en el vehículo que sistemas de sujeción, como cinturones.</li></ul><p>Los límites de horario y de pasajeros no aplican a conductores mayores de 18 años. La primera infracción puede traer una multa de hasta $100 y una suspensión de hasta 30 días. Las siguientes pueden costar más.</p><p>Cuando empieces tus horas de práctica, sigue repasando en la página del <a href=\"/es/new-hampshire/\">examen de manejo de New Hampshire</a>.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Hay permiso de aprendizaje para autos en New Hampshire?", "a": "La ley estatal no lo pide. Desde los 15 años y medio puedes manejar mientras aprendes si un conductor que cumpla los requisitos va a tu lado y llevas prueba de tu edad. Para motocicletas sí existe un permiso."},
+      {"q": "¿Me puede enseñar un hermano de 24 años?", "a": "La ley menciona a un instructor certificado, padre o madre, tutor legal o adulto responsable de 25 años o más. Un hermano de 24 que no sea tu tutor ni instructor certificado no entra en esa lista."},
+      {"q": "¿Cuántas horas supervisadas necesita un adolescente?", "a": "Un menor de 18 certifica 40 horas de manejo supervisado, además del curso de educación vial. Al menos 10 son de noche."},
+      {"q": "¿A qué edad se puede obtener la licencia?", "a": "Un menor de 18 puede recibirla a partir de los 16, después de un curso aprobado de educación vial y otras 40 horas de manejo supervisado. La ley estatal también tiene una regla sobre el permiso por escrito del padre, madre o tutor, la cobertura de seguro y la emancipación por matrimonio."}
+    ],
+    "sources": [
+      {"name": "RSA 263:25 de New Hampshire: personas que aprenden a manejar (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-25.htm"},
+      {"name": "RSA 263:19 de New Hampshire: educación vial (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-19.htm"},
+      {"name": "RSA 263:17 de New Hampshire: licencias para menores (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-17.htm"},
+      {"name": "RSA 263:14 de New Hampshire: licencias originales y juveniles (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-14.htm"},
+      {"name": "RSA 263:21 de New Hampshire: excepción por transporte escolar (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-21.htm"},
+      {"name": "RSA 263:6 de New Hampshire: examen (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-6.htm"},
+      {"name": "RSA 263:30 de New Hampshire: licencia de motocicleta (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-30.htm"},
+      {"name": "RSA 263:32 de New Hampshire: permiso de aprendizaje de motocicleta (en inglés)", "url": "https://gc.nh.gov/rsa/html/XXI/263/263-32.htm"}
+    ]
+  }
+}

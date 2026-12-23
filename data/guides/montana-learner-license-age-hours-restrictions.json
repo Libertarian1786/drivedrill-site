@@ -1,0 +1,95 @@
+{
+  "slug_en": "montana-learner-license-age-hours-restrictions",
+  "slug_es": "montana-licencia-de-aprendiz-edad-horas-restricciones",
+  "states": ["MT"],
+  "added": "2026-12-23",
+  "checked": "2026-12-23",
+  "main_phrase": "Montana permit practice test",
+  "search_phrases": ["Montana permit practice test", "knowledge test", "road test"],
+  "en": {
+    "title": "Montana Permit Practice Test: Learner License at 14 1/2",
+    "description": "When a Montana teen can get a learner license, how long to hold it, the 50 or 75 practice hours and the first-year night and passenger limits.",
+    "h1": "Montana permit practice test and teen learner license rules",
+    "intro": "A Montana permit practice test helps you get ready for the knowledge test, which you pass before you get a learner license. With an approved traffic education course, a teen can take that test and get the license at 14 1/2.",
+    "sections": [
+      {
+        "h2": "Age and traffic education",
+        "body": "<p>Montana's Office of Public Instruction says teens must be at least 14 1/2 to take the knowledge exam and receive a learner license. It also says teens under 16 who wish to drive must complete a state-approved traffic education course.</p><p>State law allows a learner license for a person who is at least 14 1/2 and has completed, or is successfully taking, an approved traffic education course. The license may be limited to certain times or areas.</p><p>A course completed through the program includes at least 60 hours of instruction, with 6 hours of behind-the-wheel training in traffic, over at least 25 days.</p><p>You can warm up with our <a href=\"/practice/montana/\">Montana permit practice test</a>.</p>"
+      },
+      {
+        "h2": "What the learner license lets you do",
+        "body": "<p>A learner license is issued after you pass the knowledge test and the vision exam. It is valid for 1 year. The knowledge test checks that you can read and understand highway signs and that you know Montana's traffic laws.</p><p>You must have a licensed driver seated beside you. If you are under 18:</p><ul><li>That driver is your parent or legal guardian, or, with your parent's or guardian's permission, a licensed driver 18 or older.</li><li>Everyone in the vehicle must wear a properly fastened seat belt.</li></ul><p>A parent must sign the application of a person under 18. If a parent is not available, the law names other options. The person who signs can be held responsible for the minor's negligence or willful misconduct when driving.</p><p>A traffic education permit is a different thing. An approved instructor issues it for the course, and it allows driving with that instructor beside you.</p>"
+      },
+      {
+        "h2": "Before the driver's license: 6 months and practice hours",
+        "body": "<p>To get a driver's license under 18, you need all of these:</p><ul><li>Hold a learner license or traffic education permit for at least 6 months.</li><li>Pass a road test or skills test.</li><li>Finish a traffic education course.</li><li>Have a parent or guardian certify your driving practice.</li><li>Have your parent, guardian or responsible adult certify that in the 6 months before you apply you had no traffic convictions and no alcohol or drug offenses, and that you have no pending traffic, alcohol or drug citations.</li></ul><p>The number of hours depends on the type of course:</p><ul><li><strong>Traditional traffic education:</strong> at least 50 hours, 10 of them at night.</li><li><strong>Alternative traffic education:</strong> at least 75 hours, 15 of them at night.</li></ul><p>The supervisor for these hours holds a valid driver's license and is a parent, a legal guardian, or a person at least 18 with the parent's or guardian's consent.</p><p>If your parent, guardian or responsible adult cannot certify a 6-month conviction-free record with no pending citations, the department may extend the learner license for another year or until your 18th birthday, whichever comes first.</p>"
+      },
+      {
+        "h2": "First-year limits after you get the license",
+        "body": "<p>These limits last for 1 year from the date the license is issued, or until you turn 18, whichever comes first.</p><ul><li>Everyone in the vehicle wears a seat belt, and there are never more people than seat belts.</li><li>No driving from 11 p.m. to 5 a.m., with exceptions.</li><li>First 6 months: no more than one passenger under 18.</li><li>Second 6 months: no more than three passengers under 18.</li></ul><p>The passenger limits have exceptions when a licensed driver 18 or older supervises, or when the passengers are family members. During the first 6 months, you also may not carry a passenger under 18 on a motorcycle.</p><p>The night limit does not apply when a licensed driver 18 or older is with you. It also has exceptions for work, school-sponsored events, religious events, medical, fire or police emergencies, certain farm or ranch driving, emancipated minors, and a specific permission from your parent or guardian for a specific purpose.</p><p>Breaking a limit can bring 20 to 60 hours of community service. A repeat conviction brings a 6-month license suspension.</p>"
+      },
+      {
+        "h2": "What to confirm with the state",
+        "body": "<p>The laws linked here do not set the number of questions, the passing score, the retake wait or the test languages. Ask your traffic education teacher or the Montana Motor Vehicle Division before test day. Ask also which documents to bring and what the learner license costs.</p><p>Keep reviewing signs and rules with the <a href=\"/practice/montana/\">Montana permit practice test</a> page while you log your hours.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "Can a 14-year-old get a learner license in Montana?", "a": "At 14 1/2 or older, yes, if the teen has completed or is successfully taking an approved traffic education course and passes the written and vision exams."},
+      {"q": "How long do you have to hold a Montana learner license?", "a": "A person under 18 must hold a learner license or traffic education permit for at least 6 months before getting a driver's license."},
+      {"q": "Who can sit next to a Montana teen with a learner license?", "a": "A parent or legal guardian, or, with their permission, a licensed driver 18 or older."},
+      {"q": "Can a new teen driver drive at midnight?", "a": "Not from 11 p.m. to 5 a.m. while the first-year limits apply, unless there is an exception, such as having a licensed driver 18 or older along or driving to or from work. The limits end 1 year after the license is issued or at age 18, whichever comes first."}
+    ],
+    "sources": [
+      {"name": "Montana OPI: Driver Education", "url": "https://opi.mt.gov/Educator-Effectiveness/Driver-Education/index"},
+      {"name": "Montana Code 61-5-106: Learner licenses and permits", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0060/0610-0050-0010-0060.html"},
+      {"name": "Montana Code 61-5-108: Application of minors", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0080/0610-0050-0010-0080.html"},
+      {"name": "Montana Code 61-5-110: Examination", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0100/0610-0050-0010-0100.html"},
+      {"name": "Montana Code 61-5-132: Prerequisites for minors", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0320/0610-0050-0010-0320.html"},
+      {"name": "Montana Code 61-5-133: Restrictions on minors", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0330/0610-0050-0010-0330.html"},
+      {"name": "Montana Code 61-5-134: Penalties", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0340/0610-0050-0010-0340.html"}
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de Montana: permiso a los 14 y medio",
+    "description": "Cuándo un adolescente en Montana puede sacar la licencia de aprendiz, las 50 o 75 horas de práctica y los límites de noche y pasajeros del primer año.",
+    "h1": "Examen de manejo de Montana y reglas de la licencia de aprendiz",
+    "intro": "Para estudiar la parte escrita del examen de manejo de Montana conviene saber que ese examen teórico se aprueba antes de recibir la licencia de aprendiz. Con un curso aprobado de educación vial, un adolescente puede presentarlo y recibir ese permiso de aprendizaje a los 14 años y medio.",
+    "sections": [
+      {
+        "h2": "Edad y curso de educación vial",
+        "body": "<p>La Oficina de Instrucción Pública de Montana dice que los adolescentes deben tener al menos 14 años y medio para presentar el examen de conocimientos y recibir la licencia de aprendiz. También dice que los menores de 16 que quieran manejar deben completar un curso de educación vial aprobado por el estado.</p><p>La ley permite dar la licencia de aprendiz a una persona de al menos 14 años y medio que haya completado, o esté cursando con éxito, un curso aprobado. La licencia puede limitarse a ciertos horarios o zonas.</p><p>Un curso completo del programa incluye al menos 60 horas de instrucción, con 6 horas de práctica al volante en el tráfico, a lo largo de 25 días como mínimo.</p><p>Puedes empezar a repasar en nuestra página del <a href=\"/es/montana/\">examen de manejo de Montana</a>.</p>"
+      },
+      {
+        "h2": "Qué permite la licencia de aprendiz",
+        "body": "<p>La licencia de aprendiz se entrega después de aprobar el examen teórico y el examen de la vista. Es válida por 1 año. El examen teórico revisa que puedas leer y entender las señales de la carretera y que conozcas las leyes de tránsito de Montana.</p><p>Debes llevar sentado a tu lado a un conductor con licencia. Si eres menor de 18:</p><ul><li>Ese conductor es tu padre, madre o tutor legal, o, con el permiso de ellos, un conductor con licencia de 18 años o más.</li><li>Todos en el vehículo deben llevar el cinturón bien abrochado.</li></ul><p>Tu padre o madre debe firmar la solicitud si eres menor de 18. Si no están disponibles, la ley indica otras opciones. Quien firma puede ser responsable de la negligencia o mala conducta intencional del menor al manejar.</p><p>El permiso de educación vial (\"traffic education permit\") es otra cosa. Lo emite un instructor aprobado para el curso y permite manejar con ese instructor a tu lado.</p>"
+      },
+      {
+        "h2": "Antes de la licencia de conducir: 6 meses y horas de práctica",
+        "body": "<p>Para sacar la licencia de conducir antes de los 18 necesitas todo esto:</p><ul><li>Tener la licencia de aprendiz o el permiso de educación vial al menos 6 meses.</li><li>Aprobar un examen práctico de manejo o de habilidades.</li><li>Terminar un curso de educación vial.</li><li>Que tu padre, madre o tutor certifique tu práctica.</li><li>Que tu padre, madre, tutor o adulto responsable certifique que en los 6 meses antes de solicitarla no tuviste condenas de tránsito ni faltas relacionadas con alcohol o drogas, y que no tienes citaciones pendientes de tránsito, alcohol o drogas.</li></ul><p>Las horas dependen del tipo de curso:</p><ul><li><strong>Curso tradicional:</strong> al menos 50 horas, 10 de ellas de noche.</li><li><strong>Curso alternativo:</strong> al menos 75 horas, 15 de ellas de noche.</li></ul><p>Quien supervisa estas horas tiene licencia válida y es tu padre, madre, tutor legal, o una persona de al menos 18 años con el consentimiento de ellos.</p><p>Si tu padre, madre, tutor o adulto responsable no puede certificar un historial de 6 meses sin condenas y sin citaciones pendientes, el departamento puede extender la licencia de aprendiz un año más o hasta que cumplas 18, lo que ocurra primero.</p>"
+      },
+      {
+        "h2": "Límites del primer año con licencia",
+        "body": "<p>Estos límites duran 1 año desde que se emite la licencia, o hasta que cumplas 18, lo que ocurra primero.</p><ul><li>Todos usan cinturón, y nunca hay más personas que cinturones.</li><li>No se maneja de las 11 p.m. a las 5 a.m., con excepciones.</li><li>Primeros 6 meses: no más de un pasajero menor de 18.</li><li>Segundos 6 meses: no más de tres pasajeros menores de 18.</li></ul><p>Los límites de pasajeros no aplican cuando supervisa un conductor con licencia de 18 años o más, o cuando los pasajeros son de tu familia. En los primeros 6 meses tampoco puedes llevar en motocicleta a un pasajero menor de 18.</p><p>El límite de noche no aplica si te acompaña un conductor con licencia de 18 o más. También hay excepciones para ir o volver del trabajo, eventos de la escuela o religiosos, emergencias médicas, de incendio o policiales, cierto manejo en granjas o ranchos, menores emancipados y un permiso específico de tu padre, madre o tutor para un fin específico.</p><p>Romper un límite puede traer de 20 a 60 horas de servicio comunitario. Una segunda condena trae una suspensión de la licencia por 6 meses.</p>"
+      },
+      {
+        "h2": "Qué debes confirmar con el estado",
+        "body": "<p>Las leyes enlazadas aquí no fijan el número de preguntas, el puntaje para aprobar, la espera para repetir ni los idiomas del examen. Pregunta a tu maestro de educación vial o a la División de Vehículos Motorizados de Montana antes del día del examen. Pregunta también qué documentos llevar y cuánto cuesta la licencia de aprendiz.</p><p>Sigue repasando señales y reglas en la página del <a href=\"/es/montana/\">examen de manejo de Montana</a> mientras sumas tus horas.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Puede un joven de 14 años sacar la licencia de aprendiz en Montana?", "a": "Sí a partir de los 14 años y medio, si completó o está cursando con éxito un curso aprobado de educación vial y aprueba el examen teórico y el de la vista."},
+      {"q": "¿Cuánto tiempo hay que tener la licencia de aprendiz?", "a": "Un menor de 18 debe tener la licencia de aprendiz o el permiso de educación vial al menos 6 meses antes de sacar la licencia de conducir."},
+      {"q": "¿Quién puede ir al lado de un adolescente con licencia de aprendiz?", "a": "Su padre, madre o tutor legal, o, con el permiso de ellos, un conductor con licencia de 18 años o más."},
+      {"q": "¿Un conductor adolescente nuevo puede manejar a medianoche?", "a": "No de las 11 p.m. a las 5 a.m. mientras apliquen los límites del primer año, salvo que haya una excepción, como ir acompañado de un conductor con licencia de 18 o más, o ir o volver del trabajo. Los límites terminan 1 año después de emitida la licencia o a los 18 años, lo que ocurra primero."}
+    ],
+    "sources": [
+      {"name": "Oficina de Instrucción Pública de Montana: educación vial (en inglés)", "url": "https://opi.mt.gov/Educator-Effectiveness/Driver-Education/index"},
+      {"name": "Código de Montana 61-5-106: licencias de aprendiz y permisos (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0060/0610-0050-0010-0060.html"},
+      {"name": "Código de Montana 61-5-108: solicitud de menores (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0080/0610-0050-0010-0080.html"},
+      {"name": "Código de Montana 61-5-110: examen (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0100/0610-0050-0010-0100.html"},
+      {"name": "Código de Montana 61-5-132: requisitos para menores (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0320/0610-0050-0010-0320.html"},
+      {"name": "Código de Montana 61-5-133: restricciones para menores (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0330/0610-0050-0010-0330.html"},
+      {"name": "Código de Montana 61-5-134: sanciones (en inglés)", "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0050/part_0010/section_0340/0610-0050-0010-0340.html"}
+    ]
+  }
+}
