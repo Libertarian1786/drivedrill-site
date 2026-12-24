@@ -129,6 +129,7 @@ fbq('track', 'PageView');
 <main>
   <!-- Owner 2026-12-14 (brief): Meta ads -> this page -> the app. What you get, one plan, pay.
        Owner 2026-12-14 ("Just do the 9.99 pass no trial per week"; "Renews weekly"): one plan, $9.99 a week, no free trial.
+       Owner 2026-12-24 ("yes update the website"): $29.99 a week, matching the app. Still no free trial here.
        Owner 2026-12-14 ("Why do we havea continue button? on the paywall it should be one click"): the payment form is
        on the page itself, no button in front of it.
        Owner 2026-12-14 ("the state and date of test on the paywall makes no sense also the pay wall looks scammy"):
@@ -237,7 +238,7 @@ fbq('track', 'PageView');
     </ul>
     <!-- the payment form itself (plan name, price, total, card or wallet, pay button) is drawn in here -->
     <!-- Owner 2026-12-14 ("normalize the price to $9.99 USD per week no free trial"): the price reads the same everywhere on this page. -->
-    <p class="deal"><b><span id="price4">$9.99 USD</span> por semana</b> · Sin prueba gratis</p>
+    <p class="deal"><b><span id="price4">$29.99 USD</span> por semana</b> · Sin prueba gratis</p>
     <div id="checkout" aria-label="Pago"><p class="loading" id="pay-loading">Cargando el pago…</p></div>
   </section>
 
@@ -317,7 +318,7 @@ fbq('track', 'PageView');
 
 <div class="bar" id="bar" hidden>
   <div class="in">
-    <div class="what">Acceso completo<small><span id="price3">$9.99 USD</span> por semana</small></div>
+    <div class="what">Acceso completo<small><span id="price3">$29.99 USD</span> por semana</small></div>
     <button type="button" id="bar-pay">Pagar ahora</button>
   </div>
 </div>
@@ -527,8 +528,8 @@ fbq('track', 'PageView');
     } catch (e) {}
   })();
   var KEY = "rcb_chHJVMMmadPkRqRMerGIPfUTTSKZ";          // RevenueCat Web Billing public key for "DriveDrill Web" (public by design)
-  var OFFERING = "car_web_meta";                         // one package: $9.99 a week, no trial
-  var PRODUCT = "car_weekly_web_999_nt";
+  var OFFERING = "car_web_meta";                         // one package: $29.99 a week, no trial
+  var PRODUCT = "car_weekly_web_2999_nt";
   var EVENTS = "https://drivedrill-web-events.fly.dev/purchase";   // our server: checks the purchase with RevenueCat, then tells Meta (Conversions API)
   var TEST_CODE = "";                                    // only the local test copy sets a Meta test code
 
@@ -545,8 +546,8 @@ fbq('track', 'PageView');
   var q = new URLSearchParams(location.search);
   if (q.get("fbclid") && !kept("dd_fbc")) keep("dd_fbc", "fb.1." + Date.now() + "." + q.get("fbclid"));
 
-  var item = { content_ids: [PRODUCT], content_type: "product", value: 9.99, currency: "USD" };
-  tt("ViewContent", { content_id: PRODUCT, content_type: "product", value: 9.99, currency: "USD" });
+  var item = { content_ids: [PRODUCT], content_type: "product", value: 29.99, currency: "USD" };
+  tt("ViewContent", { content_id: PRODUCT, content_type: "product", value: 29.99, currency: "USD" });
   fb("ViewContent", item);
 
   // --- payment -----------------------------------------------------------------------------------------------------
