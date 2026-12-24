@@ -20,7 +20,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30661,
+    "ratings": 30662,
     "stars": 4.5,
     "us": false
    },
@@ -60,7 +60,7 @@
     "name": "DMV: Practice Test Before Exam",
     "subtitle": "Prepare for Driver Permit Test",
     "icon": "/img/live/6757428581.png",
-    "ratings": 573,
+    "ratings": 575,
     "stars": 4.5,
     "us": false
    },
@@ -137,7 +137,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30661,
+    "ratings": 30662,
     "stars": 4.5,
     "us": false
    },
@@ -167,7 +167,7 @@
     "name": "2027 DMV Permit Practice Test",
     "subtitle": "Drivers License Written Exam",
     "icon": "/img/live/1497421016.png",
-    "ratings": 139824,
+    "ratings": 139838,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-23T23:20:03+00:00",
- "checkedEpoch": 1798068003
+ "checkedAt": "2026-12-24T00:20:03+00:00",
+ "checkedEpoch": 1798071603
 }
