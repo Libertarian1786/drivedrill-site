@@ -1,0 +1,105 @@
+{
+  "slug_en": "wyoming-learners-permit-age-documents-rules",
+  "slug_es": "wyoming-permiso-de-aprendizaje-edad-documentos-reglas",
+  "states": ["WY"],
+  "added": "2026-12-24",
+  "checked": "2026-12-24",
+  "main_phrase": "Wyoming permit practice test",
+  "search_phrases": ["Wyoming permit practice test", "learner's permit", "written test", "driving skills test", "examen de manejo de Wyoming"],
+  "en": {
+    "title": "Wyoming Permit Practice Test: Age, Documents, Rules",
+    "description": "Wyoming learner's permit: usual ages, documents to bring, who must ride with you, the 10-day wait and the 50 hours needed for an intermediate permit.",
+    "h1": "Wyoming permit practice test and learner's permit rules",
+    "intro": "A Wyoming permit practice test helps you get ready for the written test you pass to get a learner's permit. WYDOT says a regular permit is generally issued to teens 15 to 16 years old, and you also need a vision screening when you apply.",
+    "sections": [
+      {
+        "h2": "Who can get a permit",
+        "body": "<p>WYDOT, the Wyoming Department of Transportation, says a regular permit is generally issued to a minor 15 to 16 years of age. It can also be issued to anyone older who is learning to drive.</p><p>You must pass the written exam and a vision screening when you apply. If you are under 18, a parent or legal guardian must sign the application.</p><p>There is also a restricted permit for ages 14 and 15, sometimes called a hardship permit. It is only for certain needs, covered below.</p><p>Start reviewing with our <a href=\"/practice/wyoming/\">Wyoming permit practice test</a>.</p>"
+      },
+      {
+        "h2": "The permit test: what WYDOT says",
+        "body": "<ul><li>Wyoming gives its tests in English only. A person who does not speak English may use an interpreter for a non-commercial written test.</li><li>If reading is hard for you, you can choose to hear the questions through an automated phone system when the test is set up at the station.</li><li>If you fail, you may take the same test only twice in one day.</li></ul><p>The WYDOT web pages used for this guide do not give the number of questions or the passing score. Study the Wyoming driver license manual from WYDOT, and ask Driver Services if you need those numbers before you go.</p>"
+      },
+      {
+        "h2": "Documents to bring",
+        "body": "<p>This is WYDOT's list for U.S. citizens who have not shown these documents before.</p><ul><li><strong>Legal presence, one document:</strong> for example a state certified birth certificate (not a hospital certificate) or a valid U.S. passport or passport card.</li><li><strong>Identity, one document:</strong> for example a certified birth certificate, a passport, a state ID card or another government issued ID.</li><li><strong>Residency, two documents:</strong> they show your name and physical address, are no more than 45 days old and do not come from the same source. A report card, a transcript or a school district letter is on the list. For a minor, a parent or guardian may provide the proof.</li><li><strong>Social Security:</strong> the number is required on the application. Showing proof of it is recommended but not required.</li><li><strong>Name change:</strong> if your current full name is different from your documents, bring the legal papers that connect the names.</li></ul><p>Legal presence papers must be originals or copies certified by the agency that issued them. Photocopies, notarized documents and online printouts are not accepted for them.</p>"
+      },
+      {
+        "h2": "Fees",
+        "body": "<p>WYDOT's questions page lists $45 for a new \"Class C or Permit\" and $25 for a \"Restricted License or Permit\". It does not list a regular permit for learners on its own line, so confirm the amount before you go.</p><p>The page says payment can be by check, money order or cash. Some stations also take credit or debit cards for an added fee. Fees change, so check the WYDOT page first.</p>"
+      },
+      {
+        "h2": "Driving with the permit",
+        "body": "<p>With a regular permit, a person over 18 must sit in the front passenger seat. That person needs a valid license at least equal to the class of vehicle you are driving.</p><p>The permit is valid for one year and can be renewed as many times as needed. You must hold it at least 10 days before you may apply for more driving privileges.</p>"
+      },
+      {
+        "h2": "Next step: the intermediate permit at 16",
+        "body": "<p>For an intermediate permit, you need to:</p><ul><li>Be 16 years old.</li><li>Have held your permit at least 10 days.</li><li>Have 50 hours of actual driving, including 10 hours at night.</li><li>Pass a driving skills test and a vision screening.</li><li>Have a parent or guardian sign the application.</li></ul><p>With it, you may drive from 5 a.m. to 11 p.m., and carry no more than one passenger under 18 who is not immediate family. Everyone wears a seat belt. These limits do not apply when the front passenger is 18 or older with a full license. For driving outside the 5 a.m. to 11 p.m. hours only, there are also exceptions for medical need, work, school, organized youth sports and religious activities, most of which need a signed form in the vehicle.</p><p>WYDOT says the intermediate permit is held for at least six months or until you turn 17. After six months with it and an approved driver education course, you may apply for full driving privileges. A person under 17 who has not completed driver education is not eligible for them.</p>"
+      },
+      {
+        "h2": "The hardship permit at 14 or 15",
+        "body": "<p>Reasons that may qualify include living more than 5 miles from school, or having a regular job of at least 10 hours a week more than 5 miles from home. Working in a parent's business where a license is needed is another. The Wyoming Highway Patrol handles the application by mail, and approval can take up to 6 weeks.</p><p>The restricted permit is issued for 60 days and must be held at least 10 days before you apply for the restricted license. A licensed adult 18 or older rides with you on the permit. Driving is limited to 5 a.m. to 8 p.m. and within 50 miles of home.</p><p>Whichever permit you are after, you can review signs and rules on the <a href=\"/practice/wyoming/\">Wyoming permit practice test</a> page. It is independent practice, not the state's exam.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "How old do you have to be to get a permit in Wyoming?", "a": "WYDOT says a regular permit is generally issued at 15 to 16. A restricted permit for special needs is for ages 14 and 15."},
+      {"q": "Can I take the Wyoming permit test in Spanish?", "a": "No. WYDOT says tests are given in English only. An interpreter may be used for a non-commercial written test."},
+      {"q": "How long do you have to hold a Wyoming permit?", "a": "At least 10 days. You also need to be 16 and have 50 driving hours, 10 of them at night, for an intermediate permit."},
+      {"q": "Can a Wyoming teen with an intermediate permit drive after 11 p.m.?", "a": "Not unless an exception applies. The limit does not apply when a fully licensed person 18 or older sits in the front passenger seat."}
+    ],
+    "sources": [
+      {"name": "WYDOT: Learner permits", "url": "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"},
+      {"name": "WYDOT: Testing", "url": "https://www.dot.state.wy.us/home/driver_license_records/driver-license/testing.html"},
+      {"name": "WYDOT: Documents required for U.S. citizens", "url": "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Driver_Services/Forms/Documents%20Required%20US%2020250922.pdf"},
+      {"name": "WYDOT: Driver Services frequently asked questions", "url": "https://www.dot.state.wy.us/home/driver_license_records/frequently-asked-questions.html"}
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de Wyoming: edad, documentos y reglas",
+    "description": "Permiso de aprendizaje en Wyoming: edades, documentos, quién debe ir contigo, la espera de 10 días y las 50 horas para el permiso intermedio.",
+    "h1": "Examen de manejo de Wyoming y reglas del permiso de aprendizaje",
+    "intro": "La parte escrita del examen de manejo de Wyoming es el examen teórico que debes aprobar para recibir el permiso de aprendizaje. El WYDOT dice que el permiso regular se da en general a jóvenes de 15 a 16 años, y al solicitarlo también pasas un examen de la vista.",
+    "sections": [
+      {
+        "h2": "Quién puede sacar el permiso de aprendizaje",
+        "body": "<p>El Departamento de Transporte de Wyoming (WYDOT) dice que el permiso de aprendizaje regular se da en general a menores de 15 a 16 años. También se puede dar a cualquier persona mayor que esté aprendiendo a manejar.</p><p>Al solicitarlo debes aprobar el examen escrito y el examen de la vista. Si eres menor de 18, tu padre, madre o tutor legal debe firmar la solicitud.</p><p>También existe un permiso restringido para los 14 y 15 años, a veces llamado permiso por necesidad (\"hardship permit\"). Es solo para ciertos casos, que se explican más abajo.</p><p>Empieza a repasar en nuestra página del <a href=\"/es/wyoming/\">examen de manejo de Wyoming</a>.</p>"
+      },
+      {
+        "h2": "El examen teórico: lo que dice el WYDOT",
+        "body": "<ul><li>Wyoming da sus exámenes solo en inglés. Quien no habla inglés puede usar un intérprete en un examen escrito no comercial.</li><li>Si te cuesta leer, puedes elegir escuchar las preguntas por un sistema telefónico automático cuando se prepara el examen en la estación.</li><li>Si no apruebas, puedes presentar el mismo examen escrito solo dos veces en un día.</li></ul><p>Las páginas del WYDOT usadas para esta guía no dan el número de preguntas ni el puntaje para aprobar. Estudia el manual de licencia de conducir de Wyoming del WYDOT y pregunta a la oficina de licencias (\"Driver Services\") si necesitas esas cifras antes de ir.</p>"
+      },
+      {
+        "h2": "Documentos que debes llevar",
+        "body": "<p>Esta es la lista del WYDOT para ciudadanos estadounidenses que no han presentado antes estos documentos.</p><ul><li><strong>Presencia legal, un documento:</strong> por ejemplo, un acta de nacimiento certificada por el estado (no el certificado del hospital) o un pasaporte o tarjeta de pasaporte de EE. UU. vigente.</li><li><strong>Identidad, un documento:</strong> por ejemplo, un acta de nacimiento certificada, un pasaporte, una identificación estatal u otra identificación emitida por el gobierno.</li><li><strong>Residencia, dos documentos:</strong> muestran tu nombre y dirección física, no tienen más de 45 días y no vienen de la misma fuente. La boleta de calificaciones, el historial escolar o una carta del distrito escolar están en la lista. Si eres menor, tu padre, madre o tutor puede presentar la prueba.</li><li><strong>Seguro Social:</strong> el número es obligatorio en la solicitud. Mostrar un comprobante se recomienda, pero no es obligatorio.</li><li><strong>Cambio de nombre:</strong> si tu nombre completo actual no coincide con tus documentos, lleva los papeles legales que unan los dos nombres.</li></ul><p>Los documentos de presencia legal deben ser originales o copias certificadas por la agencia que los emitió. Para ellos no se aceptan fotocopias, documentos notariados ni impresiones de internet.</p>"
+      },
+      {
+        "h2": "Costos",
+        "body": "<p>La página de preguntas frecuentes del WYDOT indica $45 por un trámite nuevo de licencia Clase C o permiso (\"Class C or Permit\") y $25 por uno de licencia o permiso restringido (\"Restricted License or Permit\"). No muestra el permiso de aprendizaje regular en una línea aparte, así que confirma la cantidad antes de ir.</p><p>La página dice que se puede pagar con cheque, giro postal o efectivo. Algunas estaciones también aceptan tarjeta de crédito o débito con un cargo adicional. Las tarifas cambian, así que revisa primero la página del WYDOT.</p>"
+      },
+      {
+        "h2": "Cómo manejar con el permiso",
+        "body": "<p>Con el permiso regular, una persona mayor de 18 debe ir sentada en el asiento delantero del pasajero. Esa persona necesita una licencia válida por lo menos equivalente a la clase del vehículo que manejas.</p><p>El permiso vale un año y se puede renovar las veces que haga falta. Debes tenerlo al menos 10 días antes de poder solicitar más privilegios para manejar.</p>"
+      },
+      {
+        "h2": "Siguiente paso: el permiso intermedio a los 16",
+        "body": "<p>Para el permiso intermedio necesitas:</p><ul><li>Tener 16 años.</li><li>Haber tenido el permiso de aprendizaje al menos 10 días.</li><li>Tener 50 horas reales de manejo, 10 de ellas de noche.</li><li>Aprobar un examen práctico de manejo y un examen de la vista.</li><li>Que tu padre, madre o tutor firme la solicitud.</li></ul><p>Con él puedes manejar de las 5 a.m. a las 11 p.m. y llevar como máximo un pasajero menor de 18 que no sea de tu familia inmediata. Todos usan cinturón. Estos límites no aplican cuando en el asiento delantero va una persona de 18 años o más con licencia completa. Solo para manejar fuera del horario de 5 a.m. a 11 p.m., también hay excepciones por necesidad médica, trabajo, escuela, deporte juvenil organizado y actividades religiosas, casi todas con un formulario firmado que se lleva en el vehículo.</p><p>El WYDOT dice que el permiso intermedio se tiene al menos seis meses o hasta que cumplas 17. Después de seis meses con él y un curso aprobado de educación vial, puedes solicitar los privilegios completos. Un menor de 17 que no ha terminado el curso no puede recibirlos.</p>"
+      },
+      {
+        "h2": "El permiso por necesidad a los 14 o 15",
+        "body": "<p>Entre las razones que pueden calificar están vivir a más de 5 millas de la escuela o tener un empleo regular de al menos 10 horas por semana a más de 5 millas de casa. Otra es trabajar en el negocio de tus padres si se necesita licencia. La Patrulla de Caminos de Wyoming tramita la solicitud por correo, y la aprobación puede tardar hasta 6 semanas.</p><p>El permiso restringido se emite por 60 días y debes tenerlo al menos 10 días antes de pedir la licencia restringida. Con el permiso, te acompaña un adulto de 18 años o más con licencia. Se maneja solo de las 5 a.m. a las 8 p.m. y a no más de 50 millas de casa.</p><p>Sea cual sea tu permiso, puedes repasar señales y reglas en la página del <a href=\"/es/wyoming/\">examen de manejo de Wyoming</a>. Es práctica independiente, no el examen del estado.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Qué edad se necesita para el permiso de aprendizaje en Wyoming?", "a": "El WYDOT dice que el permiso regular se da en general de los 15 a los 16 años. El permiso restringido para casos especiales es para los 14 y 15."},
+      {"q": "¿Puedo presentar el examen del permiso de Wyoming en español?", "a": "No. El WYDOT dice que los exámenes se dan solo en inglés. Se puede usar un intérprete en un examen escrito no comercial."},
+      {"q": "¿Cuánto tiempo hay que tener el permiso de aprendizaje?", "a": "Al menos 10 días. Para el permiso intermedio también necesitas tener 16 años y 50 horas de manejo, 10 de ellas de noche."},
+      {"q": "¿Puede un joven con permiso intermedio manejar después de las 11 p.m.?", "a": "No, salvo que haya una excepción. El límite no aplica si en el asiento delantero va una persona de 18 años o más con licencia completa."}
+    ],
+    "sources": [
+      {"name": "WYDOT: permisos de aprendizaje (en inglés)", "url": "https://www.dot.state.wy.us/home/driver_license_records/driver-license/learner-permits.html"},
+      {"name": "WYDOT: exámenes (en inglés)", "url": "https://www.dot.state.wy.us/home/driver_license_records/driver-license/testing.html"},
+      {"name": "WYDOT: documentos para ciudadanos estadounidenses (en inglés)", "url": "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Driver_Services/Forms/Documents%20Required%20US%2020250922.pdf"},
+      {"name": "WYDOT: preguntas frecuentes de licencias (en inglés)", "url": "https://www.dot.state.wy.us/home/driver_license_records/frequently-asked-questions.html"}
+    ]
+  }
+}
