@@ -1,0 +1,101 @@
+{
+  "slug_en": "dc-learner-permit-test-age-retakes-rules",
+  "slug_es": "examen-permiso-de-aprendizaje-dc-edad-reglas",
+  "states": ["DC"],
+  "added": "2026-12-25",
+  "checked": "2026-12-25",
+  "main_phrase": "DC permit practice test",
+  "search_phrases": ["DC permit practice test", "permit test", "learner's permit", "examen de manejo de DC", "examen del DMV en español", "licencia de conducir"],
+  "en": {
+    "title": "DC Permit Practice Test: Age, Retakes, Permit Rules",
+    "description": "DC learner permit: minimum age, knowledge test languages and retakes, fees, documents, who must ride with you and the steps to a provisional license.",
+    "h1": "DC permit practice test and learner permit rules",
+    "intro": "A DC permit practice test helps you study for the knowledge test you must pass for a learner permit, which you can get from age 16. If you fail, DC DMV says you wait three full calendar days before you try again.",
+    "sections": [
+      {
+        "h2": "Age and the knowledge test",
+        "body": "<p>You must be at least 16 to get a DC learner permit. You need to pass a vision screening and the knowledge test, and bring the required documents.</p><ul><li><strong>Time limit:</strong> 75 minutes for the GRAD (ages 16 to 20) or learner permit test, and 60 minutes for the standard non-commercial test. Going over is a fail.</li><li><strong>Languages:</strong> DC DMV offers the test in many languages, including English and Spanish. Audio assisted tests are also available.</li><li><strong>Where:</strong> at DC DMV service centers, first come, first served. There are also virtual and test proctoring center options that need an appointment.</li></ul><p>To study for your permit test, read the DC DMV driver manual, then check yourself with our <a href=\"/practice/district-of-columbia/\">DC permit practice test</a>. The DC DMV pages used here do not give the number of questions or the passing score.</p>"
+      },
+      {
+        "h2": "Retakes and the 14-day deadline",
+        "body": "<p>After a failed test, you may try again after waiting three full calendar days. After six failures within 12 months, you cannot take a seventh test until 12 months after the first failure. Cheating counts as a fail and brings a 60-day wait.</p><p>Passing is not the last step. You must visit a DC DMV service center within 14 business days and show your eligibility documents. If you miss that window, the result is not honored and you must test again.</p>"
+      },
+      {
+        "h2": "Documents to bring",
+        "body": "<p>DC DMV's REAL ID learner permit page asks for:</p><ul><li>Proof of identity and age (at least 16).</li><li>Two documents that show you live in DC.</li><li>Proof of your Social Security number.</li><li>Proof of parental approval if you are 16 or 17.</li><li>The application form.</li></ul><p>DC DMV says it will not accept documents that are not on its list, so check the page before you go. Applicants without a valid Social Security number may qualify for a different kind of permit, called Limited Purpose. You may also be refused a permit if you owe certain District debts or unpaid out-of-state traffic fines.</p>"
+      },
+      {
+        "h2": "Fees",
+        "body": "<p>DC DMV's fee table lists $20 for a learner permit. The knowledge test is $10 at a service center, $39.95 at a test proctoring center and $49.95 for the virtual test. You pay the test fee whether you pass or fail. Fees change, so check the DC DMV page first.</p><p>A REAL ID learner permit is valid for two years for U.S. citizens and cannot be renewed.</p>"
+      },
+      {
+        "h2": "Rules for driving with the permit",
+        "body": "<ul><li>You may drive only between 6 a.m. and 9 p.m.</li><li>A driver 21 or older with a valid license must sit in the seat beside you and wear a seat belt.</li><li>You may not use the permit to drive for pay.</li></ul><p>Breaking permit restrictions can lead to a suspension. DC law sets 30 days for a first offense, with longer periods after that.</p>"
+      },
+      {
+        "h2": "Next steps: provisional and full license",
+        "body": "<p>Drivers under 21 who get a learner permit are placed in the GRAD program. To apply for a provisional license, DC law requires all of these:</p><ul><li>Be at least 16 and a half.</li><li>Have had the learner permit for at least 6 months.</li><li>Have 40 hours of driving experience, certified by a licensed driver 21 or older who rode with you.</li><li>Have no offense that can bring points in the last 6 months.</li></ul><p>You must also pass the road skills test. DC DMV's GRAD page says you earn a provisional license after you complete the permit phase and pass that test. If you turn 21 while you hold a learner permit, the page says you may schedule a road test appointment right away, without the driving certification form or the six-month wait.</p><p>Before a full license, the law requires at least 6 months with the provisional license, 10 hours of night driving and 12 months in a row without a points offense.</p><p>Use the <a href=\"/practice/district-of-columbia/\">DC permit practice test</a> to review signs and rules. It is independent practice, not the DC DMV exam.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "How old do you have to be to get a learner's permit in DC?", "a": "At least 16. If you are 16 or 17, you also need proof of parental approval."},
+      {"q": "Can I take the DC knowledge test in Spanish?", "a": "Yes. DC DMV lists Spanish among the languages for the knowledge test."},
+      {"q": "How soon can I retake the DC knowledge test?", "a": "After waiting three full calendar days. There is also a limit of six failures within 12 months."},
+      {"q": "Who has to be in the car with a DC learner permit?", "a": "A licensed driver 21 or older, sitting beside you and wearing a seat belt. Driving is limited to 6 a.m. to 9 p.m."}
+    ],
+    "sources": [
+      {"name": "DC DMV: Knowledge Test", "url": "https://dmv.dc.gov/service/knowledge-test"},
+      {"name": "DC DMV: Obtain a REAL ID Learner Permit", "url": "https://dmv.dc.gov/node/1119166"},
+      {"name": "DC DMV: Learner permits and provisional licenses", "url": "https://dmv.dc.gov/service/learner-permits-and-provisional-licenses"},
+      {"name": "DC DMV: GRAD License Program", "url": "https://dmv.dc.gov/node/1119181"},
+      {"name": "DC DMV: Driver License Fees", "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"},
+      {"name": "DC Code 50-1401.01: Driver permits", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/50-1401.01"}
+    ]
+  },
+  "es": {
+    "title": "Examen de manejo de DC: edad, reintentos y reglas",
+    "description": "Permiso de aprendizaje en DC: edad mínima, idiomas y reintentos del examen teórico, costos, documentos, acompañante y pasos a la licencia provisional.",
+    "h1": "Examen de manejo de DC y reglas del permiso de aprendizaje",
+    "intro": "La parte escrita del examen de manejo de DC es el examen teórico que debes aprobar para recibir el permiso de aprendizaje, que puedes sacar desde los 16 años. Si no apruebas, el DMV de DC dice que debes esperar tres días naturales completos antes de intentarlo otra vez.",
+    "sections": [
+      {
+        "h2": "Edad y examen teórico",
+        "body": "<p>Debes tener al menos 16 años para sacar el permiso de aprendizaje en el Distrito de Columbia. Necesitas aprobar el examen de la vista y el examen teórico, y llevar los documentos requeridos.</p><ul><li><strong>Tiempo límite:</strong> 75 minutos para el examen del programa GRAD (de 16 a 20 años) o del permiso de aprendizaje, y 60 minutos para el examen estándar no comercial. Pasarte del tiempo cuenta como reprobado.</li><li><strong>Idiomas:</strong> el DMV de DC ofrece el examen en muchos idiomas, entre ellos inglés y español. También hay exámenes con audio.</li><li><strong>Dónde:</strong> en los centros de servicio del DMV de DC, por orden de llegada. También hay opciones virtual y en un centro supervisado de exámenes, que requieren cita.</li></ul><p>Estudia con el manual del conductor del DMV de DC y luego ponte a prueba en nuestra página del <a href=\"/es/district-of-columbia/\">examen de manejo de DC</a>. Las páginas del DMV usadas aquí no dan el número de preguntas ni el puntaje para aprobar.</p>"
+      },
+      {
+        "h2": "Reintentos y el plazo de 14 días",
+        "body": "<p>Si repruebas, puedes intentarlo otra vez después de esperar tres días naturales completos. Con seis reprobados dentro de 12 meses, no puedes presentar el séptimo hasta que pasen 12 meses desde el primero. Hacer trampa cuenta como reprobado y obliga a esperar 60 días.</p><p>Aprobar no es el último paso. Debes ir a un centro de servicio del DMV de DC dentro de 14 días hábiles y mostrar tus documentos. Si se te pasa el plazo, el resultado no vale y tienes que presentar el examen de nuevo.</p>"
+      },
+      {
+        "h2": "Documentos que debes llevar",
+        "body": "<p>La página del permiso de aprendizaje REAL ID del DMV de DC pide:</p><ul><li>Prueba de identidad y edad (al menos 16 años).</li><li>Dos documentos que demuestren que vives en DC.</li><li>Comprobante de tu número de Seguro Social.</li><li>Prueba de aprobación de tus padres si tienes 16 o 17.</li><li>El formulario de solicitud.</li></ul><p>El DMV de DC dice que no acepta documentos que no estén en su lista, así que revísala antes de ir. Quien no tiene un número de Seguro Social válido puede calificar para otro tipo de permiso, llamado \"Limited Purpose\" (de propósito limitado). También te pueden negar el permiso si tienes ciertas deudas con el Distrito o multas de tránsito sin pagar de otros estados.</p>"
+      },
+      {
+        "h2": "Costos",
+        "body": "<p>La tabla de tarifas del DMV de DC indica $20 por el permiso de aprendizaje. El examen teórico cuesta $10 en un centro de servicio, $39.95 en un centro supervisado de exámenes y $49.95 en la versión virtual. Pagas el examen apruebes o no. Las tarifas cambian, así que revisa primero la página del DMV.</p><p>El permiso de aprendizaje REAL ID vale dos años para ciudadanos estadounidenses y no se puede renovar.</p>"
+      },
+      {
+        "h2": "Reglas para manejar con el permiso",
+        "body": "<ul><li>Solo puedes manejar entre las 6 a.m. y las 9 p.m.</li><li>Una persona de 21 años o más con licencia de conducir vigente debe ir en el asiento a tu lado y usar cinturón.</li><li>No puedes usar el permiso para manejar por pago.</li></ul><p>No cumplir las restricciones puede causar una suspensión. La ley de DC fija 30 días por la primera infracción, con periodos más largos después.</p>"
+      },
+      {
+        "h2": "Siguientes pasos: licencia provisional y completa",
+        "body": "<p>Los menores de 21 que sacan el permiso de aprendizaje entran en el programa GRAD. Para pedir la licencia provisional, la ley de DC exige todo esto:</p><ul><li>Tener al menos 16 años y medio.</li><li>Haber tenido el permiso al menos 6 meses.</li><li>Tener 40 horas de experiencia de manejo, certificadas por un conductor con licencia de 21 años o más que te haya acompañado.</li><li>No tener en los últimos 6 meses una infracción que pueda dar puntos.</li></ul><p>También debes aprobar el examen práctico de manejo. La página del programa GRAD del DMV de DC dice que obtienes la licencia provisional después de completar la etapa del permiso y aprobar ese examen. Si cumples 21 años mientras tienes el permiso de aprendizaje, la página dice que puedes pedir de inmediato una cita para el examen práctico, sin el formulario de certificación de manejo y sin esperar los seis meses.</p><p>Antes de la licencia completa, la ley pide al menos 6 meses con la provisional, 10 horas de manejo nocturno y 12 meses seguidos sin una infracción con puntos.</p><p>Repasa señales y reglas en la página del <a href=\"/es/district-of-columbia/\">examen de manejo de DC</a>. Es práctica independiente, no el examen del DMV de DC.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Qué edad necesito para el permiso de aprendizaje en DC?", "a": "Al menos 16 años. Si tienes 16 o 17, también necesitas prueba de aprobación de tus padres."},
+      {"q": "¿Puedo presentar el examen del DMV en español en DC?", "a": "Sí. El DMV de DC incluye el español entre los idiomas del examen teórico."},
+      {"q": "¿Cuándo puedo repetir el examen si repruebo?", "a": "Después de esperar tres días naturales completos. También hay un límite de seis reprobados en 12 meses."},
+      {"q": "¿Quién debe ir conmigo con el permiso de aprendizaje?", "a": "Un conductor con licencia de 21 años o más, sentado a tu lado y con cinturón. Solo puedes manejar de 6 a.m. a 9 p.m."}
+    ],
+    "sources": [
+      {"name": "DMV de DC: examen teórico (en inglés)", "url": "https://dmv.dc.gov/service/knowledge-test"},
+      {"name": "DMV de DC: permiso de aprendizaje REAL ID (en inglés)", "url": "https://dmv.dc.gov/node/1119166"},
+      {"name": "DMV de DC: permisos de aprendizaje y licencias provisionales (en inglés)", "url": "https://dmv.dc.gov/service/learner-permits-and-provisional-licenses"},
+      {"name": "DMV de DC: programa de licencia GRAD (en inglés)", "url": "https://dmv.dc.gov/node/1119181"},
+      {"name": "DMV de DC: tarifas de licencias (en inglés)", "url": "https://dmv.dc.gov/book/dmv-fees/dmv-fees-6"},
+      {"name": "Código de DC 50-1401.01: permisos para conducir (en inglés)", "url": "https://code.dccouncil.gov/us/dc/council/code/sections/50-1401.01"}
+    ]
+  }
+}

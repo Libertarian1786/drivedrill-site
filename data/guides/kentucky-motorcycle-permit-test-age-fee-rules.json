@@ -1,0 +1,107 @@
+{
+  "slug_en": "kentucky-motorcycle-permit-test-age-fee-rules",
+  "slug_es": "kentucky-permiso-de-motocicleta-examen-edad-costo-reglas",
+  "states": ["KY"],
+  "added": "2026-12-25",
+  "checked": "2026-12-25",
+  "main_phrase": "Kentucky motorcycle permit test",
+  "search_phrases": ["Kentucky motorcycle permit test", "motorcycle license","Kentucky permit practice test", "examen teórico de motocicleta de Kentucky", "licencia de conducir", "examen práctico de manejo"],
+  "en": {
+    "title": "Kentucky Motorcycle Permit Test: Age, Fee, Rules",
+    "description": "Who can get a Kentucky motorcycle permit, where the written test is given, how long to hold the permit, what riding rules apply and how a course helps.",
+    "h1": "Kentucky motorcycle permit test: who can take it and what comes next",
+    "intro": "You take the Kentucky motorcycle permit test with the Kentucky State Police, and you must be at least 18 or hold a valid intermediate license. Passing it gets you a motorcycle permit, which you hold for 180 days if you are under 21, or 30 days if you are 21 or older.",
+    "sections": [
+      {
+        "h2": "Who can get a motorcycle permit",
+        "body": "<p>Kentucky law (KRS 186.450) lets two groups apply for a motorcycle instruction permit:</p><ul><li>People who are at least 18.</li><li>People who already have a valid intermediate car license.</li></ul><p>If you are under 18, a parent or legal guardian signs the application. The law also has other signing rules for minors with no parent or guardian, or in state custody.</p><p>The state's motorcycle page on Drive.ky.gov adds a rule for adults. Riders over 18 must hold a car license or a car instruction permit, or pass the car knowledge test in addition to the motorcycle tests.</p><p>You can prepare for the Kentucky motorcycle permit test with our <a href=\"/motorcycle/\">motorcycle practice questions</a> before you schedule.</p>"
+      },
+      {
+        "h2": "Scheduling the written test",
+        "body": "<p>Make an appointment with the Kentucky State Police (KSP) to take the written test. The state's rider safety site, RideSmartKY, says written tests are given only at a KSP testing center. State law also requires a vision test, at or before the time you apply.</p><ul><li><strong>Cost:</strong> Drive.ky.gov lists $15, or $18 for a REAL ID. Fees change, so check before you go.</li><li><strong>Documents:</strong> if you do not have a current Kentucky license or permit, the page lists a birth certificate, Social Security card, proof of residency and proof of any name change.</li><li><strong>Languages:</strong> the KSP page lists Spanish among the written test languages, but says that list is currently for the standard operator test only. Ask KSP about the motorcycle test before you book.</li></ul><p>The pages used for this guide do not give the number of questions or the passing score.</p>"
+      },
+      {
+        "h2": "How long you hold the permit",
+        "body": "<ul><li><strong>Under 21:</strong> at least 180 days.</li><li><strong>21 or older:</strong> at least 30 days.</li></ul><p>A motorcycle permit is good for one year and can be renewed once. Drive.ky.gov says renewal is done at a Driver Licensing Regional Office. It also says that if your permit has been expired for more than one year, you must take the written test again before you apply for a motorcycle license.</p>"
+      },
+      {
+        "h2": "Rules while you ride with a permit",
+        "body": "<ul><li>Carry the permit with you every time you ride.</li><li>Do not carry passengers.</li><li>Wear a helmet, whatever your age.</li><li>Wear approved eye protection.</li><li>If you are under 18, do not ride between midnight and 6 a.m. The law allows good cause, such as an emergency or a school or work activity. Drive.ky.gov also says intermediate license holders cannot drive a car or motorcycle during those hours.</li></ul><p>For riders under 18, the law also says certain violations can delay the next license stage.</p>"
+      },
+      {
+        "h2": "Getting the motorcycle license",
+        "body": "<p>After the holding period, you schedule a skills test with KSP. You show that you can control the motorcycle. If you take that test on a three-wheeled motorcycle, your license is limited to three-wheelers. If you pass on two wheels, you may ride both.</p><p>Drive.ky.gov lists these motorcycle license fees: $21.50 for four years or $43 for eight years, and $24 or $48 with a REAL ID. Combined car and motorcycle licenses have different prices. Check the current amount first.</p>"
+      },
+      {
+        "h2": "The safety course route",
+        "body": "<p>An approved rider training course can change the steps. RideSmartKY says that completing a basic course, called the BRC (or 3WBRC for three wheels), at a site that provides the motorcycle waives both the written and skills tests, with no waiting period. It also describes a separate hybrid method: you take the written test with KSP and then a skills waiver course, and the waiting periods still apply. State law says a person who completes an approved course does not need a motorcycle permit before getting the license.</p><ul><li>The waiver card is good for one year from the last day of class.</li><li>You bring the course paperwork to a Driver Licensing Regional Office.</li><li>Drive.ky.gov says the course is free for students under 18 who have at least an intermediate license.</li><li>If you bring your own bike to a BRC class, it must be under 500cc. You also need at least a motorcycle instruction permit, and the bike needs registration and proof of insurance.</li></ul>"
+      },
+      {
+        "h2": "How to study",
+        "body": "<p>KSP links a motorcycle manual on its driver testing page, so ask them which manual to read before your appointment. For the Kentucky motorcycle permit test, use our <a href=\"/motorcycle/\">motorcycle practice questions</a>, and review signs and road rules with the <a href=\"/practice/kentucky/\">Kentucky permit practice test</a>, which is for car drivers. DriveDrill is independent practice, not the state's exam.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "How old do you have to be for a motorcycle permit in Kentucky?", "a": "At least 18, or you must have a valid intermediate license. Under 18, a parent or legal guardian signs."},
+      {"q": "Can I carry a passenger with a Kentucky motorcycle permit?", "a": "No. Permit holders are not allowed to carry passengers, and they must wear a helmet."},
+      {"q": "Do I need a permit if I take the safety course?", "a": "Not if you complete a basic course (BRC or 3WBRC) at a site that provides the motorcycle. That route also waives the written and skills tests. If you bring your own bike to a BRC class, you need at least a motorcycle instruction permit. The hybrid method still requires the KSP written test and the waiting period."},
+      {"q": "What happens if my motorcycle permit expires?", "a": "It can be renewed once. If it has been expired for more than one year, Drive.ky.gov says you must retake the written test. RideSmartKY says that after the one renewal, you need a BRC or 3WBRC course to get the full endorsement."}
+    ],
+    "sources": [
+      {"name": "Drive.ky.gov: Motorcycle Credentials", "url": "https://drive.ky.gov/Drivers/Pages/Motorcycle%20Credentials.aspx"},
+      {"name": "Kentucky State Police: Driver Testing", "url": "https://kentuckystatepolice.ky.gov/driver-testing"},
+      {"name": "RideSmartKY: Frequently Asked Questions", "url": "https://ride.ky.gov/Pages/Frequently-Asked-Questions.aspx"},
+      {"name": "Kentucky Revised Statutes 186.450: Instruction permits", "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55912"},
+      {"name": "Kentucky Revised Statutes 186.480: Examination of applicants", "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55548"}
+    ]
+  },
+  "es": {
+    "title": "Examen teórico de motocicleta de Kentucky: edad y reglas",
+    "description": "Quién puede sacar el permiso de motocicleta en Kentucky, dónde es el examen, cuánto tiempo se tiene el permiso, las reglas y cómo ayuda un curso.",
+    "h1": "Examen teórico de motocicleta de Kentucky: quién puede presentarlo y qué sigue",
+    "intro": "El examen teórico de motocicleta de Kentucky se presenta con la Policía Estatal de Kentucky, y necesitas tener al menos 18 años o una licencia intermedia vigente. Si lo apruebas recibes el permiso de motocicleta, que debes tener 180 días si eres menor de 21, o 30 días si tienes 21 o más.",
+    "sections": [
+      {
+        "h2": "Quién puede sacar el permiso de motocicleta",
+        "body": "<p>La ley de Kentucky (KRS 186.450) permite pedir el permiso de aprendizaje de motocicleta a dos grupos:</p><ul><li>Personas de al menos 18 años.</li><li>Personas que ya tienen una licencia intermedia de auto vigente.</li></ul><p>Si eres menor de 18, tu padre, madre o tutor legal firma la solicitud. La ley tiene otras reglas de firma para menores sin padre ni tutor, o bajo custodia del estado.</p><p>La página de motocicletas de Drive.ky.gov agrega una regla para adultos. Los mayores de 18 deben tener licencia de auto o permiso de aprendizaje de auto, o aprobar el examen teórico de auto además de los exámenes de motocicleta.</p><p>Puedes prepararte para el examen teórico de motocicleta de Kentucky con nuestras <a href=\"/es/motocicleta/\">preguntas de práctica de motocicleta</a> antes de pedir tu cita.</p>"
+      },
+      {
+        "h2": "Cómo programar el examen escrito",
+        "body": "<p>Haz una cita con la Policía Estatal de Kentucky (KSP, por sus siglas en inglés) para presentar el examen escrito. RideSmartKY, el sitio estatal de seguridad para motociclistas, dice que el examen escrito se da solo en un centro de exámenes de la KSP. La ley estatal también exige un examen de la vista, al momento de solicitar o antes.</p><ul><li><strong>Costo:</strong> Drive.ky.gov indica $15, o $18 para REAL ID. Las tarifas cambian, así que confirma antes de ir.</li><li><strong>Documentos:</strong> si no tienes una licencia o permiso vigente de Kentucky, la página pide acta de nacimiento, tarjeta del Seguro Social, comprobante de residencia y prueba de cualquier cambio de nombre.</li><li><strong>Idiomas:</strong> la página de la KSP incluye el español entre los idiomas del examen escrito, pero dice que esa lista por ahora es solo para el examen de operador estándar. Pregunta a la KSP por el examen de motocicleta antes de tu cita.</li></ul><p>Las páginas usadas para esta guía no dan el número de preguntas ni el puntaje para aprobar.</p>"
+      },
+      {
+        "h2": "Cuánto tiempo debes tener el permiso",
+        "body": "<ul><li><strong>Menor de 21:</strong> al menos 180 días.</li><li><strong>21 años o más:</strong> al menos 30 días.</li></ul><p>El permiso de motocicleta vale un año y se puede renovar una vez. Drive.ky.gov dice que la renovación se hace en una oficina regional de licencias. También dice que si tu permiso lleva más de un año vencido, debes presentar otra vez el examen escrito antes de pedir la licencia de motocicleta.</p>"
+      },
+      {
+        "h2": "Reglas al manejar con el permiso",
+        "body": "<ul><li>Lleva el permiso contigo cada vez que manejes la motocicleta.</li><li>No lleves pasajeros.</li><li>Usa casco, sin importar tu edad.</li><li>Usa protección aprobada para los ojos.</li><li>Si eres menor de 18, no manejes entre la medianoche y las 6 a.m. La ley permite una causa justificada, como una emergencia o una actividad escolar o de trabajo. Drive.ky.gov también dice que quien tiene licencia intermedia no puede manejar auto ni motocicleta a esas horas.</li></ul><p>Para menores de 18, la ley también dice que ciertas infracciones pueden retrasar la siguiente etapa de licencia.</p>"
+      },
+      {
+        "h2": "Cómo obtener la licencia de motocicleta",
+        "body": "<p>Cuando termine el tiempo de espera, programas un examen práctico de manejo con la KSP. Allí demuestras que controlas la motocicleta. Si lo haces en una de tres ruedas, tu licencia de conducir queda limitada a motocicletas de tres ruedas. Si apruebas en dos ruedas, puedes manejar ambas.</p><p>Drive.ky.gov indica estas tarifas de licencia de motocicleta: $21.50 por cuatro años o $43 por ocho, y $24 o $48 con REAL ID. La licencia combinada de auto y motocicleta tiene otros precios. Confirma la cantidad actual antes de ir.</p>"
+      },
+      {
+        "h2": "La opción del curso de seguridad",
+        "body": "<p>Un curso aprobado para motociclistas puede cambiar los pasos. RideSmartKY dice que terminar un curso básico, llamado \"BRC\" (o \"3WBRC\" para tres ruedas), en un lugar que proporciona la motocicleta exime del examen escrito y del práctico, sin tiempo de espera. También describe un método híbrido aparte: presentas el examen escrito con la KSP y luego tomas un curso que exime del examen práctico, y los tiempos de espera se siguen aplicando. La ley estatal dice que quien termina un curso aprobado no necesita sacar el permiso de motocicleta antes de obtener la licencia.</p><ul><li>La tarjeta de exención vale un año desde el último día de clase.</li><li>Llevas los papeles del curso a una oficina regional de licencias.</li><li>Drive.ky.gov dice que el curso es gratis para estudiantes menores de 18 que tengan al menos la licencia intermedia.</li><li>Si llevas tu propia motocicleta a una clase \"BRC\", debe ser de menos de 500cc. Además, necesitas al menos el permiso de aprendizaje de motocicleta, y la motocicleta debe tener registro y comprobante de seguro.</li></ul>"
+      },
+      {
+        "h2": "Cómo estudiar",
+        "body": "<p>La KSP enlaza un manual de motocicleta en su página de exámenes, así que pregunta qué manual leer antes de tu cita. Para el examen teórico de motocicleta de Kentucky, usa nuestras <a href=\"/es/motocicleta/\">preguntas de práctica de motocicleta</a> y repasa señales y reglas en el <a href=\"/es/kentucky/\">examen de manejo de Kentucky</a>, que es para autos. DriveDrill es práctica independiente, no el examen del estado.</p>"
+      }
+    ],
+    "faq": [
+      {"q": "¿Qué edad necesito para el permiso de motocicleta en Kentucky?", "a": "Al menos 18 años, o tener una licencia intermedia vigente. Si eres menor de 18, firma tu padre, madre o tutor legal."},
+      {"q": "¿Puedo llevar un pasajero con el permiso de motocicleta?", "a": "No. Quien tiene el permiso no puede llevar pasajeros y debe usar casco."},
+      {"q": "¿Necesito el permiso si tomo el curso de seguridad?", "a": "No, si terminas un curso básico (\"BRC\" o \"3WBRC\") en un lugar que proporciona la motocicleta. Esa opción también exime del examen escrito y del práctico. Si llevas tu propia motocicleta a una clase \"BRC\", necesitas al menos el permiso de aprendizaje de motocicleta. El método híbrido sí exige el examen escrito de la KSP y el tiempo de espera."},
+      {"q": "¿Qué pasa si mi permiso de motocicleta se vence?", "a": "Se puede renovar una vez. Si lleva más de un año vencido, Drive.ky.gov dice que debes repetir el examen escrito. RideSmartKY dice que, después de esa única renovación, necesitas un curso \"BRC\" o \"3WBRC\" para obtener la autorización completa de motocicleta."}
+    ],
+    "sources": [
+      {"name": "Drive.ky.gov: credenciales de motocicleta (en inglés)", "url": "https://drive.ky.gov/Drivers/Pages/Motorcycle%20Credentials.aspx"},
+      {"name": "Policía Estatal de Kentucky: exámenes de manejo (en inglés)", "url": "https://kentuckystatepolice.ky.gov/driver-testing"},
+      {"name": "RideSmartKY: preguntas frecuentes (en inglés)", "url": "https://ride.ky.gov/Pages/Frequently-Asked-Questions.aspx"},
+      {"name": "Leyes de Kentucky, KRS 186.450: permisos de aprendizaje (en inglés)", "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55912"},
+      {"name": "Leyes de Kentucky, KRS 186.480: exámenes de los solicitantes (en inglés)", "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55548"}
+    ]
+  }
+}
