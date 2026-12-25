@@ -36,36 +36,6 @@
    },
    {
     "pos": 4,
-    "id": "444873616",
-    "name": "DMV Driving Permit Test Prep",
-    "subtitle": "Online Drivers Ed Course Hub",
-    "icon": "/img/live/444873616.png",
-    "ratings": 12617,
-    "stars": 4.5,
-    "us": false
-   },
-   {
-    "pos": 5,
-    "id": "6757428581",
-    "name": "DMV: Practice Test Before Exam",
-    "subtitle": "Prepare for Driver Permit Test",
-    "icon": "/img/live/6757428581.png",
-    "ratings": 576,
-    "stars": 4.5,
-    "us": false
-   },
-   {
-    "pos": 6,
-    "id": "1293325206",
-    "name": "DMV Permit & Driving Test Prep",
-    "subtitle": "Car, CDL & Moto by DriverStart",
-    "icon": "/img/live/1293325206.png",
-    "ratings": 8400,
-    "stars": 5,
-    "us": false
-   },
-   {
-    "pos": 7,
     "id": "1469368096",
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
@@ -75,21 +45,51 @@
     "us": false
    },
    {
-    "pos": 8,
-    "id": "1570205914",
-    "name": "DMV 2027 Permit Practice Test",
-    "subtitle": "Driving School for 50 States",
-    "icon": "/img/live/1570205914.png",
-    "ratings": 4173,
+    "pos": 5,
+    "id": "444873616",
+    "name": "DMV Driving Permit Test Prep",
+    "subtitle": "Online Drivers Ed Course Hub",
+    "icon": "/img/live/444873616.png",
+    "ratings": 12617,
     "stars": 4.5,
     "us": false
    },
    {
-    "pos": 9,
+    "pos": 6,
+    "id": "6757428581",
+    "name": "DMV: Practice Test Before Exam",
+    "subtitle": "Prepare for Driver Permit Test",
+    "icon": "/img/live/6757428581.png",
+    "ratings": 576,
+    "stars": 4.5,
+    "us": false
+   },
+   {
+    "pos": 7,
+    "id": "1293325206",
+    "name": "DMV Permit & Driving Test Prep",
+    "subtitle": "Car, CDL & Moto by DriverStart",
+    "icon": "/img/live/1293325206.png",
+    "ratings": 8400,
+    "stars": 5,
+    "us": false
+   },
+   {
+    "pos": 8,
     "id": "6764189214",
+    "name": "DMV Practice Test 2027, Permit",
+    "subtitle": "Drivers Written, Driving Rules",
+    "icon": "/img/live/6764189214.png",
+    "ratings": 55,
+    "stars": 5,
+    "us": false
+   },
+   {
+    "pos": 9,
+    "id": "1570205914",
     "name": "",
     "subtitle": "",
-    "icon": "/img/live/6764189214.png",
+    "icon": "/img/live/1570205914.png",
     "ratings": 0,
     "stars": 0,
     "us": false
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-25T07:35:02+00:00",
- "checkedEpoch": 1798184102
+ "checkedAt": "2026-12-25T08:05:02+00:00",
+ "checkedEpoch": 1798185902
 }
