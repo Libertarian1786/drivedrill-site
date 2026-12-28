@@ -65,10 +65,10 @@ ES_LEGAL = {"/es/privacidad/", "/es/terminos/", "/es/soporte/", "/es/desbloquear
 # of the ten may say "DriveDrill" in its visible text, title or meta tags (the domain in addresses is fine).
 CDL_PREP = {"en": "/cdl-prep/", "es": "/es/cdl-prep/"}
 # 2026-12-08: the DriveDrill Pass Guarantee pages are back (the app is paid again and its plans screen links to them).
-# The two CDL Prep guarantee addresses stay noindex redirect stubs to the CDL Prep home pages, as since 2026-11-26.
-GUARANTEE_STUBS = {"/cdl-prep/guarantee/": "/cdl-prep/", "/es/cdl-prep/garantia/": "/es/cdl-prep/"}  # stub -> its canonical
-CDL_PREP_LEGAL = {"/cdl-prep/privacy/", "/cdl-prep/terms/", "/cdl-prep/support/",
-                  "/es/cdl-prep/privacidad/", "/es/cdl-prep/terminos/", "/es/cdl-prep/soporte/"}
+# 2026-12-28: CDL Prep's two are back too: its live app and App Store page promise the guarantee and link to them.
+GUARANTEE_STUBS = {}  # stub -> its canonical (2026-12-28: CDL Prep's two are full pages again)
+CDL_PREP_LEGAL = {"/cdl-prep/privacy/", "/cdl-prep/terms/", "/cdl-prep/support/", "/cdl-prep/guarantee/",
+                  "/es/cdl-prep/garantia/", "/es/cdl-prep/privacidad/", "/es/cdl-prep/terminos/", "/es/cdl-prep/soporte/"}
 CDL_PREP_PAGES = set(CDL_PREP.values()) | CDL_PREP_LEGAL
 # The Pass Guarantee page in each language, and the one-line note every selling page carries
 # under its first App Store button.

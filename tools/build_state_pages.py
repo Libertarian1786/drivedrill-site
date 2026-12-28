@@ -1254,8 +1254,8 @@ STATIC_PAGES = [
 # 2026-11-11 (owner: "Make everything consistent"): the Spanish twins of the legal pages.
 LEGAL_PAGES = ["/privacy.html", "/terms.html", "/support.html",
                "/es/privacidad/", "/es/terminos/", "/es/soporte/",
-               "/cdl-prep/privacy/", "/cdl-prep/terms/", "/cdl-prep/support/",
-               "/es/cdl-prep/privacidad/", "/es/cdl-prep/terminos/", "/es/cdl-prep/soporte/"]
+               "/cdl-prep/privacy/", "/cdl-prep/terms/", "/cdl-prep/support/", "/cdl-prep/guarantee/",
+               "/es/cdl-prep/garantia/", "/es/cdl-prep/privacidad/", "/es/cdl-prep/terminos/", "/es/cdl-prep/soporte/"]
 
 # Pages whose sitemap entry also lists its hreflang pair (en, es, x-default = en): the same
 # set the page's own <head> declares. tools/check_site.py fails if the two ever disagree.
@@ -1277,7 +1277,8 @@ SITEMAP_HREFLANG = {
     **{page: alternates(en, es) for en, es in (
         ("/cdl-prep/", "/es/cdl-prep/"),
         ("/cdl-prep/privacy/", "/es/cdl-prep/privacidad/"), ("/cdl-prep/terms/", "/es/cdl-prep/terminos/"),
-        ("/cdl-prep/support/", "/es/cdl-prep/soporte/")) for page in (en, es)},
+        ("/cdl-prep/support/", "/es/cdl-prep/soporte/"),
+        ("/cdl-prep/guarantee/", "/es/cdl-prep/garantia/")) for page in (en, es)},
 }
 
 
