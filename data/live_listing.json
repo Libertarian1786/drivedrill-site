@@ -46,6 +46,16 @@
    },
    {
     "pos": 5,
+    "id": "444873616",
+    "name": "DMV Driving Permit Test Prep",
+    "subtitle": "Online Drivers Ed Course Hub",
+    "icon": "/img/live/444873616.png",
+    "ratings": 12617,
+    "stars": 4.5,
+    "us": false
+   },
+   {
+    "pos": 6,
     "id": "1469368096",
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
@@ -55,7 +65,7 @@
     "us": false
    },
    {
-    "pos": 6,
+    "pos": 7,
     "id": "1634978578",
     "name": "DMV Practice Test · 2027",
     "subtitle": "DMV Practice Test · 2027",
@@ -65,41 +75,31 @@
     "us": false
    },
    {
-    "pos": 7,
-    "id": "1570205914",
-    "name": "DMV 2027 Permit Practice Test",
-    "subtitle": "Driving School for 50 States",
-    "icon": "/img/live/1570205914.png",
-    "ratings": 4175,
-    "stars": 4.5,
-    "us": false
-   },
-   {
     "pos": 8,
-    "id": "6740144126",
-    "name": "DMV Practice Test Prep 2027",
-    "subtitle": "Permit License Exam Prep 2027",
-    "icon": "/img/live/6740144126.png",
-    "ratings": 3929,
-    "stars": 4.5,
+    "id": "1293325206",
+    "name": "DMV Permit & Driving Test Prep",
+    "subtitle": "Car, CDL & Moto by DriverStart",
+    "icon": "/img/live/1293325206.png",
+    "ratings": 8403,
+    "stars": 5,
     "us": false
    },
    {
     "pos": 9,
-    "id": "6803260851",
+    "id": "1570205914",
     "name": "",
     "subtitle": "",
-    "icon": "/img/live/6803260851.png",
+    "icon": "/img/live/1570205914.png",
     "ratings": 0,
     "stars": 0,
     "us": false
    },
    {
     "pos": 10,
-    "id": "430216643",
+    "id": "6740144126",
     "name": "",
     "subtitle": "",
-    "icon": "",
+    "icon": "/img/live/6740144126.png",
     "ratings": 0,
     "stars": 0,
     "us": false
@@ -123,16 +123,6 @@
    },
    {
     "pos": 2,
-    "id": "1215870281",
-    "name": "DMV: Practice Test 2027 US",
-    "subtitle": "Driver License Driving Prep",
-    "icon": "/img/live/1215870281.png",
-    "ratings": 30666,
-    "stars": 4.5,
-    "us": false
-   },
-   {
-    "pos": 3,
     "id": "1469368096",
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
@@ -142,7 +132,27 @@
     "us": false
    },
    {
+    "pos": 3,
+    "id": "1215870281",
+    "name": "DMV: Practice Test 2027 US",
+    "subtitle": "Driver License Driving Prep",
+    "icon": "/img/live/1215870281.png",
+    "ratings": 30666,
+    "stars": 4.5,
+    "us": false
+   },
+   {
     "pos": 4,
+    "id": "6803260851",
+    "name": "PermitGo: DMV Test Prep",
+    "subtitle": "DMV Prep Test 2026",
+    "icon": "/img/live/6803260851.png",
+    "ratings": 4,
+    "stars": 3,
+    "us": false
+   },
+   {
+    "pos": 5,
     "id": "6504637703",
     "name": "DMV Prep & Test Practice",
     "subtitle": "Ace Your Permit, License",
@@ -152,23 +162,13 @@
     "us": false
    },
    {
-    "pos": 5,
+    "pos": 6,
     "id": "6788820306",
     "name": "DMV Practice Test: DMV Prep",
     "subtitle": "Drivers Permit Test 2026",
     "icon": "/img/live/6788820306.png",
     "ratings": 136,
     "stars": 5,
-    "us": false
-   },
-   {
-    "pos": 6,
-    "id": "6755137598",
-    "name": "DMV Test Pro - 2026 Permit",
-    "subtitle": "Pass Car/CDL/Moto. All States.",
-    "icon": "/img/live/6755137598.png",
-    "ratings": 202,
-    "stars": 4.5,
     "us": false
    },
    {
@@ -183,16 +183,26 @@
    },
    {
     "pos": 8,
-    "id": "6799376292",
-    "name": "CA DMV Practice Test 2027",
-    "subtitle": "Permit & Driving Test Prep",
-    "icon": "/img/live/6799376292.png",
-    "ratings": 40,
+    "id": "6755137598",
+    "name": "DMV Test Pro - 2026 Permit",
+    "subtitle": "Pass Car/CDL/Moto. All States.",
+    "icon": "/img/live/6755137598.png",
+    "ratings": 202,
     "stars": 4.5,
     "us": false
    },
    {
     "pos": 9,
+    "id": "6799376292",
+    "name": "",
+    "subtitle": "",
+    "icon": "/img/live/6799376292.png",
+    "ratings": 0,
+    "stars": 0,
+    "us": false
+   },
+   {
+    "pos": 10,
     "id": "6449002508",
     "name": "",
     "subtitle": "",
@@ -200,19 +210,9 @@
     "ratings": 0,
     "stars": 0,
     "us": false
-   },
-   {
-    "pos": 10,
-    "id": "1111429423",
-    "name": "",
-    "subtitle": "",
-    "icon": "/img/live/1111429423.png",
-    "ratings": 0,
-    "stars": 0,
-    "us": false
    }
   ]
  },
- "checkedAt": "2026-12-29T07:20:03+00:00",
- "checkedEpoch": 1798528803
+ "checkedAt": "2026-12-29T07:50:02+00:00",
+ "checkedEpoch": 1798530602
 }
