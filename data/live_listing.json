@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 25,
+    "ratings": 26,
     "stars": 5,
     "us": true
    },
@@ -50,7 +50,7 @@
     "name": "DMV Permit & Driving Test Prep",
     "subtitle": "Car, CDL & Moto by DriverStart",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8403,
+    "ratings": 8402,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-29T16:35:03+00:00",
- "checkedEpoch": 1798562103
+ "checkedAt": "2026-12-29T17:35:03+00:00",
+ "checkedEpoch": 1798565703
 }
