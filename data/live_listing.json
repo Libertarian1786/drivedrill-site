@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 24,
+    "ratings": 25,
     "stars": 5,
     "us": true
    },
@@ -20,7 +20,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30665,
+    "ratings": 30666,
     "stars": 4.5,
     "us": false
    },
@@ -40,7 +40,7 @@
     "name": "DMV Driving Permit Test Prep",
     "subtitle": "Online Drivers Ed Course Hub",
     "icon": "/img/live/444873616.png",
-    "ratings": 12618,
+    "ratings": 12617,
     "stars": 4.5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV Permit & Driving Test Prep",
     "subtitle": "Car, CDL & Moto by DriverStart",
     "icon": "/img/live/1293325206.png",
-    "ratings": 8402,
+    "ratings": 8403,
     "stars": 5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV Practice Test Prep 2027",
     "subtitle": "Permit License Exam Prep 2027",
     "icon": "/img/live/6740144126.png",
-    "ratings": 3921,
+    "ratings": 3929,
     "stars": 4.5,
     "us": false
    },
@@ -117,7 +117,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 24,
+    "ratings": 25,
     "stars": 5,
     "us": true
    },
@@ -137,7 +137,7 @@
     "name": "DMV: Practice Test 2026 Permit",
     "subtitle": "Driver License Driving Prep",
     "icon": "/img/live/1215870281.png",
-    "ratings": 30665,
+    "ratings": 30666,
     "stars": 4.5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-29T01:20:03+00:00",
- "checkedEpoch": 1798507203
+ "checkedAt": "2026-12-29T02:20:03+00:00",
+ "checkedEpoch": 1798510803
 }
