@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 25,
+    "ratings": 27,
     "stars": 5,
     "us": true
    },
@@ -50,7 +50,7 @@
     "name": "DMV Practice Test · 2027",
     "subtitle": "DMV Practice Test · 2027",
     "icon": "/img/live/1634978578.png",
-    "ratings": 92,
+    "ratings": 93,
     "stars": 4.5,
     "us": false
    },
@@ -80,7 +80,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6794,
+    "ratings": 6793,
     "stars": 5,
     "us": false
    },
@@ -117,7 +117,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 27,
+    "ratings": 25,
     "stars": 5,
     "us": true
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6793,
+    "ratings": 6794,
     "stars": 5,
     "us": false
    },
@@ -167,7 +167,7 @@
     "name": "DMV Practice Test: DMV Prep",
     "subtitle": "Drivers Permit Test 2026",
     "icon": "/img/live/6788820306.png",
-    "ratings": 139,
+    "ratings": 136,
     "stars": 5,
     "us": false
    },
@@ -177,7 +177,7 @@
     "name": "DMV Practice Test 2027, Permit",
     "subtitle": "Drivers Written, Driving Rules",
     "icon": "/img/live/6764189214.png",
-    "ratings": 58,
+    "ratings": 57,
     "stars": 5,
     "us": false
    },
@@ -187,7 +187,7 @@
     "name": "2027 DMV Permit Practice Test",
     "subtitle": "Drivers License Written Exam",
     "icon": "/img/live/1497421016.png",
-    "ratings": 140045,
+    "ratings": 139966,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-30T17:35:02+00:00",
- "checkedEpoch": 1798652102
+ "checkedAt": "2026-12-30T18:35:02+00:00",
+ "checkedEpoch": 1798655702
 }
