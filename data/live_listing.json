@@ -10,7 +10,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 25,
+    "ratings": 27,
     "stars": 5,
     "us": true
    },
@@ -30,7 +30,7 @@
     "name": "DMV Practice Test 2027, Permit",
     "subtitle": "Drivers Written, Driving Rules",
     "icon": "/img/live/6764189214.png",
-    "ratings": 57,
+    "ratings": 58,
     "stars": 5,
     "us": false
    },
@@ -50,7 +50,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6794,
+    "ratings": 6793,
     "stars": 5,
     "us": false
    },
@@ -70,7 +70,7 @@
     "name": "DMV Practice Test 2027 Permit",
     "subtitle": "Free Written License Exam Prep",
     "icon": "/img/live/1527946091.png",
-    "ratings": 21573,
+    "ratings": 21588,
     "stars": 5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-31T07:35:03+00:00",
- "checkedEpoch": 1798702503
+ "checkedAt": "2026-12-31T08:35:03+00:00",
+ "checkedEpoch": 1798706103
 }
