@@ -117,7 +117,7 @@
     "name": "DMV Practice Test・2027",
     "subtitle": "Permit & Driving Test Prep",
     "icon": "/img/live/6813140105.png",
-    "ratings": 27,
+    "ratings": 25,
     "stars": 5,
     "us": true
    },
@@ -147,7 +147,7 @@
     "name": "DMV Practice Test 2027 by ABC",
     "subtitle": "Driver's License & Permit Exam",
     "icon": "/img/live/1469368096.png",
-    "ratings": 6793,
+    "ratings": 6794,
     "stars": 5,
     "us": false
    },
@@ -167,7 +167,7 @@
     "name": "DMV Practice Test: DMV Prep",
     "subtitle": "Drivers Permit Test 2026",
     "icon": "/img/live/6788820306.png",
-    "ratings": 139,
+    "ratings": 136,
     "stars": 5,
     "us": false
    },
@@ -187,7 +187,7 @@
     "name": "DMV Test Pro - 2026 Permit",
     "subtitle": "Pass Car/CDL/Moto. All States.",
     "icon": "/img/live/6755137598.png",
-    "ratings": 205,
+    "ratings": 202,
     "stars": 4.5,
     "us": false
    },
@@ -213,6 +213,6 @@
    }
   ]
  },
- "checkedAt": "2026-12-31T01:20:02+00:00",
- "checkedEpoch": 1798680002
+ "checkedAt": "2026-12-31T02:20:02+00:00",
+ "checkedEpoch": 1798683602
 }
