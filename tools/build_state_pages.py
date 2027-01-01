@@ -128,7 +128,7 @@ CHOICE_LETTERS = ["A", "B", "C", "D"]
 # The approved copy (owner's decision 2026-10-05). The hand-written pages use the same strings, and
 # tools/check_site.py allows the trial and price strings only in exactly this form.
 PILL_EN = "2026 EDITION"
-TRIAL_EN = "3-Day Free Trial · Cancel Anytime"  # 2026-11-20: the 2.0 store trial pill (was "Weekly plan or pay once")
+TRIAL_EN = "Weekly plan or pay once"  # 2026-11-20: the 2.0 store trial pill (was "Weekly plan or pay once")
 GUARANTEE_NOTE_EN = ('Pass Guarantee: pass your knowledge test or get your money back. '
                      '<a href="/guarantee/">Conditions apply.</a>')
 FOOTER_LINE_EN = "DriveDrill is an independent study app and is not affiliated with any state agency."
@@ -146,6 +146,8 @@ CHECK_SVG = ('<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'
 def trial_html(trial: str) -> str:
     """The trial line as two halves that never break inside: a line break can only fall after the
     dot, so a second line never starts with it (style.css .trial-note .tn)."""
+    if " · " not in trial:
+        return trial
     first, second = trial.split(" · ")
     return f'<span class="tn">{first} ·</span> <span class="tn">{second}</span>'
 

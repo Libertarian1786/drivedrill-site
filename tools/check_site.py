@@ -136,7 +136,8 @@ ALLOWED_COPY = (
     # weekly plan and its trial without an amount; the app and Apple's sheet show the price. Full Access stays $44.99.
     # 2026-12-24 owner ("yes update the website"): car Full Access is $99.99 and the /plan/ weekly is $29.99, matching the app; motorcycle and CDL unchanged.
     # 2027-01-01 owner ("show our current pricing ($29.99 weekly and $99.99 one-time)"): the car weekly row carries its price again.
-    "Weekly $29.99, 3-day free trial · Full Access $99.99 - Paid Once - No Subscription",
+    # 2027-01-01 owner ("If its on our page you can change it as far as it showing the 3 day trial"): no trial on car pages.
+    "Weekly $29.99 · Full Access $99.99 - Paid Once - No Subscription",
     # 2026-11-20 owner: the green trial pill of the 2.0 store picture 1 ("3-Day Free Trial · Cancel Anytime", Spanish in
     # sentence case) + "Also fix the website with the latest marketing": the same line under the hero App Store button.
     "3-Day Free Trial · Cancel Anytime",
@@ -144,7 +145,7 @@ ALLOWED_COPY = (
     "CDL Weekly $9.99, 3-day free trial · CDL Full Access $35.99 - Paid Once - No Subscription",
     # 2026-11-11 owner ("I want moto to be the same as the car pricing wise", "Make everything consistent"): Motorcycle Full Access $44.99.
     "Motorcycle Weekly, 3-day free trial · Motorcycle Full Access $44.99 - Paid Once - No Subscription",
-    "Semanal $29.99, 3 días gratis · Acceso total $99.99 - Pago único - Sin suscripción",
+    "Semanal $29.99 · Acceso total $99.99 - Pago único - Sin suscripción",
     "CDL semanal $9.99, 3 días gratis · Acceso total de CDL $35.99 - Pago único - Sin suscripción",
     "Motocicleta semanal, 3 días gratis · Acceso total de motocicleta $44.99 - Pago único - Sin suscripción",
     # 2026-11-21 (owner approved the CDL Prep pages with these plans): CDL Prep's terms (/cdl-prep/terms/, /es/cdl-prep/terminos/).
