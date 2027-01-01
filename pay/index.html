@@ -179,6 +179,9 @@
   box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".rcb-modal-footer button")) { e.preventDefault(); e.stopImmediatePropagation(); save(); setTimeout(function () { location.reload(); }, 400); } }, true);
   box.addEventListener("submit", function () { how("card"); step("pay_tapped"); }, true);
 
+  // Only after RevenueCat says paid and she sees "done": our server checks the sale and tells Meta once. Nobody waits for it, and no answer changes anything here.
+  function tellMeta() { try { fetch("https://drivedrill-web-events.fly.dev/app-purchase", { method: "POST", body: id, credentials: "omit", referrerPolicy: "no-referrer", keepalive: true }).catch(function () {}); } catch (e) {} }
+
   function open() {
     return rc.getOfferings().then(function (o) {
       var pkg = null;
@@ -192,7 +195,7 @@
   }
   rc.getCustomerInfo().then(function (c) {
     if (c.entitlements.active.premium) return end("done", T.have);
-    return open().then(function () { line.done(); step("paid"); end("done", T.done); });
+    return open().then(function () { line.done(); step("paid"); end("done", T.done); tellMeta(); });
   }).catch(function (e) { window.__err = String(e && (e.message || e)); if (window.console) console.error("pay page", e); step("error"); end("bad", T.bad); });
 })();
 </script>
