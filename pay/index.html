@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>DriveDrill</title>
+<link rel="preload" as="script" fetchpriority="high" href="/vendor/purchases-js-1.80.0.umd.js">
+<link rel="preconnect" href="https://api.revenuecat.com" crossorigin>
+<link rel="preconnect" href="https://js.stripe.com">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<meta name="theme-color" content="#DCEBFA">
+<style>
+  /* Jan 1 2027, owner: yes. Not linked from any page, no-index; works only with an app id in the address. Side B of the Apple-vs-our-page test: the page the app opens when she taps Continue. Look copied from /plan/. */
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #DCEBFA; color: #0B2540; font: 17px/1.42 ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+  .top { max-width: 30rem; margin: 0 auto; display: flex; align-items: center; gap: .6rem; padding: .85rem 1.1rem .4rem; }
+  .top img { border-radius: 9px; } .top b { font-size: 1.15rem; }
+  main { max-width: 30rem; margin: 0 auto; padding: 0 1.1rem 3rem; }
+  .plan { background: #fff; border: 2px solid #12805A; border-radius: 20px; padding: .9rem 1.1rem; margin: .5rem 0 .9rem; display: flex; align-items: center; gap: .8rem; }
+  .plan div { flex: 1; } .plan b { display: block; font-size: 1.15rem; } .plan span { color: #4A6480; font-size: .92rem; }
+  .plan strong { font-size: 1.35rem; white-space: nowrap; }
+  #checkout { background: #fff; border-radius: 22px; overflow: hidden; min-height: 9rem; }
+  #checkout:has(.rcb-ui-container) #loading { display: none; }
+  #checkout .rcb-ui-container { height: auto !important; max-height: none !important; overflow: visible !important; }
+  #checkout #layout-query-container { height: auto !important; overflow: visible !important; container-type: inline-size !important; }
+  /* our own line above already names the plan in her language; the kit's name for it cannot be translated */
+  #checkout .rcb-pricing-info-header, #checkout .rcb-header .rcb-title { display: none !important; }
+  #checkout .layout-content.rcb-navbar { padding-top: .2rem !important; padding-bottom: .2rem !important; }
+  #checkout .layout-content.rcb-navbar > *:not(:last-child), #checkout .rcb-header:not(.rcb-pricing-table-row) { display: none !important; }
+  .note { text-align: center; padding: 3rem 1rem; margin: 0; color: #4A6480; }
+  .card { background: #fff; border-radius: 22px; padding: 1.6rem 1.2rem; text-align: center; } .card h1 { font-size: 1.45rem; margin: 0 0 .5rem; } .card p { margin: 0 0 1.1rem; color: #4A6480; }
+  .big { display: block; font-weight: 800; font-size: 1.25rem; text-decoration: none; padding: 1rem; border-radius: 999px; color: #fff; background: linear-gradient(180deg, #17895F, #0C6446); }
+  .stuck { background: #fff; border-radius: 20px; padding: 1rem 1.1rem; margin: .9rem 0 0; text-align: center; } .stuck b, .stuck span { display: block; } .stuck a { display: inline-block; margin-top: .6rem; font-weight: 700; color: #0C6446; }
+  .said { text-align: center; margin: 1.3rem 0 0; } .said b, .said span, .said small { display: block; } .said b span { display: inline; } .said i { color: #F1B828; font-style: normal; } .said small { color: #4A6480; }
+  .fine { text-align: center; color: #4A6480; font-size: .9rem; margin: 1.1rem 0 0; } .fine a { color: inherit; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header class="top"><img src="/icon-192.png" alt="" width="38" height="38"><b>DriveDrill</b></header>
+<main>
+  <section id="pay">
+    <div class="plan"><div><b id="p-name"></b><span id="p-sub"></span></div><strong id="p-price"></strong></div>
+    <div id="checkout"><p class="note" id="loading"></p></div>
+    <div class="stuck" id="stuck" hidden><b id="k-title"></b><span id="k-body"></span></div>
+    <div class="said"><b><i>★★★★★</i> <span id="s-stars"></span></b><span id="s-quote"></span><small id="s-who"></small></div>
+  </section>
+  <section class="card" id="done" hidden><h1 id="d-title"></h1><p id="d-body"></p><a class="big" id="d-btn" href="drivedrill://"></a></section>
+  <section class="card" id="bad" hidden><h1 id="b-title"></h1><p id="b-body"></p><a class="big" id="b-btn" href="drivedrill://"></a></section>
+  <p class="fine"><a href="mailto:support@drivedrill.app">support@drivedrill.app</a></p>
+  <p class="fine"><a id="t-link"></a> &nbsp;·&nbsp; <a id="r-link"></a></p>
+</main>
+<script src="/vendor/purchases-js-1.80.0.umd.js"></script>
+<script>
+(function () {
+  // The payment form writes US dollar prices the Spain way ("9,99 USD"). Buyers here are in the US: write "$9.99 USD".
+  (function () {
+    try {
+      var NF = Intl.NumberFormat;
+      var Fixed = function (loc, opt) {
+        var f = new NF(loc, opt);
+        if (!opt || opt.style !== "currency" || opt.currency !== "USD") return f;
+        var o = { style: "currency", currency: "USD" };
+        if (opt.minimumFractionDigits != null) o.minimumFractionDigits = opt.minimumFractionDigits;
+        if (opt.maximumFractionDigits != null) o.maximumFractionDigits = opt.maximumFractionDigits;
+        var us = new NF("en-US", o);
+        return {
+          format: function (n) { return us.format(n); },
+          formatToParts: function (n) { return us.formatToParts(n); },
+          resolvedOptions: function () { return f.resolvedOptions(); }
+        };
+      };
+      Fixed.prototype = NF.prototype;
+      Fixed.supportedLocalesOf = NF.supportedLocalesOf;
+      Intl.NumberFormat = Fixed;
+    } catch (e) {}
+  })();
+  var q = new URLSearchParams(location.search), $ = function (i) { return document.getElementById(i); };
+  var L = q.get("lang") === "en" ? "en" : "es";
+  var T = {
+    es: { once: ["Acceso total", "Un solo pago. No se renueva. Son $1.92 por semana durante un año."], week: ["Semanal", "$29.99 hoy, luego $29.99 cada 7 días hasta que canceles"], load: "Cargando el pago…", stuck: ["No se te cobró nada", "Prueba con otra tarjeta o inténtalo de nuevo. ¿Necesitas ayuda? Escríbenos a support@drivedrill.app."], stars: "4.9 en el App Store", quote: "“¡Muy útil, entretenida y fácil de usar!”", who: "Colt 7, reseña en App Store (traducida)",
+      done: ["Listo, ya pagaste", "DriveDrill ya está desbloqueada en este iPhone.", "Volver a DriveDrill"],
+      bad: ["No se pudo abrir el pago", "No se te cobró nada. Vuelve a la app e inténtalo de nuevo en unos minutos.", "Volver a DriveDrill"],
+      have: ["Ya lo tienes", "Este iPhone ya tiene DriveDrill desbloqueada.", "Volver a DriveDrill"], terms: ["Términos", "/es/terminos/"], priv: ["Privacidad", "/es/privacidad/"] },
+    en: { once: ["Full Access", "One payment. It does not renew. That is $1.92 a week over one year."], week: ["Weekly", "$29.99 today, then $29.99 every 7 days until you cancel"], load: "Loading payment…", stuck: ["You were not charged", "Try another card, or try again. Need help? Write to us at support@drivedrill.app."], stars: "4.9 on the App Store", quote: "“Very helpful, engaging and easy to navigate!”", who: "Colt 7, App Store review",
+      done: ["You're all set", "DriveDrill is now unlocked on this iPhone.", "Back to DriveDrill"],
+      bad: ["We couldn't open the payment", "You were not charged. Go back to the app and try again in a few minutes.", "Back to DriveDrill"],
+      have: ["You already have it", "DriveDrill is already unlocked on this iPhone.", "Back to DriveDrill"], terms: ["Terms", "/terms"], priv: ["Privacy", "/privacy"] }
+  }[L];
+  // Only these two plans can be sold here, at these prices, with no trial. Anything else stops before a payment form is drawn.
+  var PLANS = {
+    "$rc_lifetime": { words: T.once, product: "car_full_access_web_9999", micros: 99990000, price: "$99.99" },
+    "$rc_weekly": { words: T.week, product: "car_weekly_web_2999_nt", micros: 29990000, price: "$29.99" }
+  };
+  var OPEN = true;   // false = nobody can pay here; everyone is told to try again in a few minutes
+  // RevenueCat refuses a payment (500) if a step is saved on the same customer at the same moment: 2 of 6 test payments, 0 of 6 without saves.
+  // So the two never overlap: a payment call waits for a save already on its way, and saves wait until the payment has an answer.
+  var line = (function () {
+    var real = window.fetch, saving = Promise.resolve(), paying = null, free = null;
+    function done() { if (free) { var f = free; free = paying = null; f(); } }
+    function limit(p, ms) { return Promise.race([p, new Promise(function (ok) { setTimeout(ok, ms); })]); }
+    window.fetch = function (a, b) {
+      var me = this, args = arguments, url = String(a && a.url || a), post = ((b && b.method) || (a && a.method) || "GET").toUpperCase() === "POST";
+      if (post && /\/attributes$/.test(url)) {
+        var go = Promise.resolve(paying).then(function () { return real.apply(me, args); });
+        saving = go.then(function () {}, function () {});
+        return go;
+      }
+      if (post && /\/checkout\/[^\/]+\/complete$/.test(url)) {
+        var before = paying ? Promise.resolve() : saving;
+        done(); paying = new Promise(function (ok) { free = ok; }); setTimeout(done, 30000);
+        return limit(before, 2000).then(function () { return real.apply(me, args); }).then(function (x) { if (!x.ok) done(); return x; }, function (e) { done(); throw e; });
+      }
+      return real.apply(me, args);
+    };
+    return { done: done };
+  })();
+  var KEY = "rcb_chHJVMMmadPkRqRMerGIPfUTTSKZ";
+  var id = q.get("rc_app_user_id") || "", plan = PLANS[q.get("rc_package")];
+  document.documentElement.lang = L;
+  $("t-link").textContent = T.terms[0]; $("t-link").href = T.terms[1]; $("r-link").textContent = T.priv[0]; $("r-link").href = T.priv[1];
+  $("loading").textContent = T.load; $("s-stars").textContent = T.stars; $("s-quote").textContent = T.quote; $("s-who").textContent = T.who;
+  function end(box, w) { $("pay").hidden = true; $(box).hidden = false; var k = box === "done" ? "d" : "b"; $(k + "-title").textContent = w[0]; $(k + "-body").textContent = w[1]; $(k + "-btn").textContent = w[2]; }
+  var P = window.Purchases && window.Purchases.Purchases;
+  if (!OPEN || !P || !plan || id.length < 8) return end("bad", T.bad);
+  $("p-name").textContent = plan.words[0]; $("p-sub").textContent = plan.words[1]; $("p-price").textContent = plan.price;
+
+  var rc = P.configure({ apiKey: KEY, appUserId: id }), sent = {}, waiting = {}, busy = false, tries = 0;
+  // Steps are saved on the same RevenueCat customer the app uses, so both sides are counted per person. Never stops a payment.
+  // One save at a time, tried again if RevenueCat is busy (it answered 529 when two went together).
+  function save() {
+    if (busy || !Object.keys(waiting).length || tries > 8) return;
+    var now = waiting; waiting = {}; busy = true;
+    rc.setAttributes(now).then(function () { busy = false; tries = 0; save(); }, function () {
+      busy = false; tries++; Object.keys(now).forEach(function (k) { if (!(k in waiting)) waiting[k] = now[k]; }); setTimeout(save, 700 * tries);
+    });
+  }
+  function step(name) { if (sent[name]) return; sent[name] = 1; waiting["webpay_" + name] = new Date().toISOString(); setTimeout(save, 0); }
+  function how(m) { if (waiting.webpay_pay_how !== m) { waiting.webpay_pay_how = m; setTimeout(save, 0); } }
+  window.__step = step;
+  // Card failures on our payment page. Goes in the page's own script, right after step() is defined and before rc.purchase().
+  // RevenueCat keeps nothing when a first card is declined and Stripe draws the error inside its own frame, so the only place to see it
+  // is the answer Stripe gives the payment kit. This reads that answer and passes it on unchanged. Never card details.
+  (function () {
+    var real, fails = 0;
+    function seen(r) {
+      var e = r && r.error;
+      if (e && e.type !== "validation_error") {          // an unfinished field is not a failed card
+        fails++;
+        waiting.webpay_card_failed = new Date().toISOString();
+        waiting.webpay_card_fails = String(fails);
+        waiting.webpay_card_why = String(e.decline_code || e.code || e.type || "unknown").slice(0, 60);
+        setTimeout(save, 0);
+        stuck();
+      }
+      return r;
+    }
+    function watch(s) {
+      ["confirmPayment", "confirmSetup", "createConfirmationToken", "handleNextAction"].forEach(function (m) {
+        try { var f = s[m]; if (typeof f === "function") s[m] = function () { return f.apply(s, arguments).then(seen); }; } catch (x) {}
+      });
+      return s;
+    }
+    try {
+      Object.defineProperty(window, "Stripe", { configurable: true, get: function () { return real; },
+        set: function (v) { real = typeof v === "function" ? new Proxy(v, { apply: function (t, me, a) { return watch(Reflect.apply(t, me, a)); } }) : v; } });
+    } catch (x) {}
+  })();
+  var box = $("checkout");
+  window.addEventListener("blur", function () { setTimeout(function () { var a = document.activeElement; if (!a || a.tagName !== "IFRAME" || !box.contains(a)) return; step("form_touched");
+    if (a.closest('[id^="express-checkout-element-"]')) { var h = box.querySelector("[data-dd-wallet]"); how(h && h.getAttribute("data-dd-wallet") === "apple" ? "applepay" : "wallet"); step("pay_tapped"); } }, 0); });
+  function stuck() { line.done(); $("k-title").textContent = T.stuck[0]; $("k-body").textContent = T.stuck[1]; $("stuck").hidden = false; }
+  // The kit shows its own "Something went wrong" screen (for example when RevenueCat's server answers with an error) and tells nobody.
+  // Save it, say she was not charged, and make its "Try again" open the page fresh: the page checks first whether she already has it.
+  new MutationObserver(function () { if (box.querySelector(".rcb-modal-footer") && !box.querySelector('[data-testid="payment-form"]') && $("stuck").hidden) { step("error"); stuck(); } }).observe(box, { childList: true, subtree: true });
+  box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".rcb-modal-footer button")) { e.preventDefault(); e.stopImmediatePropagation(); save(); setTimeout(function () { location.reload(); }, 400); } }, true);
+  box.addEventListener("submit", function () { how("card"); step("pay_tapped"); }, true);
+
+  function open() {
+    return rc.getOfferings().then(function (o) {
+      var pkg = null;
+      Object.keys(o.all).forEach(function (k) { o.all[k].availablePackages.forEach(function (p) { if (!pkg && p.webBillingProduct.identifier === plan.product) pkg = p; }); });
+      if (!pkg) throw new Error("plan missing");
+      var w = pkg.webBillingProduct, opt = w.defaultSubscriptionOption;
+      if (w.currentPrice.amountMicros !== plan.micros || w.currentPrice.currency !== "USD" || (opt && (opt.trial || opt.introPrice))) throw new Error("price or trial differs");
+      step("page_opened"); step("plan_" + (q.get("rc_package") === "$rc_weekly" ? "weekly" : "once"));
+      return rc.purchase({ rcPackage: pkg, htmlTarget: box, skipSuccessPage: true, selectedLocale: L, defaultLocale: L });
+    });
+  }
+  rc.getCustomerInfo().then(function (c) {
+    if (c.entitlements.active.premium) return end("done", T.have);
+    return open().then(function () { line.done(); step("paid"); end("done", T.done); });
+  }).catch(function (e) { window.__err = String(e && (e.message || e)); if (window.console) console.error("pay page", e); step("error"); end("bad", T.bad); });
+})();
+</script>
+</body>
+</html>
